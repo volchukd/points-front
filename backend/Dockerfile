@@ -1,4 +1,4 @@
-FROM node:14.17.0-alpine3.13 AS build
+FROM node:16.18.0-alpine3.15 AS build
 
 ENV TZ=Europe/Moscow
 ENV TYPEORM_DATABASE=mayak
@@ -16,7 +16,7 @@ COPY package.json yarn.lock ./
 COPY tsconfig.json tsconfig.build.json .eslintrc.js ./
 COPY src src/
 
-RUN yarn i
+RUN yarn install
 
 RUN yarn run build
 

@@ -1,3 +1,3 @@
-FROM postgres:13.3-alpine
+FROM postgres:15.0-alpine
 
 COPY bootstrap.sql /docker-entrypoint-initdb.d/

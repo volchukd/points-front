@@ -1,4 +1,4 @@
-FROM node:12-alpine3.12 AS prepare
+FROM node:16.18.0-alpine3.15 AS prepare
 ENV TZ=Europe/Moscow
 WORKDIR /app
 

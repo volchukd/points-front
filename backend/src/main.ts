@@ -12,7 +12,7 @@ async function bootstrap() {
     port: 5432,
     user: process.env.TYPEORM_USERNAME,
     password: process.env.TYPEORM_PASSWORD,
-    database: process.env.TYPEORM_DB || 'petboom',
+    database: process.env.TYPEORM_DB || 'mayak',
   });
   const app = await NestFactory.create(AppModule);
   app.use(bodyParser.json({ limit: '30mb' }));
