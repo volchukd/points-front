@@ -1,0 +1,21 @@
+#!/bin/bash
+export FRONTEND_ROOT=./frontend
+export BACKEND_ROOT=./backend
+export COMPOSE_FILE=$BACKEND_ROOT/docker-compose.yaml:$FRONTEND_ROOT/docker-compose.yaml
+
+export COMPOSE_PROJECT_NAME=png-q1
+
+export DOCKER_REGISTRY=docker.mel.fm/ptb
+export PNG_ENV=dev
+export BACKEND_BIND=127.0.0.1:9920
+
+export FRONTEND_BIND=127.0.0.1:9921
+export FRONTEND_STATIC_BIND=127.0.0.1:9922
+
+export PG_BIND=127.0.0.1:9923
+export AVATARS_STORAGE_DIR=/srv/docker/avatar/$COMPOSE_PROJECT_NAME
+export PG_DATA_DIR=/srv/docker/$COMPOSE_PROJECT_NAME
+export POSTGRES_PASSWORD=123qwe
+export POSTGRES_USER=png
+
+export POSTGRES_BACKUP_URL=https://build.mel.fm/getbackup/png/png-prod_%DBNAME%_latest.sql.gz
