@@ -1,8 +1,8 @@
 import {Module} from "@nestjs/common";
 import {TypeOrmModule} from "@nestjs/typeorm";
-import {Task} from "../read/task/task.entity";
-import {InfoBlock} from "../read/info-block/info-block.entity";
-import {Publication} from "../read/publication/publication.entity";
+import {Task} from "../read/entity/task.entity";
+import { InfoBlock } from "src/read/entity/info-block.entity";
+import { Publication } from "src/read/entity/publication.entity";
 
 
 @Module({

@@ -1,6 +1,6 @@
 import {Injectable} from "@nestjs/common";
 import {InjectRepository} from "@nestjs/typeorm";
-import {Task} from "./task.entity";
+import {Task} from "../entity/task.entity";
 import {Repository} from "typeorm";
 
 

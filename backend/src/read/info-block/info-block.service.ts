@@ -9,4 +9,6 @@ export class InfoBlockService {
     constructor(@InjectRepository(InfoBlock)
     private infoBlockRepository: Repository<InfoBlock>) {
     }
+
+    
 }
