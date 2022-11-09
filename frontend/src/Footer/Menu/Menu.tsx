@@ -9,7 +9,7 @@ import icons from './icons';
 export function Menu() {
   return (
     <nav className={classes.menu}>
-      <ul>
+      <ul className={classes.menu__list}>
         <li>
           <MenuButton label="Главное" icon={<icons.main />} to="/" />
         </li>

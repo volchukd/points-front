@@ -8,7 +8,7 @@
         margin: 0 auto 3px;
         padding: 8px;
     }
-    span {
+    &__label {
         font-size: 12px;
     }
     &--active {
@@ -22,9 +22,9 @@
                     #278BFF 51.04%, 
                     #00D8A4 100%
                 );
-        }
-        path {
-            fill: #EFF5FE;
+            path {
+                fill: #EFF5FE;
+            }
         }
     }
 }
