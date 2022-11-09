@@ -1,0 +1,11 @@
+.menu {
+  width: 100%;
+  max-width: 560px;
+  ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 0;
+    padding: 0;
+  }
+}
