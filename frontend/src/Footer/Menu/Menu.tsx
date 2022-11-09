@@ -4,26 +4,26 @@ import { MenuButton } from '../MenuButton/MenuButton';
 
 import classes from './Menu.module.scss';
 
-import imgs from './imgs';
+import icons from './icons';
 
 export function Menu() {
   return (
     <nav className={classes.menu}>
       <ul>
         <li>
-          <MenuButton label="Главное" img={imgs.main} to="/" />
+          <MenuButton label="Главное" icon={<icons.main />} to="/" />
         </li>
         <li>
-          <MenuButton label="Услуги" img={imgs.services} to="/services" />
+          <MenuButton label="Услуги" icon={<icons.services />} to="/services" />
         </li>
         <li>
-          <MenuButton label="Квесты" img={imgs.quests} to="/quests" />
+          <MenuButton label="Квесты" icon={<icons.quests />} to="/quests" />
         </li>
         <li>
-          <MenuButton label="Медиа" img={imgs.media} to="/media" />
+          <MenuButton label="Медиа" icon={<icons.media />} to="/media" />
         </li>
         <li>
-          <MenuButton label="Профиль" img={imgs.profile} to="/profile" />
+          <MenuButton label="Профиль" icon={<icons.profile />} to="/profile" />
         </li>
       </ul>
     </nav>
