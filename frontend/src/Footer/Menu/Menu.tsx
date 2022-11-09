@@ -1,12 +1,12 @@
 import React from 'react';
 
-import MenuButton from '../MenuButton/MenuButton';
+import { MenuButton } from '../MenuButton/MenuButton';
 
 import classes from './Menu.module.scss';
 
 import imgs from './imgs';
 
-function Menu() {
+export function Menu() {
   return (
     <nav className={classes.menu}>
       <ul>
@@ -29,5 +29,3 @@ function Menu() {
     </nav>
   );
 }
-
-export default Menu;

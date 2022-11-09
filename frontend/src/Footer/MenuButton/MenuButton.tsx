@@ -9,7 +9,7 @@ interface MenuButtonProps {
   to: string;
 }
 
-function MenuButton({ label, img, to }: MenuButtonProps) {
+export function MenuButton({ label, img, to }: MenuButtonProps) {
   const navigate = useNavigate();
   return (
     <button type="button" onClick={() => navigate(to)} className={classes['menu-button']}>
@@ -18,5 +18,3 @@ function MenuButton({ label, img, to }: MenuButtonProps) {
     </button>
   );
 }
-
-export default MenuButton;
