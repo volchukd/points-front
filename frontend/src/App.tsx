@@ -1,6 +1,8 @@
 import React from 'react';
 import { Router } from './Routers/Router';
 
+import './reset.css';
+
 function App() {
   return (
     <Router />
