@@ -1,6 +1,6 @@
 import React from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
-import classNames from 'classnames';
+import cn from 'classnames';
 
 import classes from './MenuButton.module.scss';
 
@@ -13,11 +13,15 @@ interface MenuButtonProps {
 export function MenuButton({ label, icon, to }: MenuButtonProps) {
   const navigate = useNavigate();
   const location = useLocation();
-  const clazz = classNames([classes['menu-button']], {
-    [classes['menu-button--active']]: location.pathname === to,
-  });
+
   return (
-    <button type="button" onClick={() => navigate(to)} className={clazz}>
+    <button
+      type="button"
+      onClick={() => navigate(to)}
+      className={cn(classes['menu-button'], {
+        [classes['menu-button--active']]: location.pathname === to,
+      })}
+    >
       {icon}
       <span className={classes['menu-button__label']}>{label}</span>
     </button>
