@@ -1,0 +1,31 @@
+.menu-button {
+    background: none;
+    border: none;
+    svg {
+        display: block;
+        width: 24px;
+        height: 24px;
+        margin: 0 auto 3px;
+        padding: 8px;
+    }
+    &__label {
+        font-size: 12px;
+        font-family: RaleWayRegular, serif;
+    }
+    &--active {
+        svg {
+            border-radius: 10px;
+            background: 
+                linear-gradient(
+                    97.31deg, 
+                    #F58020 0%, 
+                    #B352FF 23.96%, 
+                    #278BFF 51.04%, 
+                    #00D8A4 100%
+                );
+            path {
+                fill: #EFF5FE;
+            }
+        }
+    }
+}
