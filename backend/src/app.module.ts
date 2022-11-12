@@ -3,12 +3,21 @@ import {TypeOrmModule} from "@nestjs/typeorm";
 import {TaskModule} from "./read/task/task.module";
 import {WriteModule} from "./write/write.module";
 import {InfoBlockModule} from "./read/info-block/info-block.module";
-import {Task} from "./read/task/task.entity";
-import {InfoBlock} from "./read/info-block/info-block.entity";
+import {connectionSource} from "./ormconfig";
 
 @Module({
   imports: [
-      TypeOrmModule.forRoot(),
+      TypeOrmModule.forRoot({type: 'postgres',
+          host: process.env.TYPEORM_HOST || '127.0.0.1',
+          port: 5432,
+          username: process.env.TYPEORM_USERNAME,
+          password: process.env.TYPEORM_PASSWORD,
+          database: process.env.TYPEORM_DATABASE,
+          entities: ['dist/**/*.entity{.ts,.js}'],
+          synchronize: false,
+          migrationsTableName: 'migrations',
+          migrations: ['src/migrations/*.js'],
+          migrationsRun: false,}),
       TaskModule,
       WriteModule,
       InfoBlockModule,
