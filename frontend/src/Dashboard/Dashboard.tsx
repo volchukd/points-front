@@ -1,6 +1,7 @@
 import React from 'react';
 
 import { Header } from './Header/Header';
+import { Quest } from './Quest/Quest';
 
 import classes from './Dashboard.module.scss';
 
@@ -17,6 +18,12 @@ const headerContent = [
   },
 ];
 
+const questData = {
+  title: 'Переезд',
+  description: 'Проведем за руку по всем задачам для переезда и первого времени в новом месте',
+  action: () => console.log('Квест "Переезд" запущен'),
+};
+
 export function Dashboard() {
   return (
     <div className={classes.dashboard}>
@@ -27,7 +34,11 @@ export function Dashboard() {
         stories
       </div>
       <div className={classes.dashboard__quest}>
-        quest
+        <Quest
+          title={questData.title}
+          description={questData.description}
+          action={questData.action}
+        />
       </div>
       <div className={classes.dashboard__actual}>
         actual
