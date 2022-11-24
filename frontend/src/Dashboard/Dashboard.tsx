@@ -1,6 +1,24 @@
 import React from 'react';
 
+import { Slider } from '../common/Slider';
+import { Stories } from './Stories/Stories';
 import classes from './Dashboard.module.scss';
+
+const stories = [
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />];
 
 export function Dashboard() {
   return (
@@ -9,7 +27,7 @@ export function Dashboard() {
         header
       </div>
       <div className={classes.dashboard__stories}>
-        stories
+        <Slider elements={stories} />
       </div>
       <div className={classes.dashboard__quest}>
         quest
