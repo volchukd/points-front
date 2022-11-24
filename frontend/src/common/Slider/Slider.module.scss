@@ -1,0 +1,13 @@
+.slider {
+    overflow: hidden;
+    margin: -15px 0;
+    padding: 15px 0;
+    &__track {
+        background-color: rebeccapurple;
+        display: inline-flex;
+    }
+}
+
+.scroll {
+    overflow-y: scroll;
+}

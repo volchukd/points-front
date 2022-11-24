@@ -1,0 +1,10 @@
+.stories {
+    background-color: red;
+    width: 92px;
+    height: 92px;
+    margin-right: 10px;
+    border-radius: 15px;
+    &:last-child {
+        margin-right: 0;
+    }
+}
