@@ -1,5 +1,5 @@
 .dashboard {
-    padding: 14px 20px;
+    padding: 14px 20px 100px;
     &__header {
         margin-bottom: 16px;
     }
@@ -12,10 +12,10 @@
     &__actual {
         height: 170px; // пока жётско задал высоту
         margin-bottom: 20px;
-        background-color: #4763F1;
+        background-color: var(--blue-100);
     }
     &__services {
         height: 150px; // пока жётско задал высоту
-        background-color: #4763F1;
+        background-color: var(--blue-100);
     }
 }
