@@ -19,7 +19,7 @@ export class PublicationController {
         await this.publicationRepository.getPublication(publicationId)
     }
 
-    @Delete('/:publication/:publicationId/delete')
+    @Delete('/:publication/publicationId/delete')
     public async deletePublicationById(@Param('publicationId') publicationId: string){
         await this.publicationRepository.deletePublicationById(publicationId)
     }
@@ -28,5 +28,12 @@ export class PublicationController {
     public async createPublication(@Body() publication: Publication) {
         await this.publicationRepository.createPublication(publication)
     }
+    @Get()
+    public async get много айди тоже самое как другой гет
+
+
+    put update массив инфоблоков 
+    прокинуть массив в публикации через ?  через body info-block[] save publication с новыми блоками
+    
 }
     

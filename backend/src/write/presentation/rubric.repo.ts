@@ -10,7 +10,7 @@ export class RubricRepo {
         private rubricRepository: Repository<Rubric>
     ){}
 
-    public async createRubric(rubric: Rubric){
+    public async saveRubric(rubric: Rubric){
         return this.rubricRepository.save(rubric)
     }
 
@@ -18,8 +18,9 @@ export class RubricRepo {
         return this.rubricRepository.delete(rubricId)
     }
 
-    public async updateRubric(rubricId: string, title: string){
-        return this.rubricRepository.update(rubricId {title})
+    public async getRubricId(rubricId: string){
+        return this.rubricRepository.findBy({id: rubricId})
     }
+
 
 }

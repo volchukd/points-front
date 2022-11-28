@@ -1,6 +1,6 @@
 import {Injectable} from "@nestjs/common";
 import {InjectRepository} from "@nestjs/typeorm";
-import {Repository} from "typeorm";
+import {In, Repository} from "typeorm";
 import { InfoBlock } from "../entity/info-block.entity";
 
 @Injectable()
@@ -12,5 +12,9 @@ export class InfoBlockRepo {
 
     public async updateInfoBlock(infoBlocks: InfoBlock[]){
         return this.infoBlockRepository.save(infoBlocks)
+    }
+
+    public async getInfoBlockList(id: string[]){
+        return this.infoBlockRepository.find({where: {id: In(id)}})
     }
 }

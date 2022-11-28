@@ -7,16 +7,18 @@ export class RubricController {
     constructor(private rubricRepository: RubricRepo) {
     }
 
-    @Post('/:rubric/create')
-    public async createRubric(@Body() rubric : Rubric){
-        await this.rubricRepository.createRubric(rubric)
+    @Post('create')
+    public async saveRubric(@Body() rubric : Rubric){
+        await this.rubricRepository.saveRubric(rubric)
         }
     
-    @Delete('/:rubric/delete')
+    @Delete('/:rubricId/delete')
     public async deleteRubricId(@Param('rubricId') rubricId: string){
         await this.rubricRepository.deleteRubricId(rubricId)
     }
 
-
-
+    @Get()
+    public async getRubricId(@Param('rubricId') rubricId: string){
+        return this.rubricRepository.getRubricId(rubricId)
+    }
 }
