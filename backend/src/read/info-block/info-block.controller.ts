@@ -1,10 +1,9 @@
-import {Body, Controller, Put} from "@nestjs/common";
-import { UpdateDateColumn } from "typeorm";
+import {Body, Controller, Get, Put} from "@nestjs/common";
 import { InfoBlockRepo } from "./info-block.repo";
 import { InfoBlock } from "../entity/info-block.entity";
 
 
-@Controller()
+@Controller('info-block')
 export class InfoBlockController {
     constructor(private infoBlockRepository: InfoBlockRepo) {
     }
@@ -12,5 +11,10 @@ export class InfoBlockController {
     @Put('/info-blocks/update')
     public async updateInfoBlock(@Body() infoBlocks: InfoBlock[]){
         await this.infoBlockRepository.updateInfoBlock(infoBlocks)
+    }
+
+    @Get()
+    public async getInfoBlockList(@Body() id: string[]){
+        return this.infoBlockRepository.getInfoBlockList(id)
     }
 }

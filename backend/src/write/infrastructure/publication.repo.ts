@@ -17,7 +17,7 @@ export class PublicationRepo {
     public async updateTitleById(publicationId: string, title: string) {
         return this.publicationRepository.update(publicationId, {title})
     }
-
+ 
     public async deletePublicationById(publicationId: string) {
         return this.publicationRepository.delete(publicationId)
     }
