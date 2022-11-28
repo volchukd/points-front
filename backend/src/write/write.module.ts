@@ -1,11 +1,17 @@
 import {Module} from "@nestjs/common";
 import {TypeOrmModule} from "@nestjs/typeorm";
-import {Task} from "../read/entity/task.entity";
-import { InfoBlock } from "src/read/entity/info-block.entity";
-import { Publication } from "src/read/entity/publication.entity";
+
+import {Task} from "../read/task/task.entity";
+import {InfoBlock} from "../read/info-block/info-block.entity";
+import {Publication} from "../read/publication/publication.entity";
+import {PublicationRepo} from "./infrastructure/publication.repo";
+import {PublicationController} from "./presentation/publication.controller";
+
 
 
 @Module({
-    imports: [TypeOrmModule.forFeature([Task, InfoBlock, Publication])]
+    imports: [TypeOrmModule.forFeature([Task, InfoBlock, Publication])],
+    providers: [PublicationRepo],
+    controllers: [PublicationController],
 })
 export class WriteModule {}

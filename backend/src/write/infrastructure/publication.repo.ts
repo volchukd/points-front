@@ -1,7 +1,8 @@
 import {Injectable} from "@nestjs/common";
 import {InjectRepository} from "@nestjs/typeorm";
-import { Publication } from "src/read/entity/publication.entity";
 import {Repository} from "typeorm";
+import { Publication } from "src/read/publication/publication.entity";
+import { InfoBlock } from "src/read/info-block/info-block.entity";
 
 @Injectable()
 export class PublicationRepo {
@@ -29,4 +30,12 @@ export class PublicationRepo {
     public async createPublication(publication: Publication){
         return this.publicationRepository.save(publication)
     }
-}
+
+    public async getPublications(publicationsId: string[]) {
+        return this.publicationRepository.find()
+    }
+
+    public async updateInfoBlocksList(infoBlocks: InfoBlock[]) {
+        return this.publicationRepository.save(infoBlocks)
+    }
+  }

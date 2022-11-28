@@ -1,6 +1,8 @@
 import {Body, Controller, Delete, Get, Param, Post, Put} from "@nestjs/common";
 import {PublicationRepo} from "../infrastructure/publication.repo";
-import { Publication } from "src/read/entity/publication.entity";
+import { Publication } from "src/read/publication/publication.entity";
+import { ManyToMany } from "typeorm";
+import { InfoBlock } from "src/read/info-block/info-block.entity";
 
 
 
@@ -28,12 +30,16 @@ export class PublicationController {
     public async createPublication(@Body() publication: Publication) {
         await this.publicationRepository.createPublication(publication)
     }
-    @Get()
-    public async get много айди тоже самое как другой гет
 
+    @Get('/:publicationsId')
+    public async getPublications(@Body() publicationsId: string[]) {
+        await this.publicationRepository.getPublications(publicationsId)
+    }
 
-    put update массив инфоблоков 
-    прокинуть массив в публикации через ?  через body info-block[] save publication с новыми блоками
+    @Put()
+    public async updateInfoBlocksList(@Body() InfoBlocks: InfoBlock[]) {
+        await this.publicationRepository.updateInfoBlocksList(InfoBlocks)
+    }
     
 }
     

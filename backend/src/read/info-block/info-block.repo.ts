@@ -1,7 +1,7 @@
 import {Injectable} from "@nestjs/common";
 import {InjectRepository} from "@nestjs/typeorm";
 import {In, Repository} from "typeorm";
-import { InfoBlock } from "../entity/info-block.entity";
+import { InfoBlock } from "./info-block.entity";
 
 @Injectable()
 export class InfoBlockRepo {

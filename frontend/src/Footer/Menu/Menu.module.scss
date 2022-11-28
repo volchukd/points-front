@@ -1,0 +1,8 @@
+.menu {
+  width: 100%;
+  max-width: 560px;
+  &__list {
+    display: flex;
+    justify-content: space-evenly;
+  }
+}
