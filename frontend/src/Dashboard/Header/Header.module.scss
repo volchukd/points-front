@@ -3,4 +3,10 @@
     font-family: RaleWayRegular, serif;
     overflow: hidden;
     text-overflow: ellipsis;
+    color: var(--txt-color);
+    &__item {
+        &--blue {
+            color: var(--blue-100);
+        }
+    }
 }
