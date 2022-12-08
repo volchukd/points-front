@@ -20,9 +20,12 @@
         }
     }
     &__description {
-        display: block;
+        display: -webkit-box;
+        overflow: hidden;
         font-size: 18px;
         line-height: 120%;
+        -webkit-line-clamp: 6;
+        -webkit-box-orient: vertical;
         margin-bottom: 30px;
     }
     &__button {
