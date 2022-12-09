@@ -1,7 +1,5 @@
 import React from 'react';
 
-import { truncate } from '../helpers';
-
 import classes from './Quest.module.scss';
 
 interface QuestProps {
@@ -18,7 +16,7 @@ export function Quest({ title, description, action }: QuestProps) {
         <span className={classes['quest__header-item--blue']}>{title}</span>
       </h2>
       <span className={classes.quest__description}>
-        {truncate(description, 180)}
+        {description}
       </span>
       <button type="button" className={classes.quest__button} onClick={() => action()}>
         Начать

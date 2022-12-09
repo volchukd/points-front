@@ -53,19 +53,6 @@ const stories = dataStories.map((item) => (
   />
 ));
 
-const headerContent = [
-  {
-    text: 'Ваша страна: ',
-    color: '#050556',
-    id: '1',
-  },
-  {
-    text: 'Россия',
-    color: '#4763F1',
-    id: '2',
-  },
-];
-
 const questData = {
   title: 'Переезд',
   description: 'Проведем за руку по всем задачам для переезда и первого времени в новом месте',
@@ -76,7 +63,7 @@ export function Dashboard() {
   return (
     <div className={classes.dashboard}>
       <div className={classes.dashboard__header}>
-        <Header content={headerContent} />
+        <Header />
       </div>
       <div className={classes.dashboard__stories}>
         <Slider elements={stories} />
