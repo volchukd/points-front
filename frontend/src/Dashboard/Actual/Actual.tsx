@@ -6,16 +6,17 @@ import classes from './Actual.module.scss';
 interface ActualCardProps {
   img: string;
   description: string;
+  event: () => void;
 }
 
-function ActualCard({ img, description }: ActualCardProps) {
+function ActualCard({ img, description, event }: ActualCardProps) {
   return (
-    <div className={classes['actual-card']}>
+    <button type="button" className={classes['actual-card']}>
       <div className={classes['actual-card__thumbnail']}>
         <img src={img} alt={description} />
       </div>
       <div className={classes['actual-card__description']}>{description}</div>
-    </div>
+    </button>
   );
 }
 
@@ -28,6 +29,7 @@ export function Actual({ data }: ActualProps) {
     <ActualCard
       img={item.img}
       description={item.description}
+      event={item.event}
     />
   ));
 
