@@ -11,7 +11,7 @@ interface ActualCardProps {
 
 function ActualCard({ img, description, event }: ActualCardProps) {
   return (
-    <button type="button" className={classes['actual-card']}>
+    <button type="button" className={classes['actual-card']} onClick={() => event()}>
       <div className={classes['actual-card__thumbnail']}>
         <img src={img} alt={description} />
       </div>
