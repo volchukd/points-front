@@ -5,6 +5,7 @@ const pg = require('pg');
 const expressSession = require('express-session');
 const pgSession = require('connect-pg-simple')(expressSession);
 import * as bodyParser from 'body-parser';
+import { SwaggerModule, DocumentBuilder } from '@nestjs/swagger';
 
 async function bootstrap() {
   const pgPool = new pg.Pool({
@@ -31,6 +32,24 @@ async function bootstrap() {
   app.use(passport.session());
   app.setGlobalPrefix('api')
   app.enableCors();
+
+
+
+
+  const config = new DocumentBuilder()
+  .setTitle('Median')
+  .setDescription('The Median API description')
+  .setVersion('0.1')
+  .build();
+
+const document = SwaggerModule.createDocument(app, config);
+SwaggerModule.setup('api', app, document);
+
+
+
+
+
+
   await app.listen(3000);
 }
 bootstrap();

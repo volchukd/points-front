@@ -7,7 +7,7 @@ ENV TYPEORM_CONNECTION=postgres
 ENV TYPEORM_MIGRATIONS=./src/migrations/*.js
 ENV TYPEORM_ENTITIES=./dist/**/*.entity.js
 ENV TYPEORM_MIGRATIONS_DIR=./src/migrations
-
+ENV DATABASE_URL="postgresql://mak:123qwe@${DB_HOST}/mayak?schema=public"
 WORKDIR /app
 COPY package.json yarn.lock ./
 

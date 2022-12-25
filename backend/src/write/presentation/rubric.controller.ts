@@ -1,5 +1,4 @@
 import { Body, Controller, Delete, Get, Param, Post, Req } from "@nestjs/common";
-import { Rubric } from "./rubric.entity";
 import { RubricRepo } from "./rubric.repo";
 
 @Controller('rubric')

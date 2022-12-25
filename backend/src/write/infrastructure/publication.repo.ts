@@ -3,16 +3,16 @@ import {InjectRepository} from "@nestjs/typeorm";
 import {Repository} from "typeorm";
 import { Publication } from "src/read/publication/publication.entity";
 import { InfoBlock } from "src/read/info-block/info-block.entity";
+import { PrismaService } from "src/prisma-client/prisma.service";
 
 @Injectable()
 export class PublicationRepo {
     constructor(
-        @InjectRepository(Publication)
-        private publicationRepository: Repository<Publication>
+        private prisma: PrismaService
     ) {}
 
     async findAll(): Promise<Publication[]> {
-        return this.publicationRepository.find();
+        return this.prisma.publication.findMany();
       }
 
     public async updateTitleById(publicationId: string, title: string) {

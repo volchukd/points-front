@@ -17,7 +17,9 @@ services:
     environment:
       - MAK_ENV
       - COMPOSE_PROJECT_NAME
-      - TYPEORM_HOST=backend-postgres
+      - DB_HOST=backend-postgres
       - TYPEORM_USERNAME=${POSTGRES_USER}
       - TYPEORM_PASSWORD=${POSTGRES_PASSWORD}
     restart: always
+
+

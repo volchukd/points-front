@@ -1,0 +1,60 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("postgresql://mak:123qwe@${HOST}/mayak?schema=public")
+}
+
+model Publication {
+  id String @id
+  rubricId String
+  countryId String
+  title String
+  isDraft Boolean @default(false)
+  deletedAt DateTime
+  tags String
+}
+
+
+model Task {
+  id String @id
+  title String
+}
+
+model InfoBlock {
+  id String @id
+  type InfoBlockType
+  value Json
+}
+
+enum InfoBlockType {
+  text
+  image
+  list
+  lead
+  input
+  useCamera
+  uploadDocument
+}
+
+model Country {
+  id String @id
+  title String
+  img String
+}
+
+model User {
+  id String @id
+  name String
+  email String
+}
+
+model Rubric {
+  id String @id
+  title String
+}

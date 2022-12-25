@@ -1,6 +1,6 @@
 import {Body, Controller, Get, Put} from "@nestjs/common";
 import { InfoBlockRepo } from "./info-block.repo";
-import { InfoBlock } from "./info-block.entity";
+import infoblock
 
 
 @Controller('info-block')
