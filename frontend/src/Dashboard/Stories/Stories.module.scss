@@ -2,13 +2,10 @@
     box-sizing: border-box;
     background: linear-gradient(105.93deg, #F58020, #B352FF, #278BFF, #00D8A4);
     border-radius: 15px;
-    margin-right: 10px;
     padding: 2px;
     width: 92px;
     height: 92px;
-    &:last-child {
-        margin-right: 0;
-    }
+    flex-shrink: 0;
     &__item {
         overflow: hidden;
         border-radius: 14px;

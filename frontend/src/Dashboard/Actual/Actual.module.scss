@@ -3,16 +3,12 @@
     background-color: var(--white-005);
     width: 160px;
     height: 140px;
-    margin-right: 10px;
     border-radius: 15px;
     overflow: hidden;
     box-sizing: border-box;
     border: none;
     padding: 0;
-    &:last-child {
-        margin-right: 0;
-    }
-    
+    flex-shrink: 0;
     &__thumbnail {
         position: relative;
         width: 100%;
