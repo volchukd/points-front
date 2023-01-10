@@ -1,0 +1,17 @@
+.onboarding {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    &__description {
+        background: #4763F1;
+        color: #FeFeFF;
+        padding: 50px 20px 40px;
+        margin-bottom: -20px;
+    }
+    &__content {
+        background: #F1F7FF;
+        border-radius: 15px 15px 0 0;
+        flex-grow: 1;
+        padding: 15px 20px;
+    }
+}
