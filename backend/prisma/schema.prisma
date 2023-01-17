@@ -7,29 +7,66 @@ generator client {
 
 datasource db {
   provider = "postgresql"
-  url      = env("postgresql://mak:123qwe@${HOST}/mayak?schema=public")
+  url      = env("DATABASE_URL")
 }
 
 model Publication {
-  id String @id
-  rubricId String
-  countryId String
-  title String
-  isDraft Boolean @default(false)
-  deletedAt DateTime
-  tags String
+  id              String   @id
+  rubric          Rubric   @relation(fields: [rubricId], references: [id])
+  rubricId        String
+  country         Country  @relation(fields: [countryId], references: [id])
+  countryId       String
+  meta            Meta     @relation(fields: [metaId], references: [id])
+  metaId          String
+  title           String
+  description     String
+  image           String
+  author          String
+  publicationDate DateTime
+  isDraft         Boolean  @default(false)
+  tags            String
 }
 
+model Meta {
+  id          String        @id
+  keywords    String
+  Publication Publication[]
+}
 
 model Task {
-  id String @id
-  title String
+  id             String       @id
+  user           User         @relation(fields: [userId], references: [id])
+  userId         String
+  taskTemplate   TaskTemplate @relation(fields: [taskTemplateId], references: [id])
+  taskTemplateId String
+  subQuest       SubQuest     @relation(fields: [subQuestId], references: [id])
+  subQuestId     String
+  status         String
+  order          BigInt
+}
+
+model TaskTemplate {
+  id               String             @id
+  title            String
+  subQuestTemplate SubQuestTemplate[]
+  Task             Task[]
 }
 
 model InfoBlock {
-  id String @id
-  type InfoBlockType
-  value Json
+  id              String            @id
+  type            InfoBlockType
+  value           Json
+  destination     String
+  InfoBlockResult InfoBlockResult[]
+}
+
+model InfoBlockResult {
+  id          String    @id
+  user        User      @relation(fields: [userId], references: [id])
+  userId      String
+  infoBlock   InfoBlock @relation(fields: [infoBlockId], references: [id])
+  infoBlockId String
+  status      String
 }
 
 enum InfoBlockType {
@@ -43,18 +80,119 @@ enum InfoBlockType {
 }
 
 model Country {
-  id String @id
-  title String
-  img String
+  id            String          @id
+  title         String
+  img           String
+  Publication   Publication[]
+  QuestTemplate QuestTemplate[]
 }
 
 model User {
-  id String @id
-  name String
-  email String
+  id              String            @id
+  name            String
+  email           String
+  phone           String
+  userData        UserData[]
+  userCredential  UserCredential[]
+  Task            Task[]
+  InfoBlockResult InfoBlockResult[]
+  UserDocument    UserDocument[]
+  Quest           Quest[]
+  SubQuest        SubQuest[]
+  Stage           Stage[]
+}
+
+model UserCredential {
+  id       String @id
+  userId   String
+  password String
+  user     User[]
+}
+
+model UserDocument {
+  id     String @id
+  user   User   @relation(fields: [userId], references: [id])
+  userId String
+  type   String
+  data   String
+}
+
+model UserData {
+  id     String @id
+  userId String
+  data   Json
+  user   User[]
 }
 
 model Rubric {
-  id String @id
-  title String
+  id          String        @id
+  title       String
+  Publication Publication[]
+}
+
+model Quest {
+  id              String        @id
+  user            User          @relation(fields: [userId], references: [id])
+  userId          String
+  questTemplateId String
+  questTemplate   QuestTemplate @relation(fields: [questTemplateId], references: [id])
+  status          String
+  order           BigInt
+  Stage           Stage[]
+}
+
+model QuestTemplate {
+  id            String          @id
+  name          String
+  country       Country         @relation(fields: [countryId], references: [id])
+  countryId     String
+  Quest         Quest[]
+  StageTemplate StageTemplate[]
+}
+
+model SubQuest {
+  id                 String           @id
+  user               User             @relation(fields: [userId], references: [id])
+  userId             String
+  subQuestTemplate   SubQuestTemplate @relation(fields: [subQuestTemplateId], references: [id])
+  subQuestTemplateId String
+  stage              Stage            @relation(fields: [stageId], references: [id])
+  stageId            String
+  status             String
+  order              BigInt
+  Task               Task[]
+}
+
+model SubQuestTemplate {
+  id              String         @id
+  name            String
+  status          String
+  stageTemplate   StageTemplate  @relation(fields: [stageTemplateId], references: [id])
+  stageTemplateId String
+  order           BigInt
+  condition       Json
+  taskTemplate    TaskTemplate[]
+  SubQuest        SubQuest[]
+}
+
+model Stage {
+  id              String        @id
+  user            User          @relation(fields: [userId], references: [id])
+  userId          String
+  stageTemplate   StageTemplate @relation(fields: [stageTemplateId], references: [id])
+  stageTemplateId String
+  quest           Quest         @relation(fields: [questId], references: [id])
+  questId         String
+  status          String
+  order           BigInt
+  SubQuest        SubQuest[]
+}
+
+model StageTemplate {
+  id               String             @id
+  name             String
+  questTemplate    QuestTemplate      @relation(fields: [questTemplateId], references: [id])
+  questTemplateId  String
+  SubQuestTemplate SubQuestTemplate[]
+  Stage            Stage[]
 }

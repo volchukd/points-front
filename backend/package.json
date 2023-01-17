@@ -6,6 +6,7 @@
   "private": true,
   "license": "UNLICENSED",
   "scripts": {
+    "generate": "prisma generate --schema=./prisma/schema.prisma",
     "prebuild": "rimraf dist",
     "build": "nest build",
     "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
@@ -30,6 +31,7 @@
     "@nestjs/core": "^9.1.4",
     "@nestjs/passport": "^9.0.0",
     "@nestjs/platform-express": "^9.1.4",
+    "@nestjs/swagger": "^6.1.4",
     "@nestjs/typeorm": "^9.0.1",
     "@prisma/client": "^4.8.0",
     "@types/bcrypt": "^5.0.0",

@@ -1,8 +1,7 @@
 import {Body, Controller, Delete, Get, Param, Post, Put} from "@nestjs/common";
 import {PublicationRepo} from "../infrastructure/publication.repo";
-import { Publication } from "src/read/publication/publication.entity";
-import { ManyToMany } from "typeorm";
-import { InfoBlock } from "src/read/info-block/info-block.entity";
+import { Publication } from "@prisma/client";
+import { InfoBlock } from "@prisma/client";
 
 
 

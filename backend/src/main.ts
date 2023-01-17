@@ -5,6 +5,7 @@ const pg = require('pg');
 const expressSession = require('express-session');
 const pgSession = require('connect-pg-simple')(expressSession);
 import * as bodyParser from 'body-parser';
+
 import { SwaggerModule, DocumentBuilder } from '@nestjs/swagger';
 
 async function bootstrap() {
@@ -42,7 +43,9 @@ async function bootstrap() {
   .setVersion('0.1')
   .build();
 
+//@ts-ignore
 const document = SwaggerModule.createDocument(app, config);
+//@ts-ignore
 SwaggerModule.setup('api', app, document);
 
 

@@ -1,25 +1,23 @@
 import { Injectable } from "@nestjs/common";
-import { InjectRepository } from "@nestjs/typeorm";
-import { Repository } from "typeorm";
-import { Rubric } from "./rubric.entity";
+import { Rubric } from "@prisma/client";
+import { PrismaService } from "src/prisma-client/prisma.service";
+
 
 @Injectable()
 export class RubricRepo {
     constructor(
-        @InjectRepository(Rubric)
-        private rubricRepository: Repository<Rubric>
-    ){}
+        private prisma: PrismaService){}
 
     public async saveRubric(rubric: Rubric){
-        return this.rubricRepository.save(rubric)
+        return this.prisma.rubric.create({data: rubric})
     }
 
     public async deleteRubricId(rubricId: string){
-        return this.rubricRepository.delete(rubricId)
+        return this.prisma.rubric.delete({where:{id: rubricId}})
     }
 
     public async getRubricId(rubricId: string){
-        return this.rubricRepository.findBy({id: rubricId})
+        return this.prisma.rubric.findMany({where:{id: rubricId}})
     }
 
 

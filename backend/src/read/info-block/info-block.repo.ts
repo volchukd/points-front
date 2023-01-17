@@ -1,20 +1,18 @@
 import {Injectable} from "@nestjs/common";
-import {InjectRepository} from "@nestjs/typeorm";
-import {In, Repository} from "typeorm";
-import info
+import { InfoBlock } from "@prisma/client";
+import { PrismaService } from "src/prisma-client/prisma.service";
 
 @Injectable()
 export class InfoBlockRepo {
     constructor(
-        @InjectRepository(InfoBlock)
-        private infoBlockRepository: Repository<InfoBlock>
+        private prisma: PrismaService
     ) {}
 
     public async updateInfoBlock(infoBlocks: InfoBlock[]){
-        return this.infoBlockRepository.save(infoBlocks)
+        return this.prisma.infoBlock.updateMany({data:infoBlocks})
     }
 
     public async getInfoBlockList(id: string[]){
-        return this.infoBlockRepository.find({where: {id: In(id)}})
+        return this.prisma.infoBlock.findMany({where: {id: {in:id}}})
     }
 }

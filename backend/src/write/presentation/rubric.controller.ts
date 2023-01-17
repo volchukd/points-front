@@ -1,5 +1,6 @@
 import { Body, Controller, Delete, Get, Param, Post, Req } from "@nestjs/common";
 import { RubricRepo } from "./rubric.repo";
+import { Rubric } from "@prisma/client";
 
 @Controller('rubric')
 export class RubricController {
@@ -10,6 +11,7 @@ export class RubricController {
     public async saveRubric(@Body() rubric : Rubric){
         await this.rubricRepository.saveRubric(rubric)
         }
+        
     
     @Delete('/:rubricId/delete')
     public async deleteRubricId(@Param('rubricId') rubricId: string){
