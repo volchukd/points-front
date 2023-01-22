@@ -1,9 +1,20 @@
-import {Controller} from "@nestjs/common";
-import {InfoBlockService} from "./info-block.service";
+import {Body, Controller, Get, Put} from "@nestjs/common";
+import { InfoBlockRepo } from "./info-block.repo";
+import { InfoBlock } from "./info-block.entity";
 
 
-@Controller()
+@Controller('info-block')
 export class InfoBlockController {
-    constructor(private infoBlockService: InfoBlockService) {
+    constructor(private infoBlockRepository: InfoBlockRepo) {
+    }
+        
+    @Put('/info-blocks/update')
+    public async updateInfoBlock(@Body() infoBlocks: InfoBlock[]){
+        await this.infoBlockRepository.updateInfoBlock(infoBlocks)
+    }
+
+    @Get()
+    public async getInfoBlockList(@Body() id: string[]){
+        return this.infoBlockRepository.getInfoBlockList(id)
     }
 }
