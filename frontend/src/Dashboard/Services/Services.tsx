@@ -6,12 +6,12 @@ import classes from './Services.module.scss';
 interface ServicesCardProps {
   img: string;
   description: string;
-  event: () => void;
+  // event: () => void;
 }
 
-function ServicesCard({ img, description, event }: ServicesCardProps) {
+function ServicesCard({ img, description }: ServicesCardProps) {
   return (
-    <button type="button" className={classes['services-card']} onClick={() => event()}>
+    <button type="button" className={classes['services-card']}>
       <div className={classes['services-card__thumbnail']}>
         <img src={img} alt={description} />
       </div>
@@ -20,8 +20,12 @@ function ServicesCard({ img, description, event }: ServicesCardProps) {
   );
 }
 
+interface ServicesCardData extends ServicesCardProps {
+  id: string;
+}
+
 interface ServicesProps {
-  data: ServicesCardProps[];
+  data: ServicesCardData[];
 }
 
 export function Services({ data }: ServicesProps) {
@@ -29,7 +33,8 @@ export function Services({ data }: ServicesProps) {
     <ServicesCard
       img={item.img}
       description={item.description}
-      event={item.event}
+      key={item.id}
+      // event={item.event}
     />
   ));
 
