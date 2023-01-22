@@ -4,18 +4,18 @@ import { Slider } from '../../common/Slider';
 import classes from './Services.module.scss';
 
 interface ServicesCardProps {
-  img: string;
-  description: string;
+  imageUrl: string;
+  text: string;
   // event: () => void;
 }
 
-function ServicesCard({ img, description }: ServicesCardProps) {
+function ServicesCard({ imageUrl, text }: ServicesCardProps) {
   return (
     <button type="button" className={classes['services-card']}>
       <div className={classes['services-card__thumbnail']}>
-        <img src={img} alt={description} />
+        <img src={imageUrl} alt={text} />
       </div>
-      <div className={classes['services-card__description']}>{description}</div>
+      <div className={classes['services-card__description']}>{text}</div>
     </button>
   );
 }
@@ -31,8 +31,8 @@ interface ServicesProps {
 export function Services({ data }: ServicesProps) {
   const cards = data.map((item) => (
     <ServicesCard
-      img={item.img}
-      description={item.description}
+      imageUrl={item.imageUrl}
+      text={item.text}
       key={item.id}
       // event={item.event}
     />
