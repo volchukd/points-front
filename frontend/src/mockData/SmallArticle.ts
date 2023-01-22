@@ -1,6 +1,6 @@
 import articleImage from './images/allImage.svg';
 
-export const SmallArticles:{
+export const smallArticles:{
     id: string,
     title: string,
     imageUrl: string,
