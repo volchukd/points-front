@@ -9,7 +9,7 @@ import { InfoBlock } from "@prisma/client";
 export class PublicationController {
     constructor(private publicationRepository: PublicationRepo) {
     }
-
+    
     @Put('/:publicationId/title')
     public async updatePublicationTitle(@Body() updatedTitle: string, @Param('publicationId') publicationId: string) {
         await this.publicationRepository.updateTitleById(publicationId, updatedTitle)

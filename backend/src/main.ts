@@ -46,13 +46,7 @@ async function bootstrap() {
 //@ts-ignore
 const document = SwaggerModule.createDocument(app, config);
 //@ts-ignore
-SwaggerModule.setup('api', app, document);
-
-
-
-
-
-
+SwaggerModule.setup('swagger-api-data', app, document);
   await app.listen(3000);
 }
 bootstrap();

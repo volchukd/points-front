@@ -8,7 +8,7 @@ export class RubricRepo {
     constructor(
         private prisma: PrismaService){}
 
-    public async saveRubric(rubric: Rubric){
+    public async createRubric(rubric: Rubric){
         return this.prisma.rubric.create({data: rubric})
     }
 

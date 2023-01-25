@@ -1,4 +1,4 @@
-import { Body, Controller, Delete, Get, Param, Post, Req } from "@nestjs/common";
+import { Body, Controller, Delete, Get, Param, Post } from "@nestjs/common";
 import { RubricRepo } from "./rubric.repo";
 import { Rubric } from "@prisma/client";
 
@@ -8,8 +8,8 @@ export class RubricController {
     }
 
     @Post('create')
-    public async saveRubric(@Body() rubric : Rubric){
-        await this.rubricRepository.saveRubric(rubric)
+    public async createRubric(@Body() rubric : Rubric){
+        await this.rubricRepository.createRubric(rubric)
         }
         
     

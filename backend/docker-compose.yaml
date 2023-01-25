@@ -18,8 +18,20 @@ services:
       - MAK_ENV
       - COMPOSE_PROJECT_NAME
       - DB_HOST=backend-postgres
-      - TYPEORM_USERNAME=${POSTGRES_USER}
-      - TYPEORM_PASSWORD=${POSTGRES_PASSWORD}
     restart: always
 
 
+# version: "3.5"
+# services:
+#   postgres:
+#     image: postgres:latest
+#     restart: always
+#     environment:
+#       - POSTGRES_USER=postgres
+#       - POSTGRES_PASSWORD=postgres
+#     volumes:
+#       - postgres:/var/lib/postgresql/data
+#     ports:
+#       - "5432:5432"
+# volumes:
+#   postgres:
