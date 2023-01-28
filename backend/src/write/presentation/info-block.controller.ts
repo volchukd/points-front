@@ -1,5 +1,5 @@
 import {Body, Controller, Get, Put} from "@nestjs/common";
-import { InfoBlockRepo } from "./info-block.repo";
+import { InfoBlockRepo } from "../infrastructure/info-block.repo";
 import { InfoBlock } from "@prisma/client";
 
 

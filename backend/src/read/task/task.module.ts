@@ -1,6 +1,6 @@
 import { Module } from '@nestjs/common';
 import { TaskService } from './task.service';
-import { TaskController } from './task.controller';
+import { TaskController } from '../../write/presentation/task.controller';
 import { PrismaModule } from "src/prisma-client/prisma.module";
 
 @Module({

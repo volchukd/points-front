@@ -1,6 +1,6 @@
 import { Body, Controller, Delete, Get, Param, Post, Req } from "@nestjs/common";
 import { StageTemplate } from "@prisma/client";
-import { StageTemplateRepo } from "./stage-template.repo";
+import { StageTemplateRepo } from "../infrastructure/stage-template.repo";
 
 @Controller('stageTemplate')
 export class StageTemplateController {

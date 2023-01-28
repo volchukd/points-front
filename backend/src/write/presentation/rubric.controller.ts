@@ -1,5 +1,5 @@
 import { Body, Controller, Delete, Get, Param, Post } from "@nestjs/common";
-import { RubricRepo } from "./rubric.repo";
+import { RubricRepo } from "../infrastructure/rubric.repo";
 import { Rubric } from "@prisma/client";
 
 @Controller('rubric')

@@ -1,6 +1,6 @@
 import { Body, Controller, Delete, Get, Param, Post, Req } from "@nestjs/common";
 import { SubquestTemplate } from "@prisma/client";
-import { SubquestTemplateRepo } from "./subquest-template.repo";
+import { SubquestTemplateRepo } from "../infrastructure/subquest-template.repo";
 
 @Controller('subquestTemplate')
 export class SubquestTemplateController {

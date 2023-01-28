@@ -1,6 +1,6 @@
 import { Body, Controller, Delete, Get, Param, Post, Req } from "@nestjs/common";
 import { QuestTemplate } from "@prisma/client";
-import { QuestTemplateRepo } from "./quest-template.repo";
+import { QuestTemplateRepo } from "../infrastructure/quest-template.repo";
 
 @Controller('questTemplate')
 export class QuestTemplateController {

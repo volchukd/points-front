@@ -1,8 +1,8 @@
 import { Module } from '@nestjs/common';
-import { StageTemplateController } from './stage-template.controller';
+import { StageTemplateController } from '../../write/presentation/stage-template.controller';
 import { StageTemplateService } from './stage-template.service';
 import { PrismaModule } from "src/prisma-client/prisma.module";
-import { StageTemplateRepo } from './stage-template.repo';
+import { StageTemplateRepo } from '../../write/infrastructure/stage-template.repo';
 
 
 @Module({

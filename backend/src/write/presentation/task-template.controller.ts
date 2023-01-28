@@ -1,6 +1,6 @@
 import { Body, Controller, Delete, Get, Param, Post, Req } from "@nestjs/common";
 import { TaskTemplate } from "@prisma/client";
-import { TaskTemplateRepo } from "./task-template.repo";
+import { TaskTemplateRepo } from "../infrastructure/task-template.repo";
 
 @Controller('taskTemplate')
 export class TaskTemplateController {
