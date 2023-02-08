@@ -11,11 +11,11 @@ interface ServicesCardProps {
 
 function ServicesCard({ imageUrl, text }: ServicesCardProps) {
   return (
-    <button type="button" className={classes['services-card']}>
-      <div className={classes['services-card__thumbnail']}>
+    <button type="button" className={classes.servicesCard}>
+      <div className={classes.servicesCard__thumbnail}>
         <img src={imageUrl} alt={text} />
       </div>
-      <div className={classes['services-card__description']}>{text}</div>
+      <div className={classes.servicesCard__description}>{text}</div>
     </button>
   );
 }

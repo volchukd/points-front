@@ -11,11 +11,11 @@ interface ActualCardProps {
 
 function ActualCard({ imageUrl, text }: ActualCardProps) {
   return (
-    <button type="button" className={classes['actual-card']}>
-      <div className={classes['actual-card__thumbnail']}>
+    <button type="button" className={classes.actualCard}>
+      <div className={classes.actualCard__thumbnail}>
         <img src={imageUrl} alt={text} />
       </div>
-      <div className={classes['actual-card__description']}>{text}</div>
+      <div className={classes.actualCard__description}>{text}</div>
     </button>
   );
 }

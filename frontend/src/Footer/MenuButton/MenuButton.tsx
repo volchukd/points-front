@@ -18,12 +18,12 @@ export function MenuButton({ label, icon, to }: MenuButtonProps) {
     <button
       type="button"
       onClick={() => navigate(to)}
-      className={cn(classes['menu-button'], {
-        [classes['menu-button--active']]: location.pathname === to,
+      className={cn(classes.menuButton, {
+        [classes.menuButton_active]: location.pathname === to,
       })}
     >
       {icon}
-      <span className={classes['menu-button__label']}>{label}</span>
+      <span className={classes.menuButton__label}>{label}</span>
     </button>
   );
 }
