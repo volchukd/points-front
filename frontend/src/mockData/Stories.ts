@@ -1,7 +1,7 @@
-import story1 from './images/storyImg1.svg';
-import story2 from './images/storyImg2.svg';
-import story3 from './images/storyImg3.svg';
-import storyTimer from './images/storyTimerImg.svg';
+import story1 from './images/storyImg1.jpg';
+import story2 from './images/storyImg2.jpg';
+import story3 from './images/storyImg3.jpg';
+import storyTimer from './images/storyTimerImg.jpg';
 
 export const storiesData: {
     id: string,

@@ -1,6 +1,6 @@
-import service1 from './images/servecies1.svg';
-import service2 from './images/servecies2.svg';
-import service3 from './images/servecies3.svg';
+import service1 from './images/servecies1.png';
+import service2 from './images/servecies2.png';
+import service3 from './images/servecies3.png';
 
 export const servicesData: {
     id: string,

@@ -1,5 +1,5 @@
-import actual1img from './images/actualImg1.svg';
-import actual2img from './images/actualImg2.svg';
+import actual1img from './images/actualImg1.jpg';
+import actual2img from './images/actualImg2.jpg';
 
 export const actualData: {
     id: string,
