@@ -11,11 +11,11 @@
         letter-spacing: 1px;
         margin-bottom: 10px;
     }
-    &__header-item {
-        &--dark {
+    &__headerItem {
+        &_dark {
             color: var(--txt-color);
         }
-        &--blue {
+        &_blue {
             color: var(--blue-100);
         }
     }

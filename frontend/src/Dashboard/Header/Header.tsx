@@ -8,7 +8,7 @@ export function Header() {
   return (
     <div className={classes.header}>
       <span>Ваша страна: </span>
-      <span className={classes['header__item--blue']}>
+      <span className={classes.header__item_blue}>
         {country?.name || 'Разрешите доступ к вашему местоположению'}
       </span>
     </div>
