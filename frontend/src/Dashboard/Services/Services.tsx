@@ -1,31 +1,14 @@
 import React from 'react';
 import { Slider } from '../../common/Slider';
-
+import { ServicesCard } from './ServicesCard/ServicesCard';
 import classes from './Services.module.scss';
 
-interface ServicesCardProps {
-  imageUrl: string;
-  text: string;
-  // event: () => void;
-}
-
-function ServicesCard({ imageUrl, text }: ServicesCardProps) {
-  return (
-    <button type="button" className={classes.servicesCard}>
-      <div className={classes.servicesCard__thumbnail}>
-        <img src={imageUrl} alt={text} />
-      </div>
-      <div className={classes.servicesCard__description}>{text}</div>
-    </button>
-  );
-}
-
-interface ServicesCardData extends ServicesCardProps {
-  id: string;
-}
-
 interface ServicesProps {
-  data: ServicesCardData[];
+  data: {
+    id: string;
+    imageUrl: string;
+    text: string;
+  }[];
 }
 
 export function Services({ data }: ServicesProps) {
@@ -34,7 +17,6 @@ export function Services({ data }: ServicesProps) {
       imageUrl={item.imageUrl}
       text={item.text}
       key={item.id}
-      // event={item.event}
     />
   ));
 
