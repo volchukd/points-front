@@ -1,31 +1,14 @@
 import React from 'react';
 import { Slider } from '../../common/Slider';
-
+import { ActualCard } from './ActualCard/ActualCard';
 import classes from './Actual.module.scss';
 
-interface ActualCardProps {
-  imageUrl: string;
-  text: string;
-  // event: () => void;
-}
-
-function ActualCard({ imageUrl, text }: ActualCardProps) {
-  return (
-    <button type="button" className={classes.actualCard}>
-      <div className={classes.actualCard__thumbnail}>
-        <img src={imageUrl} alt={text} />
-      </div>
-      <div className={classes.actualCard__description}>{text}</div>
-    </button>
-  );
-}
-
-interface ActualCardData extends ActualCardProps {
-  id: string;
-}
-
 interface ActualProps {
-  data: ActualCardData[];
+  data: {
+    id: string;
+    imageUrl: string;
+    text: string;
+  }[];
 }
 
 export function Actual({ data }: ActualProps) {
@@ -34,7 +17,6 @@ export function Actual({ data }: ActualProps) {
       imageUrl={item.imageUrl}
       text={item.text}
       key={item.id}
-      // event={item.event}
     />
   ));
 
