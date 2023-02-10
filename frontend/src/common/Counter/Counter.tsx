@@ -17,7 +17,17 @@ export function Counter() {
       >
         <Minus />
       </button>
-      <input type="text" disabled value={counterValue} className={classes.counter__input} />
+      <input
+        type="text"
+        disabled
+        value={counterValue}
+        className={
+          classNames(
+            classes.counter__input,
+            counterValue > 0 ? classes.counter__input_active : null,
+          )
+        }
+      />
       <button
         type="button"
         className={classNames(classes.counter__button, classes.counter__minus)}
