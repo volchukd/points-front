@@ -1,0 +1,11 @@
+.confirm {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    &__header {
+        color: #050556;
+        font-family: RaleWayRegular, serif;
+        font-weight: 700;
+        margin-right: auto;
+    }
+}
