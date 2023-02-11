@@ -1,6 +1,7 @@
 import React from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { Header } from './Header/Header';
+import { ProgressBar } from '../common/ProgressBar';
 import classes from './OnBoarding.module.scss';
 
 interface LocationState {
@@ -41,7 +42,9 @@ export function OnBoarding() {
           Пройдите опрос, чтоб мы знали, с чем вам нужно помочь
         </span>
         <div>{dataNum.question}</div>
-        <div className={classes.onboarding__progressbar} />
+        <div className={classes.onboarding__progressbar}>
+          <ProgressBar progress={30} />
+        </div>
         <button onClick={go} type="button" className={classes.onboarding__next}>
           Дальше
         </button>
