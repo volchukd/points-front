@@ -26,6 +26,7 @@ export function Confirm({
         name={name}
         value="true"
         checked={confirmed ?? false}
+        className={classes.confirm__radio}
         onChange={() => onChange(true)}
         text="Да"
       />
@@ -35,6 +36,7 @@ export function Confirm({
         name={name}
         value="false"
         checked={confirmed === null ? false : !confirmed}
+        className={classes.confirm__radio}
         onChange={() => onChange(false)}
         text="Нет"
       />

@@ -4,8 +4,10 @@
     gap: 8px;
     &__header {
         color: #050556;
-        font-family: RaleWayRegular, serif;
-        font-weight: 700;
+        font-family: RaleWayBold, serif;
         margin-right: auto;
+    }
+    &__radio {
+        box-shadow: 0px 8px 32px rgba(60, 37, 125, 0.08);
     }
 }
