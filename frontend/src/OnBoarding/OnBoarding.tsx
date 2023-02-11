@@ -1,8 +1,7 @@
 import React from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
-
+import { Header } from './Header/Header';
 import classes from './OnBoarding.module.scss';
-import { ReactComponent as Arrow } from './arrow.svg';
 
 interface LocationState {
   activeStep: number;
@@ -29,7 +28,6 @@ export function OnBoarding() {
   const activeStep = state?.activeStep || 0;
   const dataNum = data[activeStep];
   const navigate = useNavigate();
-  const goBack = () => navigate(-1);
   const go = () => navigate(
     location.pathname,
     { state: { activeStep: activeStep + 1 } },
@@ -37,12 +35,7 @@ export function OnBoarding() {
 
   return (
     <div className={classes.onboarding}>
-      <div className={classes.onboarding__haeder}>
-        <button onClick={goBack} type="button" className={classes.onboarding__prev}>
-          <Arrow />
-        </button>
-        <span className={classes.onboarding__text}>Настройки квеста</span>
-      </div>
+      <Header text="Настройки квеста" />
       <div className={classes.onboarding__content}>
         <span className={classes.onboarding__description}>
           Пройдите опрос, чтоб мы знали, с чем вам нужно помочь

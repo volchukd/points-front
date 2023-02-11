@@ -3,24 +3,7 @@
     flex-direction: column;
     min-height: 100vh;
     font-family: RaleWayRegular, serif;
-    &__haeder {
-        display: flex;
-        background: #FFFFFF;
-        color: #050556;
-        font-weight: 700;
-        font-size: 20px;
-        padding: 40px 10px 50px;
-        margin-bottom: -20px;
-    }
-    &__prev {
-        border: none;
-        background: none;
-    }
-    &__text {
-        margin: 0 auto;
-        letter-spacing: 0.05em;
-        line-height: 23px;
-    }
+    background-color: #F1F7FF;
     &__content {
         background: #F1F7FF;
         border-radius: 15px 15px 0 0;
