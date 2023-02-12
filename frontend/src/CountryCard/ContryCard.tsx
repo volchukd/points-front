@@ -1,12 +1,12 @@
 import React from 'react';
 
-import classes from './ContryCard.module.scss';
+import classes from './CountryCard.module.scss';
 import { ProgressBar } from '../common/ProgressBar';
 import imgContry from './img.png';
 import icons from './icons';
 import iconst from '../Footer/Menu/icons';
 
-export function ContryCard() {
+export function CountryCard() {
   return (
     <div className={classes.card}>
       <div className={classes.card__location}>
