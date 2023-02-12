@@ -3,6 +3,7 @@ import { Router } from './Routers/Router';
 import { Menu, Footer } from './Footer';
 
 import './reset.css';
+import './root.css';
 
 function App() {
   return (

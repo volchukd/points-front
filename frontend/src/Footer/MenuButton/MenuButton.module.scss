@@ -1,4 +1,4 @@
-.menu-button {
+.menuButton {
     background: none;
     border: none;
     svg {
@@ -12,15 +12,15 @@
         font-size: 12px;
         font-family: RaleWayRegular, serif;
     }
-    &--active {
+    &_active {
         svg {
             border-radius: 10px;
-            background: 
+            background:
                 linear-gradient(
-                    97.31deg, 
-                    #F58020 0%, 
-                    #B352FF 23.96%, 
-                    #278BFF 51.04%, 
+                    97.31deg,
+                    #F58020 0%,
+                    #B352FF 23.96%,
+                    #278BFF 51.04%,
                     #00D8A4 100%
                 );
             path {

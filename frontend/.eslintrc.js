@@ -54,6 +54,7 @@ module.exports = {
     },
   ],
   rules: {
+    'react/require-default-props': 'off',
     '@typescript-eslint/no-empty-interface': 'off',
     '@typescript-eslint/ban-types': 'off',
     '@typescript-eslint/interface-name-prefix': 'off',
