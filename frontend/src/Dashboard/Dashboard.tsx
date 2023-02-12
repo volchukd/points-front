@@ -4,66 +4,23 @@ import { Stories } from './Stories/Stories';
 import { Header } from './Header/Header';
 import { Quest } from './Quest/Quest';
 
-import slider1 from './img/slider1.png';
-import slider2 from './img/slider2.png';
-import slider3 from './img/slider3.png';
-import slider4 from './img/slider4.png';
-
 import classes from './Dashboard.module.scss';
 
-const dataStories = [
-  {
-    description: 'Lorem ipsum dolor aaaaaaaaaaaa',
-    img: slider1,
-    id: '1',
-    active: true,
-  },
-  {
-    description: 'Lorem ipsum dolor aaaaaaaaaaaa',
-    img: slider2,
-    id: '2',
-    active: false,
-  },
-  {
-    description: 'Lorem ipsum dolor aaaaaaaaaaaa',
-    img: slider3,
-    id: '3',
-    active: false,
-  },
-  {
-    description: 'Lorem ipsum dolor aaaaaaaaaaaa',
-    img: slider4,
-    id: '4',
-    active: true,
-  },
-  {
-    description: 'Lorem ipsum dolor aaaaaaaaaaaa',
-    img: slider4,
-    id: '5',
-    active: true,
-  },
-];
-
-const stories = dataStories.map((item) => (
-  <Stories
-    img={item.img}
-    key={item.id}
-    active={item.active}
-    description={item.description}
-  />
-));
-
-const headerContent = [
-  {
-    text: 'Ваша страна: ',
-    color: '#050556',
-    id: '1',
-  },
-  {
-    text: 'Россия',
-    color: '#4763F1',
-    id: '2',
-  },
+const stories = [
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
+  <Stories />,
 ];
 
 const questData = {
@@ -76,7 +33,7 @@ export function Dashboard() {
   return (
     <div className={classes.dashboard}>
       <div className={classes.dashboard__header}>
-        <Header content={headerContent} />
+        <Header />
       </div>
       <div className={classes.dashboard__stories}>
         <Slider elements={stories} />
