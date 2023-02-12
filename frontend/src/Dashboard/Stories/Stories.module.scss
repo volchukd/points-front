@@ -1,0 +1,24 @@
+.stories {
+    box-sizing: border-box;
+    background: linear-gradient(105.93deg, #F58020, #B352FF, #278BFF, #00D8A4);
+    border-radius: 15px;
+    padding: 2px;
+    width: 92px;
+    height: 92px;
+    flex-shrink: 0;
+    &__item {
+        overflow: hidden;
+        border-radius: 14px;
+        height: 100%;
+        margin: auto;
+        img {
+            width: 100%;
+            height: 100%; 
+        }
+    }
+    &__viewed {
+        opacity: 0.5;
+        background: none;
+        padding: 0;
+    }
+}

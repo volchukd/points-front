@@ -1,4 +1,4 @@
-import articleImage from './images/allImage.svg';
+import articleImage from './images/allImage.jpg';
 
 export const smallArticles:{
     id: string,
