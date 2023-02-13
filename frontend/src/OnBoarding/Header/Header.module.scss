@@ -3,10 +3,10 @@
     grid-template-columns: 1fr 18fr 1fr;
     padding: 34px 22px 50px;
     margin-bottom: -16px;
-    background: #FFFFFF;
+    background: var(--white-000);
     &__text {
         justify-self: center;
-        color: #050556;
+        color: var(--txt-color);
         font-size: 20px;
         font-family: RaleWayBold, serif;
         line-height: 1.15;

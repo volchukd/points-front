@@ -7,12 +7,12 @@
         border-radius: 50%;
         flex: 0 0 31px;
         height: 31px;
-        background: #4763F1;
+        background: var(--blue-100);
         border: none;
         display: flex;
         align-items: center;
         &:disabled {
-            background: grey;
+            background: var(--gray-20);
         }
     }
     &__input {
@@ -22,13 +22,13 @@
         text-align: center;
         border: none;
         border-radius: 15px;
-        background: #FEFEFF;
-        box-shadow: 0px 8px 32px rgba(60, 37, 125, 0.08);
+        background: var(--white-005);
+        box-shadow: var(--shadow-down-s);
         font-weight: 400;
         font-size: 16px;
-        color: #4A6DF6;
+        color: var(--txt-color-blue);
         &_active {
-            border: 2px solid #4763F1;
+            border: 2px solid var(--blue-100);
         }
     }
 }

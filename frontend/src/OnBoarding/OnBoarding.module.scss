@@ -3,13 +3,13 @@
     flex-direction: column;
     min-height: 100vh;
     &__content {
-        background: #F1F7FF;
+        background: var(--blue-005);
         border-radius: 15px 15px 0 0;
         flex-grow: 1;
         padding: 20px;
     }
     &__description {
-        color: #050556;
+        color: var(--txt-color);
         font-family: RaleWayBold, serif;
         font-size: 18px;
         line-height: 22px;
@@ -18,7 +18,7 @@
         position: relative;
         height: 14px;
         border-radius: 60px;
-        border: 2px solid #4763F1;
+        border: 2px solid var(--blue-100);
         overflow: hidden;
         margin-top: 18px;
     }
