@@ -1,28 +1,30 @@
 @font-face {
-    font-family: 'RaleWayRegular';
-
+    font-family: 'RaleWay';
+    font-weight: 400;
+    font-style: normal;
     src: url('./fonts/Raleway-Regular.ttf');
 }
-
 @font-face {
-    font-family: 'RaleWayMedium';
-
+    font-family: 'RaleWay';
+    font-weight: 500;
+    font-style: normal;
     src: url('./fonts/Raleway-Medium.ttf');
 }
-
 @font-face {
-    font-family: 'RaleWaySemiBold';
-
+    font-family: 'RaleWay';
+    font-weight: 600;
+    font-style: normal;
     src: url('./fonts/Raleway-SemiBold.ttf');
 }
-
 @font-face {
-    font-family: 'RaleWayBold';
-
+    font-family: 'RaleWay';
+    font-weight: 700;
+    font-style: normal;
     src: url('./fonts/Raleway-Bold.ttf');
 }
 @font-face {
-    font-family: 'RaleWayExtraBold';
-
+    font-family: 'RaleWay';
+    font-weight: 800;
+    font-style: normal;
     src: url('./fonts/Raleway-ExtraBold.ttf');
 }
