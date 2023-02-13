@@ -11,8 +11,8 @@ interface ProgressBarProps {
 
 export function ProgressBar({ progress }: ProgressBarProps) {
   return (
-    <div className={classes.progressbar}>
-      <div className={classes.progressbar__line} style={{ width: `${progress}%` }} />
+    <div className={classes.progressbar} style={{ width: `${progress}%` }}>
+      <div className={classes.progressbar__line} style={{ width: `${10000 / progress}%` }} />
     </div>
   );
 }
