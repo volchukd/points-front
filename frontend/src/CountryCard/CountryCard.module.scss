@@ -18,7 +18,7 @@
     }
     &__container {
         display: flex;
-        gap: 10px;
+        gap: 8px;
     }
     &__img {
         height: 126px;
@@ -37,7 +37,7 @@
         flex-direction: column;
     }
     &__item {
-        gap: 5px;
+        gap: 4px;
         display: flex;
         color: var(--gray-100);
         font-weight: 400;
@@ -47,7 +47,7 @@
     }
     &__progressbar {
         position: relative;
-        width: 63px;
+        width: 55px;
         height: 7px;
         border: 1px solid var(--gray-100);
         border-radius: 24px;

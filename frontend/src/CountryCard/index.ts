@@ -1,1 +1,1 @@
-export * from './ContryCard';
+export * from './CountryCard';
