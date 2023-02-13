@@ -3,11 +3,11 @@
     margin: 0 auto;
     padding: 15px;
     border-radius: 15px;
-    font-family: RaleWayRegular, serif;
+    font-family: RaleWay, serif;
     background-color: var(--white-005);
     &__header {
         font-size: 20px;
-        font-weight: bold;
+        font-weight: 700;
         letter-spacing: 1px;
         margin-bottom: 10px;
     }
@@ -37,7 +37,8 @@
         border-radius: 50px;
         background-color: var(--blue-100);
         font-size: 20px;
-        font-weight: bold;
+        font-family: RaleWay, serif;
+        font-weight: 700;
         color: var(--white-005);
     }
 }
