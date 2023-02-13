@@ -38,8 +38,3 @@ export function Radio({
     </>
   );
 }
-
-Radio.defaultProps = {
-  className: undefined,
-  elements: undefined,
-};
