@@ -2,6 +2,7 @@ import React from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { Header } from './Header/Header';
 import { ProgressBar } from '../common/ProgressBar';
+import { ActionButton, ActionButtonVariants, ActionButtonSizes } from '../common/ActionButton';
 import classes from './OnBoarding.module.scss';
 
 interface LocationState {
@@ -41,13 +42,19 @@ export function OnBoarding() {
         <span className={classes.onboarding__description}>
           Пройдите опрос, чтоб мы знали, с чем вам нужно помочь
         </span>
-        <div>{dataNum.question}</div>
         <div className={classes.onboarding__progressbar}>
           <ProgressBar progress={30} />
         </div>
-        <button onClick={go} type="button" className={classes.onboarding__next}>
-          Дальше
-        </button>
+        <div className={classes.onboarding__fields}>
+          {dataNum.question}
+        </div>
+        <ActionButton
+          text="Дальше"
+          size={ActionButtonSizes.sm}
+          variant={ActionButtonVariants.primary}
+          className={classes.onboarding__next}
+          onClick={go}
+        />
       </div>
     </div>
   );

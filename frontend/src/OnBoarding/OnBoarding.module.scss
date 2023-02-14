@@ -3,6 +3,8 @@
     flex-direction: column;
     min-height: 100vh;
     &__content {
+        display: flex;
+        flex-direction: column;
         background: var(--blue-005);
         border-radius: 15px 15px 0 0;
         flex-grow: 1;
@@ -14,6 +16,7 @@
         font-weight: 700;
         font-size: 18px;
         line-height: 22px;
+        margin-bottom: 18px;
     }
     &__progressbar {
         position: relative;
@@ -21,19 +24,12 @@
         border-radius: 60px;
         border: 2px solid var(--blue-100);
         overflow: hidden;
-        margin-top: 18px;
+        margin-bottom: 45px;
+    }
+    &__fields {
+        margin-bottom: 12px;
     }
     &__next {
-        width: 96px;
-        height: 41px;
-        background: #4763F1;
-        border-radius: 50px;
-        color: #FEFEFF;
-        font-weight: 700;
-        font-size: 16px;
-        line-height: 19px;
-        border: none;
-        float: right;
-        margin-top: 10px;
+        align-self: flex-end;
     }
 }
