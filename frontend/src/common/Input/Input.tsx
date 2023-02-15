@@ -1,0 +1,34 @@
+import React, { useRef, useLayoutEffect } from 'react';
+import cn from 'classnames';
+
+import classes from './Input.module.scss';
+
+interface InputProps {
+  name: string;
+  value: string;
+  placeholder: string;
+  onChange: (event: React.ChangeEvent<HTMLTextAreaElement>) => void;
+  multiline: boolean;
+}
+export function Input({
+  name, value, placeholder, onChange, multiline,
+}: InputProps) {
+  const textareaRef = useRef<HTMLTextAreaElement | null>(null);
+  useLayoutEffect(() => {
+    if (textareaRef && textareaRef.current && multiline) {
+      textareaRef.current.style.height = '0px';
+      const { scrollHeight } = textareaRef.current;
+      textareaRef.current.style.height = `${scrollHeight}px`;
+    }
+  });
+  return (
+    <textarea
+      name={name}
+      className={cn(classes.input, { [classes.input__new]: !multiline })}
+      placeholder={placeholder}
+      value={value}
+      onChange={onChange}
+      ref={textareaRef}
+    />
+  );
+}

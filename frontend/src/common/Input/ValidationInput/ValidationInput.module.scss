@@ -1,0 +1,10 @@
+.search {
+    font-family: 'RaleWayBold';
+    font-size: 16px;
+    line-height: 19px;
+    width: 295px;
+    &__text {
+        color: var(--blue-100);
+        margin-top: 5px;
+    }
+}
