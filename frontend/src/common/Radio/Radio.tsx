@@ -2,7 +2,7 @@ import React from 'react';
 import cs from 'classnames';
 import classes from './Radio.module.scss';
 
-interface RadioProps {
+interface Props {
   id: string;
   name: string;
   value: string;
@@ -10,12 +10,12 @@ interface RadioProps {
   onChange: (value: string) => void;
   text: string | React.ReactNode;
   className?: string | null | undefined;
-  elements?: React.ReactNode[] | null | undefined;
+  children?: React.ReactNode | React.ReactNode[] | null | undefined;
 }
 
 export function Radio({
-  id, name, value, checked, className, onChange, text, elements,
-}: RadioProps) {
+  id, name, value, checked, className, onChange, text, children,
+}: Props) {
   return (
     <>
       <input
@@ -30,9 +30,9 @@ export function Radio({
       <label className={cs(classes.radio__label, className)} htmlFor={id}>
         {text}
       </label>
-      {!checked || !elements?.length ? null : (
+      {!checked || !children || (Array.isArray(children) && !children.length) ? null : (
         <div className={classes.radio__subquestions}>
-          {elements}
+          {children}
         </div>
       )}
     </>
