@@ -1,5 +1,5 @@
 import React from 'react';
-import { Header } from '../../OnBoarding/Header/Header';
+import { Header } from '../Header/Header';
 import classes from './Country.module.scss';
 import { countryCards } from '../../mockData';
 import { CountryCard } from '../../CountryCard';

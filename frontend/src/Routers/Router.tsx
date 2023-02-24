@@ -8,7 +8,7 @@ import {
 import { Main } from '../Main';
 import { OnBoarding } from '../OnBoarding';
 import { CountryPage } from '../OnBoarding/CountryPage/CountryPage';
-import { Country } from './Country/Country';
+import { Country } from '../OnBoarding/Country/Country';
 
 // eslint-disable-next-line no-shadow
 enum MainRoutes {

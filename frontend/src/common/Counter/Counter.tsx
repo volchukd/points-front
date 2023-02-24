@@ -1,37 +1,41 @@
-import React, { useState } from 'react';
+import React from 'react';
 import classNames from 'classnames';
 
 import classes from './Counter.module.scss';
 import { ReactComponent as Plus } from './plus.svg';
 import { ReactComponent as Minus } from './minus.svg';
 
-export function Counter() {
-  const [counterValue, setCounterValue] = useState(0);
+interface Props {
+  value: number | string;
+  onChange: (value: number) => void;
+}
+
+export function Counter({ value, onChange }: Props) {
   return (
     <div className={classes.counter}>
       <button
         type="button"
         className={classNames(classes.counter__button, classes.counter__plus)}
-        onClick={() => counterValue > 0 && setCounterValue(counterValue - 1)}
-        disabled={counterValue === 0}
+        onClick={() => value > 0 && onChange(+value - 1)}
+        disabled={value === 0}
       >
         <Minus />
       </button>
       <input
         type="text"
         disabled
-        value={counterValue}
+        value={value}
         className={
           classNames(
             classes.counter__input,
-            counterValue > 0 ? classes.counter__input_active : null,
+            value > 0 ? classes.counter__input_active : null,
           )
         }
       />
       <button
         type="button"
         className={classNames(classes.counter__button, classes.counter__minus)}
-        onClick={() => setCounterValue(counterValue + 1)}
+        onClick={() => onChange(+value + 1)}
       >
         <Plus />
       </button>
