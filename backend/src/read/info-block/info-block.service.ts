@@ -1,14 +1,8 @@
-import {Injectable} from "@nestjs/common";
-import {InjectRepository} from "@nestjs/typeorm";
-import {Repository} from "typeorm";
-import { InfoBlock } from "./info-block.entity";
-
+import { Injectable } from '@nestjs/common';
+import { PrismaService } from 'src/prisma-client/prisma.service';
 
 @Injectable()
 export class InfoBlockService {
-    constructor(@InjectRepository(InfoBlock)
-    private infoBlockRepository: Repository<InfoBlock>) {
-    }
+  constructor(private prisma: PrismaService) {}
 
-    
 }

@@ -1,6 +1,6 @@
-import {Body, Controller, Get, Put} from "@nestjs/common";
-import { InfoBlockRepo } from "./info-block.repo";
-import { InfoBlock } from "./info-block.entity";
+import {Body, Controller, Get, Param, Put} from "@nestjs/common";
+import { InfoBlockRepo } from "../infrastructure/info-block.repo";
+import { InfoBlock } from "@prisma/client";
 
 
 @Controller('info-block')
@@ -13,8 +13,8 @@ export class InfoBlockController {
         await this.infoBlockRepository.updateInfoBlock(infoBlocks)
     }
 
-    @Get()
-    public async getInfoBlockList(@Body() id: string[]){
-        return this.infoBlockRepository.getInfoBlockList(id)
+    @Get('/:id')
+    public async getInfoBlockId(@Param('id') id: string){
+        return this.infoBlockRepository.getInfoBlockId(id)
     }
 }

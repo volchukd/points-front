@@ -1,41 +1,39 @@
 import {Injectable} from "@nestjs/common";
-import {InjectRepository} from "@nestjs/typeorm";
-import {Repository} from "typeorm";
-import { Publication } from "src/read/publication/publication.entity";
-import { InfoBlock } from "src/read/info-block/info-block.entity";
+import { PrismaService } from "src/prisma-client/prisma.service";
+import { InfoBlock } from "@prisma/client";
+import { Publication } from "@prisma/client";
 
 @Injectable()
 export class PublicationRepo {
     constructor(
-        @InjectRepository(Publication)
-        private publicationRepository: Repository<Publication>
+        private prisma: PrismaService
     ) {}
 
     async findAll(): Promise<Publication[]> {
-        return this.publicationRepository.find();
+        return this.prisma.publication.findMany();
       }
 
     public async updateTitleById(publicationId: string, title: string) {
-        return this.publicationRepository.update(publicationId, {title})
+        return this.prisma.publication.update({where:{id: publicationId}, data: {title}})
     }
  
     public async deletePublicationById(publicationId: string) {
-        return this.publicationRepository.delete(publicationId)
+        return this.prisma.publication.delete({where:{id: publicationId}})
     }
 
     public async getPublication(publicationId: string) {
-          return this.publicationRepository.findOneBy({id: publicationId})
+          return this.prisma.publication.findMany({where:{id: publicationId}})
     }
 
     public async createPublication(publication: Publication){
-        return this.publicationRepository.save(publication)
+        return this.prisma.publication.create({data: publication})
     }
 
     public async getPublications(publicationsId: string[]) {
-        return this.publicationRepository.find()
+        return this.prisma.publication.findMany({where: {id: {in:publicationsId}}})
     }
 
     public async updateInfoBlocksList(infoBlocks: InfoBlock[]) {
-        return this.publicationRepository.save(infoBlocks)
+        return this.prisma.publication.updateMany({data:infoBlocks})
     }
   }
