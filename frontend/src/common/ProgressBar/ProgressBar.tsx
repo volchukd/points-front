@@ -5,16 +5,16 @@ import classes from './ProgressBar.module.scss';
 interface Props {
   progress: number;
   maxProgress?: number;
-  backgroundColor?: string;
   className?: string;
+  transitionTime?: number;
 }
 
 export function ProgressBar(
   {
     progress,
     maxProgress,
-    backgroundColor = '#F1F7FF',
     className,
+    transitionTime,
   }: Props,
 ) {
   const validProgress = getProgressFromMaxProgress(
@@ -25,17 +25,16 @@ export function ProgressBar(
   return (
     <div
       className={cs(classes.progressbar, className)}
-      style={{ width: '100%' }}
+      style={{
+        width: `${validProgress}%`,
+        transition: transitionTime ? `width ${transitionTime}s` : '',
+      }}
     >
       <div
         className={classes.progressbar__line}
-        style={{ width: '100%' }}
-      />
-      <div
-        className={classes.progressbar__overlay}
         style={{
-          width: `${100 - validProgress}%`,
-          backgroundColor,
+          width: `${10000 / validProgress}%`,
+          transition: transitionTime ? `width ${transitionTime}s` : '',
         }}
       />
     </div>
