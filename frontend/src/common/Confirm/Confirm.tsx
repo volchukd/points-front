@@ -24,20 +24,20 @@ export function Confirm({
         key={yesId}
         id={yesId}
         name={name}
-        value="true"
+        value
         checked={confirmed ?? false}
         className={classes.confirm__radio}
-        onChange={() => onChange(true)}
+        onChange={onChange}
         text="Да"
       />
       <Radio
         key={noId}
         id={noId}
         name={name}
-        value="false"
+        value={false}
         checked={confirmed === null ? false : !confirmed}
         className={classes.confirm__radio}
-        onChange={() => onChange(false)}
+        onChange={onChange}
         text="Нет"
       />
     </div>

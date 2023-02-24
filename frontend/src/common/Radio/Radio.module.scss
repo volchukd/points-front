@@ -12,15 +12,6 @@
         font-family: RaleWay, serif;
         line-height: 1.1875;
     }
-    &__subquestions {
-        display: flex;
-        flex-direction: column;
-        gap: 20px;
-        padding: 15px 20px;
-        border-radius: 15px;
-        background-color: var(--white-005);
-        box-shadow: var(--shadow-down-m);
-    }
     &:checked+label {
         outline: 2px solid var(--blue-100);
     }
