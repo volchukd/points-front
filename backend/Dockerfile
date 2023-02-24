@@ -1,4 +1,7 @@
-FROM node:16.18.0-alpine3.15 AS build
+FROM node:16-slim AS build
+
+RUN apt-get update
+RUN apt-get install -y openssl
 
 ENV TZ=Europe/Moscow
 ENV DATABASE=mayak
