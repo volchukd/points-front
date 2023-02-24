@@ -9,9 +9,10 @@ interface InputProps {
   placeholder: string;
   onChange: (event: React.ChangeEvent<HTMLTextAreaElement>) => void;
   multiline: boolean;
+  onBlur: (event: React.FocusEvent<HTMLTextAreaElement>) => void;
 }
 export function Input({
-  name, value, placeholder, onChange, multiline,
+  name, value, placeholder, onChange, multiline, onBlur,
 }: InputProps) {
   const textareaRef = useRef<HTMLTextAreaElement | null>(null);
   useLayoutEffect(() => {
@@ -24,11 +25,15 @@ export function Input({
   return (
     <textarea
       name={name}
-      className={cn(classes.input, { [classes.input__new]: !multiline })}
+      className={cn(classes.input, { [classes.input__singleline]: !multiline })}
       placeholder={placeholder}
       value={value}
       onChange={onChange}
       ref={textareaRef}
+      onBlur={onBlur}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' && !multiline) e.preventDefault();
+      }}
     />
   );
 }

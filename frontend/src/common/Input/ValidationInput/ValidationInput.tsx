@@ -15,6 +15,12 @@ interface InputProps {
 export function ValidationInput({
   name, value, placeholder, onChange, multiline,
 }: InputProps) {
+  const [touched, setTouched] = React.useState<boolean>(false);
+  const handleFocusEvent = () => {
+    if (!value) {
+      setTouched(true);
+    }
+  };
   return (
     <div className={classes.search}>
       <Input
@@ -23,8 +29,9 @@ export function ValidationInput({
         placeholder={placeholder}
         onChange={(e) => onChange(e.target.value)}
         multiline={multiline}
+        onBlur={handleFocusEvent}
       />
-      {value ? null : <span className={classes.search__text}>Обязательно для заполнения!</span>}
+      {!touched ? null : <span className={classes.search__text}>Обязательно для заполнения!</span>}
     </div>
   );
 }
