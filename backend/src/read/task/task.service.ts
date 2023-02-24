@@ -1,13 +1,9 @@
-import {Injectable} from "@nestjs/common";
-import {InjectRepository} from "@nestjs/typeorm";
-import {Task} from "./task.entity";
-import {Repository} from "typeorm";
-
+import { Injectable } from '@nestjs/common';
+import { PrismaService } from 'src/prisma-client/prisma.service';
 
 @Injectable()
 export class TaskService {
-    constructor(
-        @InjectRepository(Task)
-        private taskRepository: Repository<Task>
-    ) {}
+  constructor(private prisma: PrismaService) {}
+
+  // CRUD operations
 }

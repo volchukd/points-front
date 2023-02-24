@@ -54,6 +54,7 @@ module.exports = {
     },
   ],
   rules: {
+    'no-use-before-define': ['error', {'functions': false}],
     'react/require-default-props': 'off',
     '@typescript-eslint/no-empty-interface': 'off',
     '@typescript-eslint/ban-types': 'off',

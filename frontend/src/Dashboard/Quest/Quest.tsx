@@ -1,5 +1,5 @@
 import React from 'react';
-
+import { ActionButton, ActionButtonVariants, ActionButtonSizes } from '../../common/ActionButton';
 import classes from './Quest.module.scss';
 
 interface QuestProps {
@@ -18,9 +18,13 @@ export function Quest({ title, description, action }: QuestProps) {
       <span className={classes.quest__description}>
         {description}
       </span>
-      <button type="button" className={classes.quest__button} onClick={() => action()}>
-        Начать
-      </button>
+      <ActionButton
+        text="Начать"
+        size={ActionButtonSizes.lg}
+        variant={ActionButtonVariants.primary}
+        className={classes.country__btn}
+        onClick={() => action()}
+      />
     </div>
   );
 }

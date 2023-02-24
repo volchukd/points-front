@@ -1,4 +1,5 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import { Slider } from '../common/Slider';
 import { Stories } from './Stories/Stories';
 import { Actual } from './Actual';
@@ -17,13 +18,13 @@ const stories = storiesData.map((item) => (
   />
 ));
 
-const questData = {
-  title: 'Переезд',
-  description: 'Проведем за руку по всем задачам для переезда и первого времени в новом месте',
-  action: () => console.log('Квест "Переезд" запущен'),
-};
-
 export function Dashboard() {
+  const navigate = useNavigate();
+  const questData = {
+    title: 'Переезд',
+    description: 'Проведем за руку по всем задачам для переезда и первого времени в новом месте',
+    action: () => navigate('/onboarding'),
+  };
   return (
     <div className={classes.dashboard}>
       <div className={classes.dashboard__header}>
