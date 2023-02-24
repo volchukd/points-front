@@ -8,12 +8,14 @@ import {
 import { Main } from '../Main';
 import { OnBoarding } from '../OnBoarding';
 import { CountryPage } from '../OnBoarding/CountryPage/CountryPage';
+import { Country } from './Country/Country';
 
 // eslint-disable-next-line no-shadow
 enum MainRoutes {
   MAIN = '/',
   ONBOARDING = '/onboarding',
-  COUNTRY = '/country/:countryName'
+  COUNTRY = '/country/:countryName',
+  SELECTCOUNTRY = '/select-country'
 }
 
 export const routes: RouteObject[] = [
@@ -28,6 +30,10 @@ export const routes: RouteObject[] = [
   {
     path: MainRoutes.COUNTRY,
     element: <CountryPage />,
+  },
+  {
+    path: MainRoutes.SELECTCOUNTRY,
+    element: <Country />,
   },
 ];
 
