@@ -1,14 +1,16 @@
 import React from 'react';
 import { Slider } from '../../common/Slider';
-import { ActualCard } from './ActualCard/ActualCard';
+import { ActualCard } from '../../common/ActualCard';
 import classes from './Actual.module.scss';
 
+interface ActualData {
+  id: string;
+  imageUrl: string;
+  text: string;
+}
+
 interface ActualProps {
-  data: {
-    id: string;
-    imageUrl: string;
-    text: string;
-  }[];
+  data: ActualData[];
 }
 
 export function Actual({ data }: ActualProps) {
