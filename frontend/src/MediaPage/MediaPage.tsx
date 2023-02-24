@@ -2,6 +2,7 @@ import React from 'react';
 
 import arrowRight from './arrowRight.svg';
 import classes from './MediaPage.module.scss';
+import { Countries } from './Countries';
 
 export function MediaPage() {
   return (
@@ -17,6 +18,10 @@ export function MediaPage() {
             </span>
             <img src={arrowRight} alt="country" />
           </h2>
+
+          <div>
+            <Countries />
+          </div>
 
         </div>
 
