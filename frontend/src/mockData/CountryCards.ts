@@ -3,6 +3,7 @@ import montenegro from './images/montenegro.jpg';
 export const countryCards : {
   id: string,
   countryName: string,
+  countryEnglishName: string,
   townName: string,
   imageUrl: string,
   parameters: {
@@ -16,6 +17,7 @@ export const countryCards : {
   {
     id: 'Qe4Ujyz4Af7dDAGXNHQbX',
     countryName: 'Черногория',
+    countryEnglishName: 'montenegro',
     townName: 'Бар',
     imageUrl: montenegro,
     parameters: {
@@ -29,6 +31,7 @@ export const countryCards : {
   {
     id: 'PxNZncg55Fz25y8KkkwEc',
     countryName: 'Грузия',
+    countryEnglishName: 'georgia',
     townName: 'Тиблиси',
     imageUrl: montenegro,
     parameters: {
@@ -42,6 +45,7 @@ export const countryCards : {
   {
     id: 'kRRrPBt2Sw4sPEwy4yx9N',
     countryName: 'Армения',
+    countryEnglishName: 'armenia',
     townName: 'Ереван',
     imageUrl: montenegro,
     parameters: {
@@ -55,6 +59,7 @@ export const countryCards : {
   {
     id: '9VZFG83uq2HkLVDjkEqEY',
     countryName: 'Турция',
+    countryEnglishName: 'turkey',
     townName: 'Стамбул',
     imageUrl: montenegro,
     parameters: {
