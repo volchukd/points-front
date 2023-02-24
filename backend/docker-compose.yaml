@@ -5,6 +5,8 @@ services:
     command: "-c default_text_search_config=pg_catalog.russian"
     volumes:
       - "${PG_DATA_DIR}/data:/var/lib/postgresql/data"
+    ports: 
+      - "5432:5432"
     environment:
       - POSTGRES_PASSWORD
     restart: always

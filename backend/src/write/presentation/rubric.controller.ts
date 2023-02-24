@@ -7,7 +7,7 @@ export class RubricController {
     constructor(private rubricRepository: RubricRepo) {
     }
 
-    @Post('create')
+    @Post('/create')
     public async createRubric(@Body() rubric : Rubric){
         await this.rubricRepository.createRubric(rubric)
         }
@@ -18,8 +18,15 @@ export class RubricController {
         await this.rubricRepository.deleteRubricId(rubricId)
     }
 
-    @Get()
+    @Get('/:rubricId')
     public async getRubricId(@Param('rubricId') rubricId: string){
         return this.rubricRepository.getRubricId(rubricId)
     }
+
+    @Get()
+    public async getRubrics(){
+        return this.rubricRepository.findAll()
+    }
+
+
 }

@@ -1,6 +1,7 @@
 import {Injectable} from "@nestjs/common";
 import { InfoBlock } from "@prisma/client";
 import { PrismaService } from "src/prisma-client/prisma.service";
+import { InfoBlockModule } from "src/read/info-block/info-block.module";
 
 @Injectable()
 export class InfoBlockRepo {
@@ -12,7 +13,8 @@ export class InfoBlockRepo {
         return this.prisma.infoBlock.updateMany({data:infoBlocks})
     }
 
-    public async getInfoBlockList(id: string[]){
-        return this.prisma.infoBlock.findMany({where: {id: {in:id}}})
+    public async getInfoBlockId(id: string){
+        return this.prisma.infoBlock.findUnique({where: {id: id} })
     }
 }
+

@@ -11,30 +11,30 @@ datasource db {
 }
 
 model Publication {
-  id              String   @id
-  rubric          Rubric   @relation(fields: [rubricId], references: [id])
-  rubricId        String
-  country         Country  @relation(fields: [countryId], references: [id])
-  countryId       String
-  meta            Meta     @relation(fields: [metaId], references: [id])
-  metaId          String
+  id              String   @id @default(uuid())
+  rubric          Rubric?   @relation(fields: [rubricId], references: [id])
+  rubricId        String?
+  country         Country?  @relation(fields: [countryId], references: [id])
+  countryId       String?
+  meta            Meta?     @relation(fields: [metaId], references: [id])
+  metaId          String?
   title           String
   description     String
   image           String
   author          String
-  publicationDate DateTime
+  publicationDate DateTime @default(now())
   isDraft         Boolean  @default(false)
   tags            String
 }
 
 model Meta {
-  id          String        @id
+  id          String        @id  @default(uuid())
   keywords    String
   Publication Publication[]
 }
 
 model Task {
-  id             String       @id
+  id             String       @id  @default(uuid())
   user           User         @relation(fields: [userId], references: [id])
   userId         String
   taskTemplate   TaskTemplate @relation(fields: [taskTemplateId], references: [id])
@@ -46,14 +46,14 @@ model Task {
 }
 
 model TaskTemplate {
-  id               String             @id
+  id               String             @id  @default(uuid())
   title            String
   subquestTemplate SubquestTemplate[]
   Task             Task[]
 }
 
 model InfoBlock {
-  id              String            @id
+  id              String            @id  @default(uuid())
   type            InfoBlockType
   value           Json
   destination     String
@@ -61,7 +61,7 @@ model InfoBlock {
 }
 
 model InfoBlockResult {
-  id          String    @id
+  id          String    @id  @default(uuid())
   user        User      @relation(fields: [userId], references: [id])
   userId      String
   infoBlock   InfoBlock @relation(fields: [infoBlockId], references: [id])
@@ -80,7 +80,7 @@ enum InfoBlockType {
 }
 
 model Country {
-  id            String          @id
+  id            String          @id  @default(uuid())
   title         String
   img           String
   Publication   Publication[]
@@ -88,7 +88,7 @@ model Country {
 }
 
 model User {
-  id              String            @id
+  id              String            @id  @default(uuid())
   name            String
   email           String
   phone           String
@@ -103,14 +103,14 @@ model User {
 }
 
 model UserCredential {
-  id       String @id
+  id       String @id  @default(uuid())
   userId   String
   password String
   user     User[]
 }
 
 model UserDocument {
-  id     String @id
+  id     String @id  @default(uuid())
   user   User   @relation(fields: [userId], references: [id])
   userId String
   type   String
@@ -118,20 +118,20 @@ model UserDocument {
 }
 
 model UserData {
-  id     String @id
+  id     String @id  @default(uuid())
   userId String
   data   Json
   user   User[]
 }
 
 model Rubric {
-  id          String        @id
+  id          String        @id  @default(uuid())
   title       String
   Publication Publication[]
 }
 
 model Quest {
-  id              String        @id
+  id              String        @id  @default(uuid())
   user            User          @relation(fields: [userId], references: [id])
   userId          String
   questTemplateId String
@@ -142,7 +142,7 @@ model Quest {
 }
 
 model QuestTemplate {
-  id            String          @id
+  id            String          @id  @default(uuid())
   name          String
   country       Country         @relation(fields: [countryId], references: [id])
   countryId     String
@@ -151,7 +151,7 @@ model QuestTemplate {
 }
 
 model Subquest {
-  id                 String           @id
+  id                 String           @id  @default(uuid())
   user               User             @relation(fields: [userId], references: [id])
   userId             String
   subquestTemplate   SubquestTemplate @relation(fields: [subquestTemplateId], references: [id])
@@ -164,7 +164,7 @@ model Subquest {
 }
 
 model SubquestTemplate {
-  id              String         @id
+  id              String         @id  @default(uuid())
   name            String
   status          String
   stageTemplate   StageTemplate  @relation(fields: [stageTemplateId], references: [id])
@@ -176,7 +176,7 @@ model SubquestTemplate {
 }
 
 model Stage {
-  id              String        @id
+  id              String        @id  @default(uuid())
   user            User          @relation(fields: [userId], references: [id])
   userId          String
   stageTemplate   StageTemplate @relation(fields: [stageTemplateId], references: [id])
@@ -189,7 +189,7 @@ model Stage {
 }
 
 model StageTemplate {
-  id               String             @id
+  id               String             @id  @default(uuid())
   name             String
   questTemplate    QuestTemplate      @relation(fields: [questTemplateId], references: [id])
   questTemplateId  String

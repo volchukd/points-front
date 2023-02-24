@@ -8,6 +8,10 @@ export class RubricRepo {
     constructor(
         private prisma: PrismaService){}
 
+    async findAll(): Promise<Rubric[]> {
+        return this.prisma.rubric.findMany();
+        }
+
     public async createRubric(rubric: Rubric){
         return this.prisma.rubric.create({data: rubric})
     }
