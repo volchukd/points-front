@@ -22,7 +22,7 @@ export class PublicationRepo {
     }
 
     public async getPublication(publicationId: string) {
-          return this.prisma.publication.findMany({where:{id: publicationId}})
+          return this.prisma.publication.findUnique({where:{id: publicationId}, include:{InfoBlockToContentEntity: {include: {infoBlock: true}}}})
     }
 
     public async createPublication(publication: Publication){
