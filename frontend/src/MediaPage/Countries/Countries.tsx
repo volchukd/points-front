@@ -27,16 +27,20 @@ export function Countries(
     />
   ));
 
+  const bigInfoSlider = [
+    <BigInfoCard
+      title="Здесь будет чуть сложнее, но дешево (относительно) и дожди всего 6 дней в году."
+      img={montenegro}
+      tags={tags}
+    />,
+  ];
+
   return (
     <div className={classes.countries}>
 
       <Slider elements={actualDataSlider} />
 
-      <BigInfoCard
-        title="Здесь будет чуть сложнее, но дешево (относительно) и дожди всего 6 дней в году."
-        img={montenegro}
-        tags={tags}
-      />
+      <Slider elements={bigInfoSlider} />
     </div>
   );
 }
