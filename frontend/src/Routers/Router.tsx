@@ -7,11 +7,13 @@ import {
 
 import { Main } from '../Main';
 import { MediaPage } from '../MediaPage';
+import { MediaArticle } from '../MediaArticle';
 
 // eslint-disable-next-line no-shadow
 enum MainRoutes {
   MAIN = '/',
-  MEDIA = '/media'
+  MEDIA = '/media',
+  MEDIAARTICLE = '/media-article/:id',
 }
 
 export const routes: RouteObject[] = [
@@ -22,6 +24,10 @@ export const routes: RouteObject[] = [
   {
     path: MainRoutes.MEDIA,
     element: <MediaPage />,
+  },
+  {
+    path: MainRoutes.MEDIAARTICLE,
+    element: <MediaArticle />,
   },
 ];
 
