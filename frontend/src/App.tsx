@@ -7,13 +7,7 @@ import './root.css';
 
 function App() {
   return (
-    <>
-      <Router />
-
-      <Menu />
-
-    </>
-
+    <Router />
   );
 }
 
