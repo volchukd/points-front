@@ -43,7 +43,9 @@ export function OnBoarding() {
           Пройдите опрос, чтоб мы знали, с чем вам нужно помочь
         </span>
         <div className={classes.onboarding__progressbar}>
-          <ProgressBar progress={30} />
+          <ProgressBar
+            progress={30}
+          />
         </div>
         <div className={classes.onboarding__fields}>
           {dataNum.question}

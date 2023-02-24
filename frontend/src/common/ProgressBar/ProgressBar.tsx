@@ -4,19 +4,50 @@ import classes from './ProgressBar.module.scss';
 
 interface Props {
   progress: number;
+  maxProgress?: number;
+  backgroundColor?: string;
   className?: string;
 }
 
-export function ProgressBar({ progress, className }: Props) {
-  let validProgress = progress;
-  if (validProgress > 100) {
-    validProgress = 100;
-  } else if (validProgress < 0) {
-    validProgress = 0;
-  }
+export function ProgressBar(
+  {
+    progress,
+    maxProgress,
+    backgroundColor = '#F1F7FF',
+    className,
+  }: Props,
+) {
+  const validProgress = getProgressFromMaxProgress(
+    progress,
+    maxProgress,
+  );
+
   return (
-    <div className={cs(classes.progressbar, className)} style={{ width: `${validProgress}%` }}>
-      <div className={classes.progressbar__line} style={{ width: `${10000 / validProgress}%` }} />
+    <div
+      className={cs(classes.progressbar, className)}
+      style={{ width: '100%' }}
+    >
+      <div
+        className={classes.progressbar__line}
+        style={{ width: '100%' }}
+      />
+      <div
+        className={classes.progressbar__overlay}
+        style={{
+          width: `${100 - validProgress}%`,
+          backgroundColor,
+        }}
+      />
     </div>
   );
+}
+
+function getProgressFromMaxProgress(
+  currentProgress: number,
+  maxProgress?: number,
+) {
+  if (maxProgress) {
+    return Math.round((currentProgress / maxProgress) * 100);
+  }
+  return currentProgress;
 }
