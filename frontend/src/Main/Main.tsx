@@ -1,6 +1,5 @@
 import React from 'react';
-
-import { Dashboard } from '../Dashboard';
+import { Outlet } from 'react-router-dom';
 import { Footer, Menu } from '../Footer';
 
 import classes from './Main.module.scss';
@@ -8,7 +7,7 @@ import classes from './Main.module.scss';
 export function Main() {
   return (
     <div className={classes.main}>
-      <Dashboard />
+      <Outlet />
       <Footer>
         <Menu />
       </Footer>

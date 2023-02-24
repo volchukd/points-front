@@ -6,6 +6,7 @@ import {
 } from 'react-router-dom';
 
 import { Main } from '../Main';
+import { Dashboard } from '../Dashboard';
 import { MediaPage } from '../MediaPage';
 import { MediaArticle } from '../MediaArticle';
 import { OnBoarding } from '../OnBoarding';
@@ -15,7 +16,11 @@ import { Country } from '../OnBoarding/Country/Country';
 // eslint-disable-next-line no-shadow
 enum MainRoutes {
   MAIN = '/',
+  DASHBOARD = '/',
+  SERVICES = '/services',
+  QUESTS = '/quests',
   MEDIA = '/media',
+  PROFILE = '/profile',
   MEDIAARTICLE = '/media-article/:id',
   ONBOARDING = '/onboarding',
   COUNTRY = '/country/:countryName',
@@ -26,10 +31,28 @@ export const routes: RouteObject[] = [
   {
     path: MainRoutes.MAIN,
     element: <Main />,
-  },
-  {
-    path: MainRoutes.MEDIA,
-    element: <MediaPage />,
+    children: [
+      {
+        path: MainRoutes.DASHBOARD,
+        element: <Dashboard />,
+      },
+      {
+        path: MainRoutes.SERVICES,
+        element: <Dashboard />,
+      },
+      {
+        path: MainRoutes.QUESTS,
+        element: <Dashboard />,
+      },
+      {
+        path: MainRoutes.MEDIA,
+        element: <MediaPage />,
+      },
+      {
+        path: MainRoutes.PROFILE,
+        element: <Dashboard />,
+      },
+    ],
   },
   {
     path: MainRoutes.MEDIAARTICLE,
