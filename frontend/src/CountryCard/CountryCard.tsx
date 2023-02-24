@@ -1,24 +1,41 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 
 import classes from './CountryCard.module.scss';
 import { ProgressBar } from '../common/ProgressBar';
-import imgContry from './img.png';
 import iconPlane from './icons/plane.svg';
 import iconApple from './icons/apple.svg';
 import iconHome from './icons/home.svg';
 import iconWeather from './icons/weather.svg';
 import iconAnimal from './icons/animal.svg';
 
-export function CountryCard() {
+interface Props {
+  countryName: string,
+  countryEnglishName: string,
+  townName: string,
+  imageUrl: string,
+  parameters: {
+    flightCost: number,
+    foodCost: number,
+    flatCost: number,
+    weather: string,
+    pet: number,
+  },
+}
+
+export function CountryCard({
+  countryName, countryEnglishName, townName, imageUrl, parameters,
+}: Props) {
+  const navigate = useNavigate();
   return (
-    <div className={classes.card}>
+    <button className={classes.card} type="button" onClick={() => navigate(`/country/${countryEnglishName}`)}>
       <div className={classes.card__name}>
-        <div className={classes.card__country}>Грузия:</div>
-        <div className={classes.card__city}>Тбилиси</div>
+        <div className={classes.card__country}>{`${townName}:`}</div>
+        <div className={classes.card__city}>{countryName}</div>
       </div>
       <div className={classes.card__container}>
         <div className={classes.card__img}>
-          <img src={imgContry} alt="ddd" />
+          <img src={imageUrl} alt="ddd" />
         </div>
         <div className={classes.card__wrapper}>
           <div className={classes.card__item}>
@@ -26,38 +43,38 @@ export function CountryCard() {
             <div className={classes.card__progressbar}>
               <ProgressBar progress={50} />
             </div>
-            300 $
+            {`${parameters.flightCost} $`}
           </div>
           <div className={classes.card__item}>
             <img src={iconApple} alt="apple" />
             <div className={classes.card__progressbar}>
               <ProgressBar progress={40} />
             </div>
-            340 $
+            {`${parameters.foodCost} $`}
           </div>
           <div className={classes.card__item}>
             <img src={iconHome} alt="home" />
             <div className={classes.card__progressbar}>
               <ProgressBar progress={60} />
             </div>
-            1 000 $ / мес
+            {`${parameters.flatCost} $ / мес`}
           </div>
           <div className={classes.card__item}>
             <img src={iconWeather} alt="weather" />
             <div className={classes.card__progressbar}>
               <ProgressBar progress={30} />
             </div>
-            + 28
+            {parameters.weather}
           </div>
           <div className={classes.card__item}>
             <img src={iconAnimal} alt="animal" />
             <div className={classes.card__progressbar}>
               <ProgressBar progress={50} />
             </div>
-            5/10
+            {parameters.pet}
           </div>
         </div>
       </div>
-    </div>
+    </button>
   );
 }
