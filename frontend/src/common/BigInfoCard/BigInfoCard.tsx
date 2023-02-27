@@ -3,15 +3,13 @@ import React from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Tag } from '../Tag';
 
-import { mediaArticles } from '../../mockData';
-
 import classes from './BigInfoCard.module.scss';
 
 interface Props {
   title: string;
   img: string;
-  tags?: string[],
-  atrIndex?: number,
+  tags?: string[];
+  articleId: string;
 }
 
 export function BigInfoCard(
@@ -19,17 +17,20 @@ export function BigInfoCard(
     title,
     img,
     tags,
-    atrIndex = 0,
+    articleId,
   }: Props,
 ) {
   const navigate = useNavigate();
-  const currentArticle = mediaArticles[atrIndex];
+  const croppedTags = tags?.slice(0, 2);
+  if (tags && tags.length > 2) {
+    croppedTags?.push('Ещё теги');
+  }
   return (
     // eslint-disable-next-line jsx-a11y/no-static-element-interactions
     <div
       className={classes.infoCard}
-      onClick={() => navigate(`/media-article/${currentArticle.id}`)}
-      onKeyDown={() => navigate(`/media-article/${currentArticle.id}`)}
+      onClick={() => navigate(`/media-article/${articleId}`)}
+      onKeyDown={() => navigate(`/media-article/${articleId}`)}
     >
 
       <div
@@ -48,7 +49,7 @@ export function BigInfoCard(
         <div className={classes.infoCard__tags}>
 
           {
-            tags?.length && tags.map((tag, index) => (
+            croppedTags?.length && croppedTags.map((tag, index) => (
               <Tag
                 key={tag}
                 withBackground={index === 0}
