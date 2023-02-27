@@ -9,11 +9,11 @@ import classes from './MediaBlock.module.scss';
 
 import arrowRight from '../arrowRight.svg';
 
-import { ActualData, MediaCardData } from '../MediaPageInterfaces';
+import { MediaCardData } from '../MediaPageInterfaces';
 
 interface Props {
-  title: string;
-  smallCards?: ActualData[] | undefined;
+  title?: string | undefined;
+  smallCards?: MediaCardData[] | undefined;
   bigCards?: MediaCardData[] | undefined;
 }
 
@@ -22,9 +22,9 @@ export function MediaBlock({ title, smallCards, bigCards }: Props) {
   const smallCardsElements = smallCards?.map((item) => (
     <ActualCard
       key={item.id}
-      text={item.text}
+      text={item.title}
       imageUrl={item.imageUrl}
-      action={() => navigate(`/media-article/${bigCards ? bigCards[0]?.articleId : '4jnpDn3y9Gt65bxkne5GH'}`)}
+      action={() => navigate(`/media-article/${item.articleId}`)}
     />
   ));
   const bigCardsElements = bigCards?.map((item) => (
@@ -38,12 +38,14 @@ export function MediaBlock({ title, smallCards, bigCards }: Props) {
   ));
   return (
     <div className={classes.mediaBlock}>
-      <h2 className={classes.mediaBlock__title}>
-        <span>
-          {title}
-        </span>
-        <img src={arrowRight} alt={title} />
-      </h2>
+      {!title ? null : (
+        <h2 className={classes.mediaBlock__title}>
+          <span>
+            {title}
+          </span>
+          <img src={arrowRight} alt={title} />
+        </h2>
+      )}
       {!smallCardsElements ? null : (
         <div className={classes.mediaBlock__smallCards}>
           <Slider elements={smallCardsElements} />
