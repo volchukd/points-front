@@ -14,7 +14,11 @@ export function ActualCard({ imageUrl, text, action }: ActualCardProps) {
       <div className={classes.actualCard__thumbnail}>
         <img src={imageUrl} alt={text} />
       </div>
-      <div className={classes.actualCard__description}>{text}</div>
+      <div className={classes.actualCard__description}>
+        <span className={classes.actualCard__descriptionText}>
+          {text}
+        </span>
+      </div>
     </button>
   );
 }
