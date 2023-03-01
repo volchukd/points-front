@@ -7,12 +7,14 @@ import { Tag } from '../common/Tag';
 import { Footer } from '../Footer';
 import arrowRight from './arrowRight.svg';
 
-const tags = ['Переезд', 'Грузия'];
-
 export function MediaArticle() {
   const { id } = useParams();
   const navigate = useNavigate();
   const currentArticle = mediaArticles.find((media) => media.id === id);
+  const tags = currentArticle?.tags.slice(0, 2);
+  if (currentArticle?.tags && currentArticle.tags.length > 2) {
+    tags?.push('Ещё теги');
+  }
   return (
     <>
       {
@@ -49,7 +51,7 @@ export function MediaArticle() {
               <div className={classes.media__tags}>
 
                 {
-                  tags.map((tag, index) => (
+                  !tags ? null : tags.map((tag, index) => (
                     <Tag
                       key={tag}
                       withBackground={index === 0}

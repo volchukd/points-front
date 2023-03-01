@@ -8,6 +8,7 @@ export const mediaArticles: {
   author: string,
   date: string,
   hasImage: boolean,
+  tags: string[],
 }[] = [
   {
     id: '4jnpDn3y9Gt65bxkne5GH',
@@ -18,5 +19,6 @@ export const mediaArticles: {
     date: '21.9.2022',
     image: montenegro,
     hasImage: true,
+    tags: ['Переезд', 'Грузия', 'тег', 'тег'],
   },
 ];

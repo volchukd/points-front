@@ -5,15 +5,20 @@ import classes from './ActualCard.module.scss';
 interface ActualCardProps {
   imageUrl: string;
   text: string;
+  action?: () => void;
 }
 
-export function ActualCard({ imageUrl, text }: ActualCardProps) {
+export function ActualCard({ imageUrl, text, action }: ActualCardProps) {
   return (
-    <button type="button" className={classes.actualCard}>
+    <button type="button" className={classes.actualCard} onClick={action ? () => action() : undefined}>
       <div className={classes.actualCard__thumbnail}>
         <img src={imageUrl} alt={text} />
       </div>
-      <div className={classes.actualCard__description}>{text}</div>
+      <div className={classes.actualCard__description}>
+        <span className={classes.actualCard__descriptionText}>
+          {text}
+        </span>
+      </div>
     </button>
   );
 }

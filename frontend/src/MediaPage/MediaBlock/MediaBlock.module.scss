@@ -1,0 +1,15 @@
+.mediaBlock {
+    &__title {
+        font-family: RaleWay, sans-serif;
+        font-size: 20px;
+        font-weight: bold;
+        color: var(--txt-color);
+        display: flex;
+        gap: 9px;
+        align-items: baseline;
+        margin-bottom: 8px;
+    }
+    &__smallCards:not(:last-child) {
+        margin-bottom: 16px;
+    }
+}
