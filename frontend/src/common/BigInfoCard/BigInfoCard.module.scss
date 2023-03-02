@@ -1,6 +1,7 @@
 .infoCard {
     width: 330px;
-    min-height: 324px;
+    //min-height: 300px;
+    min-width: 330px;
     background-color: var(--white-005);
 
     border-radius: 15px;
@@ -13,13 +14,13 @@
     height: 183px;
 
     background-repeat: no-repeat;
-    background-size: contain;
+    background-size: cover;
 
     border-radius: 15px 15px 0 0;
 }
 
 .infoCard__content {
-    padding: 20px 18px 18px 18px;
+    padding: 20px 18px 22px 18px;
 
     display: flex;
     flex-direction: column;

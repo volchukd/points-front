@@ -1,7 +1,12 @@
 import React from 'react';
 import { MediaBlock } from './MediaBlock';
 import classes from './MediaPage.module.scss';
-import { mediaCards } from '../mockData';
+import {
+  mediaCardsCountries,
+  mediaCardsActual,
+  mediaCardsmontenegro,
+  mediaCardsAll,
+} from '../mockData';
 
 export function MediaPage() {
   return (
@@ -9,17 +14,20 @@ export function MediaPage() {
       <div className={classes.media}>
         <MediaBlock
           title="Страны"
-          smallCards={mediaCards}
-          bigCards={mediaCards}
+          // smallCards={mediaCards}
+          bigCards={mediaCardsCountries}
         />
         <MediaBlock
           title="Актуальное"
-          smallCards={mediaCards}
+          smallCards={mediaCardsActual}
         />
         <MediaBlock
-          title="Переезд"
-          smallCards={mediaCards}
-          bigCards={mediaCards}
+          title="Черногория"
+          bigCards={mediaCardsmontenegro}
+        />
+        <MediaBlock
+          title="Все публикации"
+          smallCards={mediaCardsAll}
         />
       </div>
     </div>

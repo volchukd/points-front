@@ -4,6 +4,10 @@ import classes from './Country.module.scss';
 import { countryCards } from '../../mockData';
 import { CountryCard } from '../../CountryCard';
 
+interface CountryProps {
+  displayHeader?: boolean | React.ReactNode;
+}
+
 const cards = countryCards.map((item) => (
   <CountryCard
     key={item.id}
@@ -15,13 +19,15 @@ const cards = countryCards.map((item) => (
   />
 ));
 
-export function Country() {
+export function Country({ displayHeader }: CountryProps) {
   return (
     <div className={classes.country}>
-      <Header text="Страна" />
+      { displayHeader ? <Header text="Страна" /> : null}
       <div className={classes.country__container}>
         {cards}
       </div>
     </div>
   );
 }
+
+Country.defaultProps = { displayHeader: true };

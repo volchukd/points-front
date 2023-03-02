@@ -14,16 +14,13 @@ export function Menu() {
           <MenuButton label="Главное" icon={<icons.main />} to="/" />
         </li>
         <li>
-          <MenuButton label="Услуги" icon={<icons.services />} to="/services" />
+          <MenuButton label="Страны" icon={<icons.services />} to="/services" />
         </li>
         <li>
           <MenuButton label="Квесты" icon={<icons.quests />} to="/quests" />
         </li>
         <li>
           <MenuButton label="Медиа" icon={<icons.media />} to="/media" />
-        </li>
-        <li>
-          <MenuButton label="Профиль" icon={<icons.profile />} to="/profile" />
         </li>
       </ul>
     </nav>

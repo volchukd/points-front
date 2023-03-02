@@ -1,4 +1,4 @@
-import montenegro from './images/montenegro.jpg';
+import montenegro from './images/media/montenegro.jpg';
 
 export const countryCards : {
   id: string,
@@ -15,10 +15,10 @@ export const countryCards : {
   },
 }[] = [
   {
-    id: 'Qe4Ujyz4Af7dDAGXNHQbX',
+    id: 'montenegro',
     countryName: 'Черногория',
     countryEnglishName: 'montenegro',
-    townName: 'Бар',
+    townName: 'Будва',
     imageUrl: montenegro,
     parameters: {
       flightCost: 500,
@@ -29,38 +29,38 @@ export const countryCards : {
     },
   },
   {
-    id: 'PxNZncg55Fz25y8KkkwEc',
-    countryName: 'Грузия',
-    countryEnglishName: 'georgia',
-    townName: 'Тиблиси',
-    imageUrl: montenegro,
-    parameters: {
-      flightCost: 200,
-      foodCost: 460,
-      flatCost: 800,
-      weather: '+23',
-      pet: 7,
-    },
-  },
-  {
-    id: 'kRRrPBt2Sw4sPEwy4yx9N',
-    countryName: 'Армения',
-    countryEnglishName: 'armenia',
-    townName: 'Ереван',
-    imageUrl: montenegro,
-    parameters: {
-      flightCost: 200,
-      foodCost: 350,
-      flatCost: 600,
-      weather: '+24',
-      pet: 4,
-    },
-  },
-  {
-    id: '9VZFG83uq2HkLVDjkEqEY',
+    id: 'turkey',
     countryName: 'Турция',
     countryEnglishName: 'turkey',
     townName: 'Стамбул',
+    imageUrl: montenegro,
+    parameters: {
+      flightCost: 300,
+      foodCost: 500,
+      flatCost: 1000,
+      weather: '+28',
+      pet: 6,
+    },
+  },
+  {
+    id: 'kazakhstan',
+    countryName: 'Казахстан',
+    countryEnglishName: 'kazakhstan',
+    townName: 'Астана',
+    imageUrl: montenegro,
+    parameters: {
+      flightCost: 300,
+      foodCost: 500,
+      flatCost: 1000,
+      weather: '+28',
+      pet: 6,
+    },
+  },
+  {
+    id: 'kazakhstan',
+    countryName: 'Казахстан',
+    countryEnglishName: 'kazakhstan',
+    townName: 'Алматы',
     imageUrl: montenegro,
     parameters: {
       flightCost: 300,
