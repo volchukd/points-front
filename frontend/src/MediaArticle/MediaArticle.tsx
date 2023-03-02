@@ -1,7 +1,7 @@
 import React from 'react';
 
 import { useNavigate, useParams } from 'react-router-dom';
-import { mediaArticles } from '../mockData';
+import { mediaCards } from '../mockData';
 import classes from './MediaArticle.module.scss';
 import { Tag } from '../common/Tag';
 import { Footer } from '../Footer';
@@ -10,11 +10,11 @@ import arrowRight from './arrowRight.svg';
 export function MediaArticle() {
   const { id } = useParams();
   const navigate = useNavigate();
-  const currentArticle = mediaArticles.find((media) => media.id === id);
+  const currentArticle = mediaCards.find((media) => media.id === id);
   const tags = currentArticle?.tags.slice(0, 2);
-  if (currentArticle?.tags && currentArticle.tags.length > 2) {
-    tags?.push('Ещё теги');
-  }
+  // if (currentArticle?.tags && currentArticle.tags.length > 2) {
+  //   tags?.push('Ещё теги');
+  // }
   return (
     <>
       {
@@ -25,7 +25,7 @@ export function MediaArticle() {
               <div
                 className={classes.media__img}
                 style={{
-                  backgroundImage: `url("${currentArticle.image}")`,
+                  backgroundImage: `url("${currentArticle.imageUrl}")`,
                 }}
               />
             )}
@@ -44,9 +44,10 @@ export function MediaArticle() {
 
               </div>
 
-              <div className={classes.media__title}>
-                {currentArticle.title}
-              </div>
+              <div
+                className={classes.media__title}
+                dangerouslySetInnerHTML={{ __html: currentArticle.title }}
+              />
 
               <div className={classes.media__tags}>
 
@@ -75,11 +76,19 @@ export function MediaArticle() {
 
               <button
                 type="button"
-                className={classes.media__footer_btn}
-                onClick={() => navigate('/media')}
+                className={classes.media__footer_btn_back}
+                onClick={() => window.history.back()}
               >
                 <img src={arrowRight} alt="back" />
-                К статьям
+                Назад
+              </button>
+
+              <button
+                type="button"
+                className={classes.media__footer_btn_main}
+                onClick={() => navigate('/')}
+              >
+                На главную
               </button>
 
             </Footer>

@@ -22,9 +22,9 @@ export function BigInfoCard(
 ) {
   const navigate = useNavigate();
   const croppedTags = tags?.slice(0, 2);
-  if (tags && tags.length > 2) {
-    croppedTags?.push('Ещё теги');
-  }
+  // if (tags && tags.length > 2) {
+  //   croppedTags?.push('ещё теги');
+  // }
   return (
     // eslint-disable-next-line jsx-a11y/no-static-element-interactions
     <div
@@ -42,9 +42,10 @@ export function BigInfoCard(
 
       <div className={classes.infoCard__content}>
 
-        <h2 className={classes.infoCard__title}>
-          { title }
-        </h2>
+        <h2
+          className={classes.infoCard__title}
+          dangerouslySetInnerHTML={{ __html: title }}
+        />
 
         <div className={classes.infoCard__tags}>
 

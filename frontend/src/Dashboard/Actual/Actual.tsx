@@ -1,4 +1,5 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import { Slider } from '../../common/Slider';
 import { ActualCard } from '../../common/ActualCard';
 import classes from './Actual.module.scss';
@@ -6,7 +7,7 @@ import classes from './Actual.module.scss';
 interface ActualData {
   id: string;
   imageUrl: string;
-  text: string;
+  title: string;
 }
 
 interface ActualProps {
@@ -14,11 +15,13 @@ interface ActualProps {
 }
 
 export function Actual({ data }: ActualProps) {
+  const navigate = useNavigate();
   const cards = data.map((item) => (
     <ActualCard
       imageUrl={item.imageUrl}
-      text={item.text}
+      text={item.title}
       key={item.id}
+      action={() => navigate(`/media-article/${item.id}`)}
     />
   ));
 

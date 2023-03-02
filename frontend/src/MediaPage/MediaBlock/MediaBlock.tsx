@@ -24,7 +24,7 @@ export function MediaBlock({ title, smallCards, bigCards }: Props) {
       key={item.id}
       text={item.title}
       imageUrl={item.imageUrl}
-      action={() => navigate(`/media-article/${item.articleId}`)}
+      action={() => navigate(`/media-article/${item.id}`)}
     />
   ));
   const bigCardsElements = bigCards?.map((item) => (
@@ -33,7 +33,7 @@ export function MediaBlock({ title, smallCards, bigCards }: Props) {
       title={item.title}
       img={item.imageUrl}
       tags={item.tags}
-      articleId={item.articleId}
+      articleId={item.id}
     />
   ));
   return (

@@ -8,6 +8,8 @@ import {
 import { Main } from '../Main';
 import { Dashboard } from '../Dashboard';
 import { MediaPage } from '../MediaPage';
+import { QuestPage } from '../QuestPage';
+import { ProfilePage } from '../ProfilePage';
 import { MediaArticle } from '../MediaArticle';
 import { OnBoarding } from '../OnBoarding';
 import { CountryPage } from '../OnBoarding/CountryPage/CountryPage';
@@ -38,11 +40,11 @@ export const routes: RouteObject[] = [
       },
       {
         path: MainRoutes.SERVICES,
-        element: <Dashboard />,
+        element: <Country displayHeader={false} />,
       },
       {
         path: MainRoutes.QUESTS,
-        element: <Dashboard />,
+        element: <QuestPage />,
       },
       {
         path: MainRoutes.MEDIA,
@@ -50,7 +52,7 @@ export const routes: RouteObject[] = [
       },
       {
         path: MainRoutes.PROFILE,
-        element: <Dashboard />,
+        element: <ProfilePage />,
       },
     ],
   },
