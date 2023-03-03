@@ -1,5 +1,6 @@
 import { Injectable } from "@nestjs/common";
-import { Rubric } from "@prisma/client";
+import { InfoBlock, Publication, Rubric } from "@prisma/client";
+import { title } from "process";
 import { PrismaService } from "src/prisma-client/prisma.service";
 
 
@@ -16,13 +17,15 @@ export class RubricRepo {
         return this.prisma.rubric.create({data: rubric})
     }
 
-    public async deleteRubricId(rubricId: string){
+    public async deleteRubricById(rubricId: string){
         return this.prisma.rubric.delete({where:{id: rubricId}})
     }
 
     public async getRubricId(rubricId: string){
-        return this.prisma.rubric.findMany({where:{id: rubricId}})
+        return this.prisma.rubric.findUnique( {where:{id: rubricId}, include:{Publication: true}})
     }
 
-
+    public async editRubric(rubricId: string){
+        return this.prisma.rubric.update({where:{id: rubricId}, data: title})
+    }
 }

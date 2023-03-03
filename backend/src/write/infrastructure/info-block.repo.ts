@@ -9,7 +9,11 @@ export class InfoBlockRepo {
         private prisma: PrismaService
     ) {}
 
-    public async updateInfoBlock(infoBlocks: InfoBlock[]){
+    public async createInfoBlock(infoBlock: InfoBlock){
+        return this.prisma.infoBlock.create({data: infoBlock})
+    }
+
+    public async updateInfoBlocks(infoBlocks: InfoBlock[]){
         return this.prisma.infoBlock.updateMany({data:infoBlocks})
     }
 

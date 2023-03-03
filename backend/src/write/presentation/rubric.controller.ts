@@ -1,4 +1,4 @@
-import { Body, Controller, Delete, Get, Param, Post } from "@nestjs/common";
+import { Body, Controller, Delete, Get, Param, Post, Put } from "@nestjs/common";
 import { RubricRepo } from "../infrastructure/rubric.repo";
 import { Rubric } from "@prisma/client";
 
@@ -14,8 +14,8 @@ export class RubricController {
         
     
     @Delete('/:rubricId/delete')
-    public async deleteRubricId(@Param('rubricId') rubricId: string){
-        await this.rubricRepository.deleteRubricId(rubricId)
+    public async deleteRubricById(@Param('rubricId') rubricId: string){
+        await this.rubricRepository.deleteRubricById(rubricId)
     }
 
     @Get('/:rubricId')
@@ -28,5 +28,8 @@ export class RubricController {
         return this.rubricRepository.findAll()
     }
 
-
+    @Put('/:ribricId')
+    public async editRubric(@Param('rubricId') rubricId: string){
+        return this.rubricRepository.editRubric(rubricId)
+    }
 }
