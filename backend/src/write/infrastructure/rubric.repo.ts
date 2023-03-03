@@ -21,7 +21,7 @@ export class RubricRepo {
     }
 
     public async getRubricId(rubricId: string){
-        return this.prisma.rubric.findUnique({where:{id: rubricId}, include:{Publication: true}})
+        return this.prisma.rubric.findMany({where:{id: rubricId}})
     }
 
 
