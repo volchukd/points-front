@@ -1,0 +1,23 @@
+.questpage {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    &__content {
+        display: flex;
+        flex-direction: column;
+        background: var(--blue-005);
+        border-radius: 15px 15px 0 0;
+        flex-grow: 1;
+        padding: 20px;
+        gap: 21px;
+    }
+    &__title {
+        font-family: 'Raleway';
+        font-style: normal;
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 21px;
+        color: #050556;
+        margin-left: 30%;
+    }
+}
