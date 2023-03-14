@@ -1,0 +1,42 @@
+import React, { useState } from 'react';
+
+import classes from './QuestCard.module.scss';
+import { ReactComponent as Lamp } from './lamp.svg';
+
+interface CardProps {
+  description: string,
+  id: string,
+}
+
+export function QuestCard({ description, id }: CardProps) {
+  const [progress, setProgress] = useState(5);
+
+  type RenderContent = () => JSX.Element | null;
+
+  const renderContent: RenderContent = () => {
+    if (progress === 0) {
+      return (
+        <div>
+          <Lamp className={classes.questcard__lamp} />
+        </div>
+      );
+    } if (progress >= 5) {
+      return (
+        <div className={classes.questcard__done}>
+          5/5
+        </div>
+      );
+    }
+    return null;
+  };
+  return (
+    <div className={classes.questcard}>
+      <div className={classes.questcard__progress}>
+        {renderContent()}
+      </div>
+      <div className={classes.questcard__description}>
+        {description}
+      </div>
+    </div>
+  );
+}
