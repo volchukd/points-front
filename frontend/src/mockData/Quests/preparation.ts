@@ -21,17 +21,17 @@ export const preparation: {
         {
           id: 'fhwejhfiuwehuifahnuae',
           description: 'Cправка о несудимости ',
-          done: false,
+          done: true,
         },
         {
           id: 'fhejhfiuwefgsfdge',
           description: 'Диплом из ВУЗа',
-          done: false,
+          done: true,
         },
         {
           id: 'sdfgsdffdsgdffdgs',
           description: 'Документы из ЗАГСа',
-          done: false,
+          done: true,
         },
         {
           id: 'hgjghjghfjghfjhgfj',

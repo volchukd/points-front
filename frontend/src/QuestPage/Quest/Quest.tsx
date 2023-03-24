@@ -3,6 +3,7 @@ import { useParams } from 'react-router-dom';
 
 import { Header } from '../../OnBoarding/Header/Header';
 import { QuestCard } from '../QuestCard/QuestCard';
+import { SubquestCard } from '../SubquestCard/SubquestCard';
 import { ErrorMessage } from '../ErrorMessage/ErrorMessage';
 
 import { questGroups } from '../../mockData/Quests';
@@ -39,7 +40,14 @@ export function Quest() {
           <>
             <QuestCard id={questData.id} description={questData.description} />
             <div className={classes.quest__subquests}>
-              asdasd
+              {!questData.subquest ? null : questData.subquest.map((item) => (
+                <SubquestCard
+                  key={item.id}
+                  id={item.id}
+                  description={item.description}
+                  done={item.done}
+                />
+              ))}
             </div>
           </>
         ) : (

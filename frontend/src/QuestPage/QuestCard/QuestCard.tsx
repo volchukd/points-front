@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 
 import classes from './QuestCard.module.scss';
-import { ReactComponent as Lamp } from './lamp.svg';
+import { ReactComponent as Lamp } from '../imgs/lamp.svg';
 
 interface CardProps {
   description: string,
