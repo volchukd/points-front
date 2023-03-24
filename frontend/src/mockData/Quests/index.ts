@@ -15,3 +15,5 @@ export const questGroups: {
     }[]
   }[]
 }[] = [preparation, moving, afterMoving];
+
+export { subquest } from './subquests';

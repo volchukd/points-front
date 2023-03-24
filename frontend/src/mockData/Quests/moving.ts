@@ -15,7 +15,7 @@ export const moving: {
   title: 'Переезд',
   cards: [
     {
-      id: 'dsfkdslgk',
+      id: '1k298d034',
       description: 'Подготовка окончена, пока переезжать 😀',
     },
   ],

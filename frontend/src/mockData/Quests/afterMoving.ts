@@ -15,11 +15,11 @@ export const afterMoving: {
   title: 'После переезда',
   cards: [
     {
-      id: 'dsfkdslgk',
+      id: 'sg890d45t',
       description: 'Самое важное после переезда',
     },
     {
-      id: 'dfjsadklfjkds',
+      id: 'sg899s0gdf8',
       description: 'Получение ВНЖ',
     },
   ],
