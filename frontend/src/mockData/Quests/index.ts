@@ -1,6 +1,6 @@
-import { preparation } from './preparation';
-import { moving } from './moving';
-import { afterMoving } from './afterMoving';
+import { preparation } from './preparationGroup';
+import { moving } from './movingGroup';
+import { afterMoving } from './afterMovingGroup';
 
 export const questGroups: {
   id: string,
