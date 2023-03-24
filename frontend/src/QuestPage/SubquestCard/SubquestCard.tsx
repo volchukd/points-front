@@ -14,23 +14,17 @@ interface Props {
 
 export function SubquestCard({ id, description, done }: Props) {
   return (
-    <div className={classes.subquestCard}>
-      <div className={cn(classes.subquestCard__iconWrapper, {
-        [classes.subquestCard__iconWrapper_active]: done,
-      })}
-      >
+    <div className={cn(classes.subquestCard, {
+      [classes.subquestCard_active]: done,
+    })}
+    >
+      <div className={classes.subquestCard__iconWrapper}>
         <div className={classes.subquestCard__icon}>
           <img src={done ? checkbox : lamp} alt="subquest card icon" />
         </div>
       </div>
-      <div className={cn(classes.subquestCard__descriptionWrapper, {
-        [classes.subquestCard__descriptionWrapper_active]: done,
-      })}
-      >
-        <div className={cn(classes.subquestCard__description, {
-          [classes.subquestCard__description_active]: done,
-        })}
-        >
+      <div className={classes.subquestCard__descriptionWrapper}>
+        <div className={classes.subquestCard__description}>
           {description}
         </div>
       </div>

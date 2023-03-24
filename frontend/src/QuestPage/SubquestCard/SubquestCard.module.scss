@@ -4,30 +4,11 @@
     align-items: center;
     gap: 20px;
     // -webkit-tap-highlight-color: transparent;
-    &:first-of-type {
-        .subquestCard__iconWrapper_active::before {
-            height: 34px;
-        }
-    }
     &__iconWrapper {
         padding: 9px;
         border-radius: 10px;
         background-color: var(--white-005);
         box-shadow: var(--shadow-down-s);
-        &_active {
-            position: relative;
-            background-color: var(--blue-100);
-            &::before {
-                content: '';
-                position: absolute;
-                height: 18px;
-                width: 4px;
-                background-color: var(--blue-100);
-                bottom: 96%;
-                left: 50%;
-                transform: translateX(-50%);
-            }
-        }
     }
     &__icon {
         position: relative;
@@ -48,9 +29,6 @@
         border-radius: 10px;
         box-shadow: var(--shadow-down-s);
         background-color: var(--white-005);
-        &_active {
-            background-color: var(--blue-100);
-        }
     }
     &__description {
         display: -webkit-box;
@@ -60,9 +38,36 @@
         font-family: RaleWay, serif;
         line-height: 19px;
         color: var(--txt-color);
-        &_active {
-            color: var(--white-005);
-            font-weight: 700;
+    }
+    &_active {
+        .subquestCard {
+            &__iconWrapper {
+                position: relative;
+                z-index: 1;
+                background-color: var(--blue-100);
+            }
+            &__descriptionWrapper {
+                position: relative;
+                background-color: var(--blue-100);
+                &::before {
+                    content: '';
+                    position: absolute;
+                    height: 74%;
+                    width: 4px;
+                    background-color: var(--blue-100);
+                    bottom: 64%;
+                    left: -46px;
+                }
+            }
+            &__description {
+                color: var(--white-005);
+                font-weight: 700;
+            }
+        }
+        &:first-of-type {
+            .subquestCard__descriptionWrapper::before {
+                height: 120%;
+            }
         }
     }
 }
