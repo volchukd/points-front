@@ -1,0 +1,17 @@
+.questGroup {
+    &__title {
+        font-family: 'Raleway';
+        font-style: normal;
+        font-weight: 600;
+        font-size: 18px;
+        line-height: 21px;
+        color: #050556;
+        margin-left: 30%;
+        margin-bottom: 20px;
+    }
+    &__quests {
+        display: flex;
+        flex-direction: column;
+        gap: 13px;
+    }
+}

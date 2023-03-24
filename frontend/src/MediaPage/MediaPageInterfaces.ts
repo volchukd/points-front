@@ -1,5 +1,3 @@
-import montenegro from "../mockData/images/allImage.jpg";
-
 export interface MediaCardData {
   id: string,
   title: string,
