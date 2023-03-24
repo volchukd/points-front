@@ -9,6 +9,11 @@ interface Props {
   cards: {
     id: string;
     description: string;
+    subquest?: {
+      id: string;
+      description: string;
+      done: boolean;
+    }[]
   }[];
 }
 

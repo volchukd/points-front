@@ -5,8 +5,9 @@ export const moving: {
     description: string,
     id: string,
     subquest?: {
-        id: string,
-        description: string,
+      id: string,
+      description: string,
+      done: boolean
     }[]
   }[]
 } = {

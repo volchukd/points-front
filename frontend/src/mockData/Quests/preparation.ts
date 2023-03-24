@@ -5,8 +5,9 @@ export const preparation: {
     description: string,
     id: string,
     subquest?: {
-        id: string,
-        description: string,
+      id: string,
+      description: string,
+      done: boolean
     }[]
   }[]
 } = {
@@ -20,22 +21,27 @@ export const preparation: {
         {
           id: 'fhwejhfiuwehuifahnuae',
           description: 'Cправка о несудимости ',
+          done: false,
         },
         {
           id: 'fhejhfiuwefgsfdge',
           description: 'Диплом из ВУЗа',
+          done: false,
         },
         {
           id: 'sdfgsdffdsgdffdgs',
           description: 'Документы из ЗАГСа',
+          done: false,
         },
         {
           id: 'hgjghjghfjghfjhgfj',
           description: 'Доверенность на родственников',
+          done: false,
         },
         {
           id: '67ur67u67u76ur6',
           description: 'Шенгенская виза',
+          done: false,
         },
       ],
     },

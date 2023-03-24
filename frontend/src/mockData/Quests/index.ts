@@ -11,6 +11,7 @@ export const questGroups: {
     subquest?: {
         id: string,
         description: string,
+        done: boolean
     }[]
   }[]
 }[] = [preparation, moving, afterMoving];
