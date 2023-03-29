@@ -1,29 +1,38 @@
-import React, { useState } from 'react';
+import React from 'react';
 
 import classes from './QuestCard.module.scss';
-import { ReactComponent as Lamp } from './lamp.svg';
+import lamp from './lamp.svg';
+import lock from './lock.svg';
 
 interface CardProps {
   description: string,
   id: string,
+  progress: number,
+  done: boolean,
 }
 
-export function QuestCard({ description, id }: CardProps) {
-  const [progress, setProgress] = useState(5);
-
+export function QuestCard({
+  description, id, progress, done,
+}: CardProps) {
   type RenderContent = () => JSX.Element | null;
 
   const renderContent: RenderContent = () => {
-    if (progress === 0) {
+    if (progress === 0 && done) {
       return (
         <div>
-          <Lamp className={classes.questcard__lamp} />
+          <img src={lamp} alt="lamp" className={classes.questcard__svg} />
         </div>
       );
-    } if (progress >= 5) {
+    } if (progress >= 5 && done) {
       return (
         <div className={classes.questcard__done}>
           5/5
+        </div>
+      );
+    } if (!done) {
+      return (
+        <div>
+          <img src={lock} alt="lock" className={classes.questcard__svg} />
         </div>
       );
     }
