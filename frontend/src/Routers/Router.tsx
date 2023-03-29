@@ -8,7 +8,7 @@ import {
 import { Main } from '../Main';
 import { Dashboard } from '../Dashboard';
 import { MediaPage } from '../MediaPage';
-import { QuestPage } from '../QuestPage';
+import { QuestPage, Quest } from '../QuestPage';
 import { ProfilePage } from '../ProfilePage';
 import { MediaArticle } from '../MediaArticle';
 import { OnBoarding } from '../OnBoarding';
@@ -21,6 +21,7 @@ enum MainRoutes {
   DASHBOARD = '/',
   SERVICES = '/services',
   QUESTS = '/quests',
+  QUEST = '/quests/:questId',
   MEDIA = '/media',
   PROFILE = '/profile',
   MEDIAARTICLE = '/media-article/:id',
@@ -45,6 +46,10 @@ export const routes: RouteObject[] = [
       {
         path: MainRoutes.QUESTS,
         element: <QuestPage />,
+      },
+      {
+        path: MainRoutes.QUEST,
+        element: <Quest />,
       },
       {
         path: MainRoutes.MEDIA,

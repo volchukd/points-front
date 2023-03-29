@@ -19,7 +19,7 @@ export function MenuButton({ label, icon, to }: MenuButtonProps) {
       type="button"
       onClick={() => navigate(to)}
       className={cn(classes.menuButton, {
-        [classes.menuButton_active]: location.pathname === to,
+        [classes.menuButton_active]: to === '/' ? location.pathname === to : location.pathname.startsWith(to),
       })}
     >
       {icon}

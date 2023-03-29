@@ -1,0 +1,19 @@
+.quest {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        background: var(--blue-005);
+        border-radius: 15px 15px 0 0;
+        flex-grow: 1;
+        padding: 45px 20px 100px;
+    }
+    &__subquests {
+        display: flex;
+        flex-direction: column;
+        gap: 13px;
+    }
+}

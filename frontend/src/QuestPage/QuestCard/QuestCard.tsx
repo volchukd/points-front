@@ -1,8 +1,11 @@
 import React from 'react';
 
 import classes from './QuestCard.module.scss';
-import lamp from './lamp.svg';
+
+import lamp from '../imgs/lamp.svg';
 import lock from './lock.svg';
+
+// import { ReactComponent as Lamp } from '../imgs/lamp.svg';
 
 interface CardProps {
   description: string,
@@ -49,3 +52,15 @@ export function QuestCard({
     </div>
   );
 }
+
+// синяя часть не квадратная, текст не центруется,
+// нужно ограничение по длине строки, типо максимум две строки, потом ...
+
+// при нажатии должен вести на страницу квеста, по id (хотя нет, пусть лучше принимает action,
+// потому что есть страница, на которой такая же карточка, но неё, уже нельзя тыкать)
+// + если action есть cursor: pointer иначе обычный
+
+// прогресс надо пробрасывать через пропсы,
+// наверное я буду считать его в QuestGroup (и не только там)
+
+// и сейчас если предать в прогресс 1 или 2 и тд, то число пропадает
