@@ -5,41 +5,41 @@ import classes from './QuestCard.module.scss';
 import lamp from '../imgs/lamp.svg';
 import lock from './lock.svg';
 
-// import { ReactComponent as Lamp } from '../imgs/lamp.svg';
-
-interface CardProps {
+interface Props {
   description: string,
   id: string,
   progress: number,
-  done: boolean,
+  count: number,
+  block: boolean,
 }
 
 export function QuestCard({
-  description, id, progress, done,
-}: CardProps) {
+  description, id, progress, count, block,
+}: Props) {
   type RenderContent = () => JSX.Element | null;
 
   const renderContent: RenderContent = () => {
-    if (progress === 0 && done) {
-      return (
-        <div>
-          <img src={lamp} alt="lamp" className={classes.questcard__svg} />
-        </div>
-      );
-    } if (progress >= 5 && done) {
-      return (
-        <div className={classes.questcard__done}>
-          5/5
-        </div>
-      );
-    } if (!done) {
+    if (block) {
       return (
         <div>
           <img src={lock} alt="lock" className={classes.questcard__svg} />
         </div>
       );
     }
-    return null;
+    if (progress === 0) {
+      return (
+        <div>
+          <img src={lamp} alt="lamp" className={classes.questcard__svg} />
+        </div>
+      );
+    }
+    return (
+      <div className={classes.questcard__done}>
+        {progress}
+        /
+        {count}
+      </div>
+    );
   };
   return (
     <div className={classes.questcard}>
@@ -59,8 +59,3 @@ export function QuestCard({
 // при нажатии должен вести на страницу квеста, по id (хотя нет, пусть лучше принимает action,
 // потому что есть страница, на которой такая же карточка, но неё, уже нельзя тыкать)
 // + если action есть cursor: pointer иначе обычный
-
-// прогресс надо пробрасывать через пропсы,
-// наверное я буду считать его в QuestGroup (и не только там)
-
-// и сейчас если предать в прогресс 1 или 2 и тд, то число пропадает

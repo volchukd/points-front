@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { useParams } from 'react-router-dom';
 
 import { Header } from '../../OnBoarding/Header/Header';
@@ -32,13 +32,22 @@ function findQuest(questId: string | undefined): {
 export function Quest() {
   const { questId } = useParams();
   const questData = findQuest(questId);
+  const [progress, setProgress] = useState(0);
+  const block = true;
+  const count = 5;
   return (
     <div className={classes.quest}>
       <Header text="Квест: Переезд" />
       <div className={classes.quest__content}>
         {questData ? (
           <>
-            <QuestCard id={questData.id} description={questData.description} />
+            <QuestCard
+              id={questData.id}
+              description={questData.description}
+              progress={progress}
+              count={count}
+              block={block}
+            />
             <div className={classes.quest__subquests}>
               {!questData.subquest ? null : questData.subquest.map((item) => (
                 <SubquestCard
