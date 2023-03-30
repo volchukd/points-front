@@ -3,7 +3,7 @@ import React from 'react';
 import classes from './QuestCard.module.scss';
 
 import lamp from '../imgs/lamp.svg';
-import lock from './lock.svg';
+import lock from '../imgs/lock.svg';
 
 interface Props {
   description: string,
@@ -11,10 +11,11 @@ interface Props {
   progress: number,
   count: number,
   block: boolean,
+  action?: () => void,
 }
 
 export function QuestCard({
-  description, id, progress, count, block,
+  description, id, progress, count, block, action,
 }: Props) {
   type RenderContent = () => JSX.Element | null;
 
@@ -28,34 +29,23 @@ export function QuestCard({
     }
     if (progress === 0) {
       return (
-        <div>
+        <div className={classes.questcard__progress}>
           <img src={lamp} alt="lamp" className={classes.questcard__svg} />
         </div>
       );
     }
     return (
       <div className={classes.questcard__done}>
-        {progress}
-        /
-        {count}
+        {`${progress} / ${count}`}
       </div>
     );
   };
   return (
-    <div className={classes.questcard}>
-      <div className={classes.questcard__progress}>
-        {renderContent()}
-      </div>
+    <button type="button" className={classes.questcard} onClick={action ? () => action() : undefined}>
+      {renderContent()}
       <div className={classes.questcard__description}>
         {description}
       </div>
-    </div>
+    </button>
   );
 }
-
-// синяя часть не квадратная, текст не центруется,
-// нужно ограничение по длине строки, типо максимум две строки, потом ...
-
-// при нажатии должен вести на страницу квеста, по id (хотя нет, пусть лучше принимает action,
-// потому что есть страница, на которой такая же карточка, но неё, уже нельзя тыкать)
-// + если action есть cursor: pointer иначе обычный
