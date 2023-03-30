@@ -22,9 +22,19 @@ export function QuestGroup({ title, cards }: Props) {
     <div>
       <h2 className={classes.questGroup__title}>{title}</h2>
       <div className={classes.questGroup__quests}>
-        {cards.map(({ id, description }) => (
-          <QuestCard key={id} id={id} description={description} />
-        ))}
+        {cards.map(({ id, description, subquest }) => {
+          const progress = subquest?.reduce((count, el) => (el?.done ? count + 1 : count), 0);
+          return (
+            <QuestCard
+              key={id}
+              id={id}
+              description={description}
+              block={false}
+              count={subquest?.length ?? 0}
+              progress={progress ?? 0}
+            />
+          );
+        })}
       </div>
     </div>
   );

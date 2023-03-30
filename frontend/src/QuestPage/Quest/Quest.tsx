@@ -32,9 +32,7 @@ function findQuest(questId: string | undefined): {
 export function Quest() {
   const { questId } = useParams();
   const questData = findQuest(questId);
-  const [progress, setProgress] = useState(0);
-  const block = true;
-  const count = 5;
+  const progress = questData?.subquest?.reduce((count, el) => (el?.done ? count + 1 : count), 0);
   return (
     <div className={classes.quest}>
       <Header text="Квест: Переезд" />
@@ -44,9 +42,9 @@ export function Quest() {
             <QuestCard
               id={questData.id}
               description={questData.description}
-              progress={progress}
-              count={count}
-              block={block}
+              progress={progress ?? 0}
+              count={questData?.subquest?.length ?? 0}
+              block={false}
             />
             <div className={classes.quest__subquests}>
               {!questData.subquest ? null : questData.subquest.map((item) => (
