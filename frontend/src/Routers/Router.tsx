@@ -14,6 +14,7 @@ import { MediaArticle } from '../MediaArticle';
 import { OnBoarding } from '../OnBoarding';
 import { CountryPage } from '../OnBoarding/CountryPage/CountryPage';
 import { Country } from '../OnBoarding/Country/Country';
+import { SubquestPage } from '../QuestPage/SubquestPage/SubquestPage';
 
 // eslint-disable-next-line no-shadow
 enum MainRoutes {
@@ -22,6 +23,7 @@ enum MainRoutes {
   SERVICES = '/services',
   QUESTS = '/quests',
   QUEST = '/quests/:questId',
+  SUBQUEST = '/subquest',
   MEDIA = '/media',
   PROFILE = '/profile',
   MEDIAARTICLE = '/media-article/:id',
@@ -76,6 +78,10 @@ export const routes: RouteObject[] = [
   {
     path: MainRoutes.SELECTCOUNTRY,
     element: <Country />,
+  },
+  {
+    path: MainRoutes.SUBQUEST,
+    element: <SubquestPage />,
   },
 ];
 
