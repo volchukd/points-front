@@ -1,4 +1,5 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 
 import { QuestCard } from '../QuestCard/QuestCard';
 
@@ -18,6 +19,7 @@ interface Props {
 }
 
 export function QuestGroup({ title, cards }: Props) {
+  const navigate = useNavigate();
   return (
     <div>
       <h2 className={classes.questGroup__title}>{title}</h2>
@@ -32,6 +34,7 @@ export function QuestGroup({ title, cards }: Props) {
               block={false}
               count={subquest?.length ?? 0}
               progress={progress ?? 0}
+              action={() => navigate('/subquest')}
             />
           );
         })}
