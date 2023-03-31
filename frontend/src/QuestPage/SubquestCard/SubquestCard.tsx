@@ -7,16 +7,19 @@ import lamp from '../imgs/lamp.svg';
 import checkbox from '../imgs/checkbox.svg';
 
 interface Props {
-  id: string;
   description: string;
   done: boolean;
+  action?: () => void;
 }
 
-export function SubquestCard({ id, description, done }: Props) {
+export function SubquestCard({ description, done, action }: Props) {
   return (
-    <div className={cn(classes.subquestCard, {
-      [classes.subquestCard_active]: done,
-    })}
+    <button
+      type="button"
+      className={cn(classes.subquestCard, {
+        [classes.subquestCard_active]: done,
+      })}
+      onClick={action}
     >
       <div className={classes.subquestCard__iconWrapper}>
         <div className={classes.subquestCard__icon}>
@@ -28,6 +31,6 @@ export function SubquestCard({ id, description, done }: Props) {
           {description}
         </div>
       </div>
-    </div>
+    </button>
   );
 }

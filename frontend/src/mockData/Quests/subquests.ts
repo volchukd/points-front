@@ -4,7 +4,7 @@ export const subquests: {
   content: string,
 }[] = [
   {
-    id: 'subquest1',
+    id: 'fhwejhfiuwehuifahnuae',
     description: 'Справка о несудимости',
     content: `
       <h3>Что нужно сделать:</h3>

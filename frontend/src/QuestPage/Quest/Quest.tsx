@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { useParams } from 'react-router-dom';
+import React from 'react';
+import { useNavigate, useParams } from 'react-router-dom';
 
 import { Header } from '../../OnBoarding/Header/Header';
 import { QuestCard } from '../QuestCard/QuestCard';
@@ -30,6 +30,7 @@ function findQuest(questId: string | undefined): {
 }
 
 export function Quest() {
+  const navigate = useNavigate();
   const { questId } = useParams();
   const questData = findQuest(questId);
   const progress = questData?.subquest?.reduce((count, el) => (el?.done ? count + 1 : count), 0);
@@ -50,9 +51,9 @@ export function Quest() {
               {!questData.subquest ? null : questData.subquest.map((item) => (
                 <SubquestCard
                   key={item.id}
-                  id={item.id}
                   description={item.description}
                   done={item.done}
+                  action={() => navigate(`/subquest/${item.id}`)}
                 />
               ))}
             </div>

@@ -34,7 +34,7 @@ export function QuestGroup({ title, cards }: Props) {
               block={false}
               count={subquest?.length ?? 0}
               progress={progress ?? 0}
-              action={() => navigate('/subquest')}
+              action={() => navigate(`/quests/${id}`)}
             />
           );
         })}

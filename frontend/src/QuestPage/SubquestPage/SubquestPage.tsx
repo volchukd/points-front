@@ -14,24 +14,26 @@ export function SubquestPage() {
 
   const currentSubquest = subquests.find((item) => item.id === id);
   return (
-    <div className={classes.subquest}>
-      {currentSubquest ? (
-        <>
-          <Header text={currentSubquest?.description} />
-          <div
-            className={classes.subquest__content}
-            dangerouslySetInnerHTML={{ __html: currentSubquest?.content }}
-          />
-          <ActionButton
-            text="Готов"
-            variant={ActionButtonVariants.primary}
-            size={ActionButtonSizes.block}
-            onClick={() => navigate(-1)}
-          />
-        </>
-      ) : (
-        <ErrorMessage>Сабквест не найден</ErrorMessage>
-      )}
+    <div className={classes.subquest__wrapper}>
+      <Header text={currentSubquest?.description ?? 'Сабквест'} />
+      <div className={classes.subquest}>
+        {currentSubquest ? (
+          <>
+            <div
+              className={classes.subquest__content}
+              dangerouslySetInnerHTML={{ __html: currentSubquest?.content }}
+            />
+            <ActionButton
+              text="Готов"
+              variant={ActionButtonVariants.primary}
+              size={ActionButtonSizes.block}
+              onClick={() => navigate(-1)}
+            />
+          </>
+        ) : (
+          <ErrorMessage>Сабквест не найден 😕</ErrorMessage>
+        )}
+      </div>
     </div>
   );
 }
