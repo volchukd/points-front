@@ -23,7 +23,7 @@ enum MainRoutes {
   SERVICES = '/services',
   QUESTS = '/quests',
   QUEST = '/quests/:questId',
-  SUBQUEST = '/subquest',
+  SUBQUEST = '/subquest/:id',
   MEDIA = '/media',
   PROFILE = '/profile',
   MEDIAARTICLE = '/media-article/:id',

@@ -1,4 +1,4 @@
-export const subquest: {
+export const subquests: {
   id: string,
   description: string,
   content: string,

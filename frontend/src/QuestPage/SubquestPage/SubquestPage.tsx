@@ -1,18 +1,37 @@
 import React from 'react';
-import { Header } from '../../OnBoarding/Header/Header';
+import { useNavigate, useParams } from 'react-router-dom';
 
-import { subquest } from '../../mockData/Quests';
-import { ActionButton } from '../../common/ActionButton';
+import { Header } from '../../OnBoarding/Header/Header';
+import { ErrorMessage } from '../ErrorMessage/ErrorMessage';
+
 import classes from './SubquestPage.module.scss';
+import { subquests } from '../../mockData/Quests';
+import { ActionButton, ActionButtonSizes, ActionButtonVariants } from '../../common/ActionButton';
 
 export function SubquestPage() {
+  const navigate = useNavigate();
+  const { id } = useParams();
+
+  const currentSubquest = subquests.find((item) => item.id === id);
   return (
-    <>
-      <Header text={subquest[0].description} />
-      <div className={classes.subquest}>
-        <div dangerouslySetInnerHTML={{ __html: subquest[0].content }} />
-        {/* <ActionButton text='Добавить фото документа' /> */}
-      </div>
-    </>
+    <div className={classes.subquest}>
+      {currentSubquest ? (
+        <>
+          <Header text={currentSubquest?.description} />
+          <div
+            className={classes.subquest__content}
+            dangerouslySetInnerHTML={{ __html: currentSubquest?.content }}
+          />
+          <ActionButton
+            text="Готов"
+            variant={ActionButtonVariants.primary}
+            size={ActionButtonSizes.block}
+            onClick={() => navigate(-1)}
+          />
+        </>
+      ) : (
+        <ErrorMessage>Сабквест не найден</ErrorMessage>
+      )}
+    </div>
   );
 }

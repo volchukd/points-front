@@ -11,7 +11,8 @@ export enum ActionButtonVariants {
 // eslint-disable-next-line no-shadow
 export enum ActionButtonSizes {
   sm = 'actionButton_sm',
-  lg = 'actionButton_lg'
+  lg = 'actionButton_lg',
+  block = 'actionButton_block'
 }
 
 interface ActionButtonProps {
