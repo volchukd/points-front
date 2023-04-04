@@ -29,6 +29,9 @@ function findGroupAndIndex(questId: string | undefined): [
   for (const group of questGroups) {
     for (let i = 0; i < group.cards.length; i += 1) {
       if (group.cards[i].id === questId) {
+        group.cards[i]?.subquest?.sort((prev, next) => ( // сортировать потом нужно будет не тут
+          next.done ? 1 : -1
+        ));
         return [group, i];
       }
     }
