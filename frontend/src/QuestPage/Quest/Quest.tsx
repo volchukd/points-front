@@ -10,30 +10,42 @@ import { questGroups } from '../../mockData/Quests';
 
 import classes from './Quest.module.scss';
 
-function findQuest(questId: string | undefined): {
-  id: string,
-  description: string,
-  subquest?: {
-    id: string;
-    description: string;
-    done: boolean;
-  }[]
-} | null {
+function findGroupAndIndex(questId: string | undefined): [
+  {
+    id: string,
+    title: string,
+    cards: {
+      description: string,
+      id: string,
+      subquest?: {
+          id: string,
+          description: string,
+          done: boolean
+      }[]
+    }[]
+  },
+  number
+] | [] {
   for (const group of questGroups) {
-    for (const quest of group.cards) {
-      if (quest.id === questId) {
-        return quest;
+    for (let i = 0; i < group.cards.length; i += 1) {
+      if (group.cards[i].id === questId) {
+        return [group, i];
       }
     }
   }
-  return null;
+  return [];
 }
 
 export function Quest() {
   const navigate = useNavigate();
   const { questId } = useParams();
-  const questData = findQuest(questId);
+  const [group, i] = findGroupAndIndex(questId);
+  const questData = group && i !== undefined ? group.cards[i] : null;
   const progress = questData?.subquest?.reduce((count, el) => (el?.done ? count + 1 : count), 0);
+  const nextQuestData = group && i !== undefined ? group.cards[i + 1] : null;
+  const nextQuestProgress = nextQuestData?.subquest?.reduce((count, el) => (
+    el?.done ? count + 1 : count
+  ), 0);
   return (
     <div className={classes.quest}>
       <Header text="Квест: Переезд" />
@@ -57,6 +69,16 @@ export function Quest() {
                 />
               ))}
             </div>
+            {!nextQuestData ? null : (
+              <QuestCard
+                id={nextQuestData.id}
+                description={nextQuestData.description}
+                progress={nextQuestProgress ?? 0}
+                count={nextQuestData?.subquest?.length ?? 0}
+                action={() => navigate(`/quests/${nextQuestData.id}`)}
+                block={false}
+              />
+            )}
           </>
         ) : (
           <ErrorMessage>Квест не найден 😕</ErrorMessage>
