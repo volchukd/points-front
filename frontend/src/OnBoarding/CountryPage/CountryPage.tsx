@@ -43,16 +43,6 @@ export function CountryPage() {
             onChange={setTab}
             text="О стране"
           />
-          <Radio
-            key="quest"
-            id="quest"
-            name="tab"
-            value="quest"
-            checked={tab === 'quest'}
-            className={classes.country__navBtn}
-            onChange={setTab}
-            text="Квест"
-          />
         </div>
         {tab !== 'about' ? null : (
           <div className={classes.country__info}>

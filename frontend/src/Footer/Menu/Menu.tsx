@@ -22,6 +22,9 @@ export function Menu() {
         <li>
           <MenuButton label="Медиа" icon={<icons.media />} to="/media" />
         </li>
+        <li>
+          <MenuButton label="Профиль" icon={<icons.profile />} to="/profile" />
+        </li>
       </ul>
     </nav>
   );

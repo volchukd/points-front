@@ -26,7 +26,7 @@ export function SubquestPage() {
               dangerouslySetInnerHTML={{ __html: currentSubquest?.content }}
             />
             <ActionButton
-              text="Готов"
+              text="Готово"
               variant={ActionButtonVariants.primary}
               size={ActionButtonSizes.block}
               onClick={() => {

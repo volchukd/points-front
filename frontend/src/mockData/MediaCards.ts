@@ -4,6 +4,14 @@ import img from './images/allImage.jpg';
 import montenegro from './images/media/montenegro.jpg';
 import turkey from './images/media/turkey.png';
 import kazakhstan from './images/media/kazakhstan.png';
+import nalog from './images/media/nalog.png';
+import pmg from './images/media/pmg.png';
+import residents from './images/media/residence.png';
+import notif from './images/media/notif.png';
+import documents from './images/media/documents.png';
+import road from './images/media/road.png';
+import cat from './images/media/cat.png';
+import ligaliz from './images/media/ligalize.png';
 
 type MediaCardData = {
   id: string,
@@ -77,7 +85,7 @@ export const mediaCards: MediaCardData[] = [
   {
     id: 'd82d8406-3e8e-44d0-baf4-1e1ffef6c49e',
     title: '(Не)резидентство: налоговые отношения релоканта с РФ',
-    imageUrl: img,
+    imageUrl: nalog,
     tags: ['Актуальное', 'Налоги'],
     text: ''
       + '',
@@ -88,7 +96,7 @@ export const mediaCards: MediaCardData[] = [
   {
     id: '7629a5b7-9240-4984-b4de-1b5bda057764',
     title: 'РВП, ВНЖ, ПМЖ: как отличить одно от другого',
-    imageUrl: img,
+    imageUrl: pmg,
     tags: ['Актуальное', 'Документы'],
     text: ''
       + '',
@@ -99,7 +107,7 @@ export const mediaCards: MediaCardData[] = [
   {
     id: '94306b43-5207-406e-8d55-389abdd19909',
     title: 'Второе vs. двойное гражданство',
-    imageUrl: img,
+    imageUrl: residents,
     tags: ['Актуальное', 'Документы'],
     text: ''
       + '',
@@ -110,7 +118,7 @@ export const mediaCards: MediaCardData[] = [
   {
     id: '1a70bcaf-45cd-4c45-82f1-105ce0b45bda',
     title: 'Как уведомить РФ о получении ВНЖ и зачем это делать',
-    imageUrl: img,
+    imageUrl: notif,
     tags: ['Актуальное', 'Документы'],
     text: ''
       + '',
@@ -122,7 +130,7 @@ export const mediaCards: MediaCardData[] = [
   {
     id: 'af6812f9-ee6d-4325-8be4-e038c6719b9b',
     title: 'Документы для въезда и правила',
-    imageUrl: img,
+    imageUrl: documents,
     tags: ['Черногория', 'Документы'],
     text: ''
       + '<p>Граждане РФ могут пребывать в Черногории до 30 дней с действующим загранпаспортом, без визы.</p>'
@@ -137,7 +145,7 @@ export const mediaCards: MediaCardData[] = [
   {
     id: '142e1a06-3a00-4725-ad8d-585a6794cfd4',
     title: 'Как въехать',
-    imageUrl: img,
+    imageUrl: road,
     tags: ['Черногория', 'Дорога'],
     text: ''
       + '<h6>Самолётом:</h6>'
@@ -156,7 +164,7 @@ export const mediaCards: MediaCardData[] = [
   {
     id: 'ffa50a72-0820-4c5a-8dc8-da5643985757',
     title: 'Переезд с питомцем',
-    imageUrl: img,
+    imageUrl: cat,
     tags: ['Черногория'],
     text: ''
       + ''
@@ -168,7 +176,7 @@ export const mediaCards: MediaCardData[] = [
   {
     id: '02b38864-e0e2-476a-8a7d-920bfca57ae6',
     title: 'Легализация',
-    imageUrl: img,
+    imageUrl: ligaliz,
     tags: ['Черногория'],
     text: ''
       + ''
