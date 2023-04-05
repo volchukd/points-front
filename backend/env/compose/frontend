@@ -1,0 +1,22 @@
+#!/bin/bash
+export FRONTEND_ROOT=../frontend
+
+export COMPOSE_FILE=$FRONTEND_ROOT/docker-compose.dev.yaml
+
+export BACKEND_ROOT=.
+
+export COMPOSE_PROJECT_NAME=mak
+export IMAGE_TAG=$(git rev-parse --abbrev-ref HEAD)
+
+export DOCKER_REGISTRY=docker.mel.fm/mak
+export MAK_ENV=dev
+export BACKEND_BIND=4000
+
+export FRONTEND_BIND=3000
+export FRONTEND_STATIC_BIND=5000
+
+export PG_BIND=127.0.0.1:55432
+export PG_DATA_DIR=~/docker-pg-mak
+export AVATARS_STORAGE_DIR=~/docker-av-mak
+export POSTGRES_PASSWORD=123qwe
+export POSTGRES_USER=mak
