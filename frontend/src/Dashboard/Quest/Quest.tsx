@@ -2,29 +2,41 @@ import React from 'react';
 import { ActionButton, ActionButtonVariants, ActionButtonSizes } from '../../common/ActionButton';
 import classes from './Quest.module.scss';
 
-interface QuestProps {
+interface Props {
   title: string;
-  description: string;
-  action: () => void;
+  content?: React.ReactNode | React.ReactNode[];
+  description?: string;
+  action?: () => void;
 }
 
-export function Quest({ title, description, action }: QuestProps) {
+export function Quest({
+  title,
+  content,
+  description,
+  action,
+}: Props) {
   return (
     <div className={classes.quest}>
       <h2 className={classes.quest__header}>
         <span className={classes.quest__headerItem_dark}>Квест: </span>
         <span className={classes.quest__headerItem_blue}>{title}</span>
       </h2>
-      <span className={classes.quest__description}>
-        {description}
-      </span>
-      <ActionButton
-        text="Начать"
-        size={ActionButtonSizes.lg}
-        variant={ActionButtonVariants.primary}
-        className={classes.country__btn}
-        onClick={() => action()}
-      />
+      {content ?? (
+        <>
+          <span className={classes.quest__description}>
+            {description}
+          </span>
+          {!action ? null : (
+            <ActionButton
+              text="Начать"
+              size={ActionButtonSizes.lg}
+              variant={ActionButtonVariants.primary}
+              className={classes.country__btn}
+              onClick={() => action()}
+            />
+          )}
+        </>
+      )}
     </div>
   );
 }

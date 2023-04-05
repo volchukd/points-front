@@ -12,4 +12,14 @@
     &__actual {
         margin-bottom: 20px;
     }
+    &__questGroupsWrapper {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+    &__questGroup {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
 }
