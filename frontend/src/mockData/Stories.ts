@@ -33,29 +33,4 @@ export const storiesData: {
     img: story2,
     isActive: false,
   },
-  {
-    id: '4xmU4CFfnVFUFZSnXHUSv',
-    img: story1,
-    isActive: false,
-  },
-  {
-    id: 'JmUDUTMGTWEDqPPLJgvHc',
-    img: story3,
-    isActive: false,
-  },
-  {
-    id: 'kB9bDmBw3JuhkY5PsU2td',
-    img: story1,
-    isActive: false,
-  },
-  {
-    id: 'YjMmgFSHrMpFjxb84TM2U',
-    img: story3,
-    isActive: false,
-  },
-  {
-    id: 'ngq3MUtbjNVeQysw45XcW',
-    img: story2,
-    isActive: false,
-  },
 ];
