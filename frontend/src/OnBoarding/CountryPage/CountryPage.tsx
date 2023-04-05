@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { useParams } from 'react-router-dom';
+import { useParams, useNavigate } from 'react-router-dom';
 import { Header } from '../Header/Header';
 import { Radio } from '../../common/Radio/Radio';
 import { ActionButton, ActionButtonVariants, ActionButtonSizes } from '../../common/ActionButton';
@@ -20,6 +20,7 @@ export function CountryPage() {
   const [data, setData] = useState<countryData | undefined | null>(null);
   const [tab, setTab] = useState<string>('about');
   const { countryName } = useParams();
+  const navigate = useNavigate();
 
   useEffect(() => {
     setData(countriesData.find(({ name }) => name === countryName)); // тут потом запрос на сервер
@@ -67,6 +68,12 @@ export function CountryPage() {
           size={ActionButtonSizes.sm}
           variant={ActionButtonVariants.primary}
           className={classes.country__btn}
+          onClick={() => {
+            if (countryName) {
+              localStorage.setItem('countryName', countryName);
+              navigate('/quests');
+            }
+          }}
         />
       </div>
     </div>
