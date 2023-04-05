@@ -6,33 +6,27 @@ import { QuestCard } from '../QuestCard/QuestCard';
 import { SubquestCard } from '../SubquestCard/SubquestCard';
 import { ErrorMessage } from '../ErrorMessage/ErrorMessage';
 
-import { questGroups } from '../../mockData/Quests';
+import { useQuest } from '../useQuest';
+
+import { QuestGroup } from '../types';
 
 import classes from './Quest.module.scss';
 
-function findGroupAndIndex(questId: string | undefined): [
-  {
-    id: string,
-    title: string,
-    cards: {
-      description: string,
-      id: string,
-      subquest?: {
-          id: string,
-          description: string,
-          done: boolean
-      }[]
-    }[]
-  },
+function findGroupAndQuestIndex(questGroups: QuestGroup[], questId: string | undefined): [
+  QuestGroup,
   number
 ] | [] {
   for (const group of questGroups) {
-    for (let i = 0; i < group.cards.length; i += 1) {
-      if (group.cards[i].id === questId) {
-        group.cards[i]?.subquest?.sort((prev, next) => ( // сортировать потом нужно будет не тут
-          next.done ? 1 : -1
-        ));
-        return [group, i];
+    for (let i = 0; i < group.quests.length; i += 1) {
+      if (group.quests[i].id === questId) {
+        const resGroup = JSON.parse(JSON.stringify(group)) as QuestGroup;
+        resGroup.quests[i]?.subquests?.sort((prev, next) => {
+          if (prev.done === next.done) {
+            return 0;
+          }
+          return prev.done ? -1 : 1;
+        });
+        return [resGroup, i];
       }
     }
   }
@@ -42,13 +36,18 @@ function findGroupAndIndex(questId: string | undefined): [
 export function Quest() {
   const navigate = useNavigate();
   const { questId } = useParams();
-  const [group, i] = findGroupAndIndex(questId);
-  const questData = group && i !== undefined ? group.cards[i] : null;
-  const progress = questData?.subquest?.reduce((count, el) => (el?.done ? count + 1 : count), 0);
-  const nextQuestData = group && i !== undefined ? group.cards[i + 1] : null;
-  const nextQuestProgress = nextQuestData?.subquest?.reduce((count, el) => (
+
+  const { questData: questGroups } = useQuest();
+
+  const [group, i] = findGroupAndQuestIndex(questGroups, questId);
+
+  const questData = group && i !== undefined ? group.quests[i] : null;
+  const progress = questData?.subquests?.reduce((count, el) => (el?.done ? count + 1 : count), 0);
+  const nextQuestData = group && i !== undefined ? group.quests[i + 1] : null;
+  const nextQuestProgress = nextQuestData?.subquests?.reduce((count, el) => (
     el?.done ? count + 1 : count
   ), 0);
+
   return (
     <div className={classes.quest}>
       <Header text="Квест: Переезд" />
@@ -59,15 +58,15 @@ export function Quest() {
               id={questData.id}
               description={questData.description}
               progress={progress ?? 0}
-              count={questData?.subquest?.length ?? 0}
+              count={questData?.subquests?.length ?? 0}
               block={false}
             />
             <div className={classes.quest__subquests}>
-              {!questData.subquest ? null : questData.subquest.map((item) => (
+              {!questData.subquests ? null : questData.subquests.map((item) => (
                 <SubquestCard
                   key={item.id}
                   description={item.description}
-                  done={item.done}
+                  done={item.done ?? false}
                   action={() => navigate(`/subquest/${item.id}`)}
                 />
               ))}
@@ -77,7 +76,7 @@ export function Quest() {
                 id={nextQuestData.id}
                 description={nextQuestData.description}
                 progress={nextQuestProgress ?? 0}
-                count={nextQuestData?.subquest?.length ?? 0}
+                count={nextQuestData?.subquests?.length ?? 0}
                 action={() => navigate(`/quests/${nextQuestData.id}`)}
                 block={false}
               />

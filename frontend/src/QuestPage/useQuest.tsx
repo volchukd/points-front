@@ -20,9 +20,9 @@ export function useQuest() {
     }
     const currentSubquest = questGroups.map((group) => ({
       ...group,
-      cards: group.cards.map((card) => ({
-        ...card,
-        subquest: !card.subquest ? undefined : card.subquest.map((subquest) => ({
+      quests: group.quests.map((quest) => ({
+        ...quest,
+        subquests: !quest.subquests ? undefined : quest.subquests.map((subquest) => ({
           ...subquest,
           done: completedSubquestSet.has(subquest.id),
         })),
@@ -30,6 +30,7 @@ export function useQuest() {
     }));
     return currentSubquest;
   });
+
   // функция, принимает id и записывает в локалсторадж
   function saveSubquestStatus(id: string) {
     const data = localStorage.getItem('completedSubquest');
