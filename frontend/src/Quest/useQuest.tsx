@@ -18,6 +18,7 @@ export function useQuest() {
     if (!completedSubquest || completedSubquest.length === 0) {
       return questGroups;
     }
+
     const currentSubquest = questGroups.map((group) => ({
       ...group,
       quests: group.quests.map((quest) => ({
@@ -28,6 +29,20 @@ export function useQuest() {
         })),
       })),
     }));
+
+    for (const group of currentSubquest) {
+      let count = 0;
+      for (const quest of group.quests) {
+        if (quest.subquests?.every((item) => item.done)) {
+          quest.done = true;
+          count += 1;
+        } else {
+          quest.done = false;
+        }
+      }
+      group.done = count === group.quests.length;
+    }
+
     return currentSubquest;
   });
 
