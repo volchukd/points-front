@@ -18,18 +18,34 @@ export function useQuest() {
     if (!completedSubquest || completedSubquest.length === 0) {
       return questGroups;
     }
+
     const currentSubquest = questGroups.map((group) => ({
       ...group,
-      cards: group.cards.map((card) => ({
-        ...card,
-        subquest: !card.subquest ? undefined : card.subquest.map((subquest) => ({
+      quests: group.quests.map((quest) => ({
+        ...quest,
+        subquests: !quest.subquests ? undefined : quest.subquests.map((subquest) => ({
           ...subquest,
           done: completedSubquestSet.has(subquest.id),
         })),
       })),
     }));
+
+    for (const group of currentSubquest) {
+      let count = 0;
+      for (const quest of group.quests) {
+        if (quest.subquests?.every((item) => item.done)) {
+          quest.done = true;
+          count += 1;
+        } else {
+          quest.done = false;
+        }
+      }
+      group.done = count === group.quests.length;
+    }
+
     return currentSubquest;
   });
+
   // функция, принимает id и записывает в локалсторадж
   function saveSubquestStatus(id: string) {
     const data = localStorage.getItem('completedSubquest');

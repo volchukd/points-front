@@ -10,10 +10,10 @@ interface Props {
   cards: {
     id: string;
     description: string;
-    subquest?: {
+    subquests?: {
       id: string;
       description: string;
-      done: boolean;
+      done?: boolean;
     }[]
   }[];
 }
@@ -24,15 +24,15 @@ export function QuestGroup({ title, cards }: Props) {
     <div>
       <h2 className={classes.questGroup__title}>{title}</h2>
       <div className={classes.questGroup__quests}>
-        {cards.map(({ id, description, subquest }) => {
-          const progress = subquest?.reduce((count, el) => (el?.done ? count + 1 : count), 0);
+        {cards.map(({ id, description, subquests }) => {
+          const progress = subquests?.reduce((count, el) => (el?.done ? count + 1 : count), 0);
           return (
             <QuestCard
               key={id}
               id={id}
               description={description}
               block={false}
-              count={subquest?.length ?? 0}
+              count={subquests?.length ?? 0}
               progress={progress ?? 0}
               action={() => navigate(`/quests/${id}`)}
             />

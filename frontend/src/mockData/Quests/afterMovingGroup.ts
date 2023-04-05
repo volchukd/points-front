@@ -1,19 +1,9 @@
-export const afterMoving: {
-  id: string,
-  title: string,
-  cards: {
-    description: string,
-    id: string,
-    subquest?: {
-      id: string,
-      description: string,
-      done: boolean
-    }[]
-  }[]
-} = {
+import { QuestGroup } from '../../Quest/types';
+
+export const afterMoving: QuestGroup = {
   id: '0x4fm37h',
   title: 'После переезда',
-  cards: [
+  quests: [
     {
       id: 'sg890d45t',
       description: 'Самое важное после переезда',

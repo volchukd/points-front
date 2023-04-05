@@ -1,19 +1,9 @@
-export const moving: {
-  id: string,
-  title: string,
-  cards: {
-    description: string,
-    id: string,
-    subquest?: {
-      id: string,
-      description: string,
-      done: boolean
-    }[]
-  }[]
-} = {
+import { QuestGroup } from '../../Quest/types';
+
+export const moving: QuestGroup = {
   id: 'mn1wre42',
   title: 'Переезд',
-  cards: [
+  quests: [
     {
       id: '1k298d034',
       description: 'Подготовка окончена, пока переезжать 😀',
