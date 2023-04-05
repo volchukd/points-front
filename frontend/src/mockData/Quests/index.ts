@@ -1,4 +1,4 @@
-import { QuestGroup } from '../../QuestPage/types';
+import { QuestGroup } from '../../Quest/types';
 
 import { preparation } from './preparationGroup';
 import { moving } from './movingGroup';

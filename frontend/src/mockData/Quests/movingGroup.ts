@@ -1,4 +1,4 @@
-import { QuestGroup } from '../../QuestPage/types';
+import { QuestGroup } from '../../Quest/types';
 
 export const moving: QuestGroup = {
   id: 'mn1wre42',

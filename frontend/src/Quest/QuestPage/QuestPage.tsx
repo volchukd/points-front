@@ -10,7 +10,7 @@ import { useQuest } from '../useQuest';
 
 import { QuestGroup } from '../types';
 
-import classes from './Quest.module.scss';
+import classes from './QuestPage.module.scss';
 
 function findGroupAndQuestIndex(questGroups: QuestGroup[], questId: string | undefined): [
   QuestGroup,
@@ -33,7 +33,7 @@ function findGroupAndQuestIndex(questGroups: QuestGroup[], questId: string | und
   return [];
 }
 
-export function Quest() {
+export function QuestPage() {
   const navigate = useNavigate();
   const { questId } = useParams();
 

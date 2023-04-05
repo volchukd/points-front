@@ -1,12 +1,12 @@
 import React from 'react';
 
-import classes from './QuestPage.module.scss';
-import { Header } from '../OnBoarding/Header/Header';
-import { QuestGroup } from './QuestGroup/QuestGroup';
+import classes from './QuestGroupsPage.module.scss';
+import { Header } from '../../OnBoarding/Header/Header';
+import { QuestGroup } from '../QuestGroup/QuestGroup';
 
-import { useQuest } from './useQuest';
+import { useQuest } from '../useQuest';
 
-export function QuestPage() {
+export function QuestGroupsPage() {
   const { questData } = useQuest();
   return (
     <div className={classes.questpage}>

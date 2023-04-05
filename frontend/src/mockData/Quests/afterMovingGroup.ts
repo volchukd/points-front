@@ -1,4 +1,4 @@
-import { QuestGroup } from '../../QuestPage/types';
+import { QuestGroup } from '../../Quest/types';
 
 export const afterMoving: QuestGroup = {
   id: '0x4fm37h',

@@ -8,13 +8,12 @@ import {
 import { Main } from '../Main';
 import { Dashboard } from '../Dashboard';
 import { MediaPage } from '../MediaPage';
-import { QuestPage, Quest } from '../QuestPage';
+import { QuestGroupsPage, QuestPage, SubquestPage } from '../Quest';
 import { ProfilePage } from '../ProfilePage';
 import { MediaArticle } from '../MediaArticle';
 import { OnBoarding } from '../OnBoarding';
 import { CountryPage } from '../OnBoarding/CountryPage/CountryPage';
 import { Country } from '../OnBoarding/Country/Country';
-import { SubquestPage } from '../QuestPage/SubquestPage/SubquestPage';
 
 // eslint-disable-next-line no-shadow
 enum MainRoutes {
@@ -47,11 +46,11 @@ export const routes: RouteObject[] = [
       },
       {
         path: MainRoutes.QUESTS,
-        element: <QuestPage />,
+        element: <QuestGroupsPage />,
       },
       {
         path: MainRoutes.QUEST,
-        element: <Quest />,
+        element: <QuestPage />,
       },
       {
         path: MainRoutes.MEDIA,
