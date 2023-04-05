@@ -1,6 +1,7 @@
-import {Body, Controller, Get, Param, Post, Put} from "@nestjs/common";
+    import {Body, Controller, Delete, Get, Param, Post, Put} from "@nestjs/common";
 import { InfoBlockRepo } from "../infrastructure/info-block.repo";
 import { InfoBlock } from "@prisma/client";
+import { SrvRecord } from "dns";
 
 
 @Controller('info-block')
@@ -18,8 +19,23 @@ export class InfoBlockController {
         await this.infoBlockRepository.updateInfoBlocks(infoBlocks)
     }
 
+    @Put('/:infoBlockId/value')
+    public async updateInfoBlockValue(@Body() updatedInfoBlockValue: string, @Param('infoBlockId') infoBlockId: string){
+        return this.infoBlockRepository.updateInfoBlockValue(infoBlockId, updatedInfoBlockValue)
+    }
+
     @Get('/:id')
     public async getInfoBlockId(@Param('id') id: string){
         return this.infoBlockRepository.getInfoBlockId(id)
+    }
+
+    @Get()
+    public async getInfoBlocks(){
+        return this.infoBlockRepository.findAll()
+    }
+
+    @Delete('/:infoBlock/infoBlockId/delete')
+    public async deleteInfoblockById(@Param('infoBlockId') infoBlockId: string){
+        await this.infoBlockRepository.deleteInfoBlockById(infoBlockId)
     }
 }

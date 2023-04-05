@@ -14,8 +14,8 @@ export class StageTemplateController {
          
     
     @Delete('/:stageTemplateId/delete')
-    public async deleteStageTemplateId(@Param('stageTemplateId') stageTemplateId: string){
-        await this.stageTemplateRepository.deleteStageTemplateId(stageTemplateId)
+    public async deleteStageTemplate(@Param('stageTemplateId') stageTemplateId: string){
+        await this.stageTemplateRepository.deleteStageTemplate(stageTemplateId)
     }
 
     @Get()

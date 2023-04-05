@@ -19,7 +19,7 @@ export class QuestTemplateController {
     }
 
     @Get()
-    public async getQuestTemplateId(@Param('questTemplateId') questTemplateId: string){
-        return this.questTemplateRepository.getQuestTemplateId(questTemplateId)
+    public async getQuestTemplates(@Param('questTemplateId') questTemplateId: string){
+        return this.questTemplateRepository.getQuestTemplates(questTemplateId)
     }
 }

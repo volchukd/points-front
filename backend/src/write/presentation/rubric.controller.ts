@@ -19,8 +19,8 @@ export class RubricController {
     }
 
     @Get('/:rubricId')
-    public async getRubricId(@Param('rubricId') rubricId: string){
-        return this.rubricRepository.getRubricId(rubricId)
+    public async getRubric(@Param('rubricId') rubricId: string){
+        return this.rubricRepository.getRubric(rubricId)
     }
 
     @Get()

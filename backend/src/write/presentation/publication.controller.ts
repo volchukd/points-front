@@ -25,9 +25,11 @@ export class PublicationController {
         await this.publicationRepository.deletePublicationById(publicationId)
     }
 
+
     @Post('/create')
     public async createPublication(@Body() publication: Publication) {
         await this.publicationRepository.createPublication(publication)
+        return this.publicationRepository.getInfoBlockList()
     }
 
     @Put()

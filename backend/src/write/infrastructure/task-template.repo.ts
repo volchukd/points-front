@@ -12,11 +12,11 @@ export class TaskTemplateRepo {
         return this.prisma.taskTemplate.create({data: taskTemplate})
     }
 
-    public async deleteTaskTemplateId(taskTemplateId: string){
+    public async deleteTaskTemplate(taskTemplateId: string){
         return this.prisma.taskTemplate.delete({where:{id: taskTemplateId}})
     }
 
-    public async getTaskTemplateId(taskTemplateId: string){
+    public async getTaskTemplates(taskTemplateId: string){
         return this.prisma.taskTemplate.findMany({where:{id: taskTemplateId}})
     }
 }

@@ -12,11 +12,11 @@ export class SubquestTemplateRepo {
         return this.prisma.subquestTemplate.create({data: subquestTemplate})
     }
 
-    public async deleteSubquestTemplateId(subquestTemplateId: string){
+    public async deleteSubquestTemplate(subquestTemplateId: string){
         return this.prisma.subquestTemplate.delete({where:{id: subquestTemplateId}})
     }
 
-    public async getSubquestTemplateId(subquestTemplateId: string){
+    public async getSubquestTemplates(subquestTemplateId: string){
         return this.prisma.subquestTemplate.findMany({where:{id: subquestTemplateId}})
     }
 }

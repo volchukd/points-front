@@ -29,6 +29,11 @@ export class PublicationRepo {
         return this.prisma.publication.create({data: publication})
     }
 
+    public async getInfoBlockList(){
+        return this.prisma.publication.findMany({include: {InfoBlockToContentEntity: {include:{infoBlock: true}}}})
+    }
+
+
     public async getPublications(publicationsId: string[]) {
         return this.prisma.publication.findMany({where: {id: {in:publicationsId}}})
     }
