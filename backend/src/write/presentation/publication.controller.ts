@@ -9,17 +9,11 @@ import { InfoBlock } from "@prisma/client";
 export class PublicationController {
     constructor(private publicationRepository: PublicationRepo) {
     }
-    
-    @Put('/:publicationId/title')
-    public async updatePublicationTitle(@Body() updatedTitle: string, @Param('publicationId') publicationId: string) {
-        await this.publicationRepository.updateTitleById(publicationId, updatedTitle)
-    }
 
     @Get('/:publicationId')
     public async getPublication(@Param('publicationId') publicationId: string) {
-        const getPublication = this.publicationRepository.getPublication(publicationId) 
-        const getInfoBlockList = this.publicationRepository.getInfoBlockList()
-        return [getPublication, getInfoBlockList]
+        return this.publicationRepository.getPublicationById(publicationId) 
+        
     }
 
     @Delete('/:publication/publicationId/delete')
