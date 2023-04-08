@@ -38,7 +38,7 @@ export class PublicationRepo {
         return this.prisma.publication.findMany({where: {id: {in:publicationsId}}})
     }
 
-    public async updateInfoBlocksList(infoBlocks: InfoBlock[]) {
-        return this.prisma.publication.updateMany({data:infoBlocks})
+    public async updatePublication(publication: Publication) {
+        return this.prisma.publication.updateMany({data: publication})
     }
   }

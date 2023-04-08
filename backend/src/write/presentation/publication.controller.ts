@@ -17,7 +17,9 @@ export class PublicationController {
 
     @Get('/:publicationId')
     public async getPublication(@Param('publicationId') publicationId: string) {
-        return this.publicationRepository.getPublication(publicationId)
+        const getPublication = this.publicationRepository.getPublication(publicationId) 
+        const getInfoBlockList = this.publicationRepository.getInfoBlockList()
+        return [getPublication, getInfoBlockList]
     }
 
     @Delete('/:publication/publicationId/delete')
@@ -33,8 +35,8 @@ export class PublicationController {
     }
 
     @Put()
-    public async updateInfoBlocksList(@Body() InfoBlocks: InfoBlock[]) {
-        await this.publicationRepository.updateInfoBlocksList(InfoBlocks)
+    public async updatePublication(@Body() publication: Publication) {
+        await this.publicationRepository.updatePublication(publication)
     }
 
     @Get()

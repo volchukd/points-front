@@ -22,17 +22,12 @@ export class RubricRepo {
   }
 
   async updateRubric(rubricId: string, rubric: Rubric): Promise<Rubric> {
-    return this.prisma.rubric.update({
-      where: { id: rubricId },
-      data: rubric,
-      include: { Publication: true },
-    });
+      return this.prisma.rubric.update({where:{id: rubricId}, data: rubric});
   }
 
   async deleteRubricById(rubricId: string): Promise<Rubric> {
     return this.prisma.rubric.delete({
-      where: { id: rubricId },
-      include: { Publication: true },
+      where: { id: rubricId }
     });
   }
 }
