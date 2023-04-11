@@ -2,6 +2,7 @@ import {Injectable} from "@nestjs/common";
 import { PrismaService } from "src/prisma-client/prisma.service";
 import { InfoBlock } from "@prisma/client";
 import { Publication } from "@prisma/client";
+import { skip } from "rxjs";
 
 @Injectable()
 export class PublicationRepo {
@@ -9,8 +10,15 @@ export class PublicationRepo {
         private prisma: PrismaService
     ) {}
 
-    async findAll(): Promise<Publication[]> {
-        return this.prisma.publication.findMany();
+    async findAll(params: {skip?: number; take?: number}): Promise<Publication[]> {
+        const {skip, take} = params;
+
+        if (isNaN(skip)){
+            return this.prisma.publication.findMany({take})
+        }
+        else {
+            return this.prisma.publication.findMany({skip, take})
+        }
       }
  
     public async deletePublicationById(publicationId: string) {

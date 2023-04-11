@@ -34,8 +34,8 @@ export class PublicationController {
     }
 
     @Get()
-    public async getPublications() {
-        return this.publicationRepository.findAll()
+    public async getPublications(params: {skip?: number, take?: number}) {
+        return this.publicationRepository.findAll(params)
     }
     
 }
