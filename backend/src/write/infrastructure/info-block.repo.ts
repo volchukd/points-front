@@ -1,5 +1,5 @@
 import {INestApplication, Injectable} from "@nestjs/common";
-import { InfoBlock } from "@prisma/client";
+import { InfoBlock, InfoBlockToContentEntity } from "@prisma/client";
 import { JSONValue } from "postgres";
 import { PrismaService } from "src/prisma-client/prisma.service";
 import { InfoBlockModule } from "src/read/info-block/info-block.module";
@@ -31,7 +31,11 @@ export class InfoBlockRepo {
     }
 
     public async deleteInfoBlockById(infoBlockId: string){
-        return this.prisma.infoBlock.delete({where: {id: infoBlockId}})
+        return this.prisma.infoBlock.deleteMany({where: {id: infoBlockId}})
+    }
+
+    public async deleteInfoBlockFromSubTable(infoBlockId: string){
+        return this.prisma.infoBlockToContentEntity.deleteMany({where: { id: infoBlockId } });
     }
 
 }

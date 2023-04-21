@@ -34,8 +34,9 @@ export class InfoBlockController {
         return this.infoBlockRepository.findAll()
     }
 
-    @Delete('/:infoBlock/infoBlockId/delete')
+    @Delete('/:id')
     public async deleteInfoblockById(@Param('infoBlockId') infoBlockId: string){
         await this.infoBlockRepository.deleteInfoBlockById(infoBlockId)
+        await this.infoBlockRepository.deleteInfoBlockFromSubTable(infoBlockId)
     }
 }
