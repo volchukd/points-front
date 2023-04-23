@@ -10,16 +10,10 @@ export class PublicationRepo {
         private prisma: PrismaService
     ) {}
 
-    async findAll(params: {skip?: number; take?: number}): Promise<Publication[]> {
-        const {skip, take} = params;
-
-        if (isNaN(skip)){
-            return this.prisma.publication.findMany({take})
+    async findAll(): Promise<Publication[]> {
+ 
+            return this.prisma.publication.findMany({include:{InfoBlockToContentEntity:{include:{infoBlock: true}}}})
         }
-        else {
-            return this.prisma.publication.findMany({skip, take})
-        }
-      }
  
     public async deletePublicationById(publicationId: string) {
         return this.prisma.publication.delete({where:{id: publicationId}})
