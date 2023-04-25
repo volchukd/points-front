@@ -1,0 +1,10 @@
+.search {
+    font-family: 'RaleWay';
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 19px;
+    &__text {
+        color: var(--blue-100);
+        margin-top: 5px;
+    }
+}

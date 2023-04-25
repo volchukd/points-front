@@ -12,7 +12,7 @@ services:
       target: prepare
     volumes:
       - type: bind
-        source: "${FRONTEND_ROOT}/src"
-        target: /app/src
+        source: "${FRONTEND_ROOT}"
+        target: /app
         consistency: delegated
       - "${AVATARS_STORAGE_DIR}:/app/avatars"

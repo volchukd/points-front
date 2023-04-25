@@ -1,0 +1,76 @@
+.subquestCard {
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    // -webkit-tap-highlight-color: transparent;
+    background: none;
+    border: none;
+    text-align: start;
+    &__iconWrapper {
+        padding: 9px;
+        border-radius: 10px;
+        background-color: var(--white-005);
+        box-shadow: var(--shadow-down-s);
+    }
+    &__icon {
+        position: relative;
+        width: 30px;
+        height: 30px;
+        img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+    }
+    &__descriptionWrapper {
+        flex-grow: 1;
+        padding: 14.5px 20px;
+        border-radius: 10px;
+        box-shadow: var(--shadow-down-s);
+        background-color: var(--white-005);
+    }
+    &__description {
+        display: -webkit-box;
+        overflow: hidden;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        font-family: RaleWay, serif;
+        line-height: 19px;
+        color: var(--txt-color);
+    }
+    &_active {
+        .subquestCard {
+            &__iconWrapper {
+                position: relative;
+                z-index: 1;
+                background-color: var(--blue-100);
+            }
+            &__descriptionWrapper {
+                position: relative;
+                background-color: var(--blue-100);
+                &::before {
+                    content: '';
+                    position: absolute;
+                    height: 74%;
+                    width: 4px;
+                    background-color: var(--blue-100);
+                    bottom: 64%;
+                    left: -46px;
+                }
+            }
+            &__description {
+                color: var(--white-005);
+                font-weight: 700;
+            }
+        }
+        &:first-of-type {
+            .subquestCard__descriptionWrapper::before {
+                height: 120%;
+            }
+        }
+    }
+}

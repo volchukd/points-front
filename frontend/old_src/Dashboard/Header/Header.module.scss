@@ -1,0 +1,12 @@
+.header {
+    font-size: 16px;
+    font-family: RaleWay, serif;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--txt-color);
+    &__item {
+        &_blue {
+            color: var(--blue-100);
+        }
+    }
+}

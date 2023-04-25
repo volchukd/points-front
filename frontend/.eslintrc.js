@@ -54,7 +54,7 @@ module.exports = {
     },
   ],
   rules: {
-    'no-use-before-define': ['error', {'functions': false}],
+    'no-use-before-define': ['error', { 'functions': false }],
     'react/require-default-props': 'off',
     '@typescript-eslint/no-empty-interface': 'off',
     '@typescript-eslint/ban-types': 'off',
@@ -65,7 +65,7 @@ module.exports = {
     '@typescript-eslint/quotes': [2, 'single'],
     // '@typescript-eslint/comma-dangle': [2],
     'import/prefer-default-export': [0],
-    'import/no-unresolved': [2, {commonjs: true, amd: true}],
+    'import/no-unresolved': [2, { commonjs: true, amd: true }],
     'import/named': 2,
     'import/namespace': 2,
     'import/default': 2,
@@ -95,3 +95,10 @@ module.exports = {
     ]
   },
 };
+// module.exports = {
+//   "extends": "next",
+//   "rules": {
+//     "react/no-unescaped-entities": "off",
+//     "@next/next/no-page-custom-font": "off"
+//   }
+// }
