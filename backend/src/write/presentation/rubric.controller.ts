@@ -11,12 +11,12 @@ export class RubricController {
     return this.rubricRepository.createRubric(rubric);
   }
 
-  @Put(':rubricId')
+  @Put('/:rubricId')
   public async updateRubric(@Param('rubricId') rubricId: string, @Body() rubric: Rubric) {
     return this.rubricRepository.updateRubric(rubricId, rubric);
   }
 
-  @Get(':rubricId')
+  @Get('/:rubricId')
   public async getRubricById(@Param('rubricId') rubricId: string) {
     return this.rubricRepository.getRubricById(rubricId);
   }
@@ -26,7 +26,7 @@ export class RubricController {
     return this.rubricRepository.getAllRubrics();
   }
 
-  @Delete(':rubricId')
+  @Delete('/:rubricId')
   public async deleteRubricById(@Param('rubricId') rubricId: string) {
     return this.rubricRepository.deleteRubricById(rubricId);
   }
