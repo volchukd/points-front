@@ -43,7 +43,7 @@ model Task {
   subquest       Subquest     @relation(fields: [subquestId], references: [id])
   subquestId     String
   status         String
-  order          BigInt
+  order          Int
 }
 
 model TaskTemplate {
@@ -151,7 +151,7 @@ model Quest {
   questTemplateId String  
   questTemplate   QuestTemplate @relation(fields: [questTemplateId], references: [id])
   status          String
-  order           BigInt
+  order           Int
   Stage           Stage[]
 }
 
@@ -173,7 +173,7 @@ model Subquest {
   stage              Stage            @relation(fields: [stageId], references: [id])
   stageId            String
   status             String
-  order              BigInt
+  order              Int
   Task               Task[]
 }
 
@@ -183,7 +183,7 @@ model SubquestTemplate {
   status          String
   stageTemplate   StageTemplate  @relation(fields: [stageTemplateId], references: [id])
   stageTemplateId String
-  order           BigInt
+  order           Int
   condition       Json
   taskTemplate    TaskTemplate[]
   Subquest        Subquest[]
@@ -198,7 +198,7 @@ model Stage {
   quest           Quest         @relation(fields: [questId], references: [id])
   questId         String
   status          String
-  order           BigInt
+  order           Int
   Subquest        Subquest[]
 }
 

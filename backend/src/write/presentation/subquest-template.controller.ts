@@ -18,9 +18,15 @@ export class SubquestTemplateController {
         await this.subquestTemplateRepository.deleteSubquestTemplate(subquestTemplateId)
     }
 
+    @Get('/:subquestTemplateId')
+    public async getSubquestTemplateById(@Param('subquestTemplateId') subquestTemplateId: string){
+        return this.subquestTemplateRepository.getSubquestTemplateById(subquestTemplateId)
+    }
+
     @Get()
-    public async getSubquestTemplates(@Param('subquestTemplateId') subquestTemplateId: string){
-        return this.subquestTemplateRepository.getSubquestTemplates(subquestTemplateId)
+    public async getAllSudquestTemplate(){
+        return this.subquestTemplateRepository.getAllSubquestTemplates()
     }
 }
+
 

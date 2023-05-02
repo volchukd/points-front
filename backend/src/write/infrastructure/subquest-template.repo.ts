@@ -16,8 +16,13 @@ export class SubquestTemplateRepo {
         return this.prisma.subquestTemplate.delete({where:{id: subquestTemplateId}})
     }
 
-    public async getSubquestTemplates(subquestTemplateId: string){
-        return this.prisma.subquestTemplate.findMany({where:{id: subquestTemplateId}})
+    public async getSubquestTemplateById(subquestTemplateId: string){
+        return this.prisma.subquestTemplate.findUnique({where:{id: subquestTemplateId}})
+    }
+
+    public async getAllSubquestTemplates(): Promise<SubquestTemplate[]>{
+        return this.prisma.subquestTemplate.findMany()
     }
 }
+
 
