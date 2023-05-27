@@ -16,7 +16,7 @@ export class QuestTemplateRepo {
         return this.prisma.questTemplate.delete({where:{id: questTemplateId}})
     }
 
-    public async getQuestTemplateId(questTemplateId: string){
+    public async getQuestTemplates(questTemplateId: string){
         return this.prisma.questTemplate.findMany({where:{id: questTemplateId}})
     }
 

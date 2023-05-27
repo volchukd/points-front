@@ -4,32 +4,30 @@ import { Rubric } from "@prisma/client";
 
 @Controller('rubric')
 export class RubricController {
-    constructor(private rubricRepository: RubricRepo) {
-    }
+  constructor(private rubricRepository: RubricRepo) {}
 
-    @Post('/create')
-    public async createRubric(@Body() rubric : Rubric){
-        await this.rubricRepository.createRubric(rubric)
-        }
-        
-    
-    @Delete('/:rubricId/delete')
-    public async deleteRubricById(@Param('rubricId') rubricId: string){
-        await this.rubricRepository.deleteRubricById(rubricId)
-    }
+  @Post()
+  public async createRubric(@Body() rubric: Rubric) {
+    return this.rubricRepository.createRubric(rubric);
+  }
 
-    @Get('/:rubricId')
-    public async getRubricId(@Param('rubricId') rubricId: string){
-        return this.rubricRepository.getRubricId(rubricId)
-    }
+  @Put('/:rubricId')
+  public async updateRubric(@Param('rubricId') rubricId: string, @Body() rubric: Rubric) {
+    return this.rubricRepository.updateRubric(rubricId, rubric);
+  }
 
-    @Get()
-    public async getRubrics(){
-        return this.rubricRepository.findAll()
-    }
+  @Get('/:rubricId')
+  public async getRubricById(@Param('rubricId') rubricId: string) {
+    return this.rubricRepository.getRubricById(rubricId);
+  }
 
-    @Put('/:ribricId')
-    public async editRubric(@Param('rubricId') rubricId: string){
-        return this.rubricRepository.editRubric(rubricId)
-    }
+  @Get()
+  public async getAllRubrics() {
+    return this.rubricRepository.getAllRubrics();
+  }
+
+  @Delete('/:rubricId')
+  public async deleteRubricById(@Param('rubricId') rubricId: string) {
+    return this.rubricRepository.deleteRubricById(rubricId);
+  }
 }

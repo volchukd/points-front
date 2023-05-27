@@ -13,13 +13,19 @@ export class TaskTemplateController {
         }
          
     
-    @Delete('/:taskTemplateId/delete')
-    public async deleteTaskTemplateId(@Param('taskTemplateId') taskTemplateId: string){
-        await this.taskTemplateRepository.deleteTaskTemplateId(taskTemplateId)
+    @Delete('/:taskTemplateId')
+    public async deleteTaskTemplate(@Param('taskTemplateId') taskTemplateId: string){
+        await this.taskTemplateRepository.deleteTaskTemplate(taskTemplateId)
+    }
+
+    @Get('/:taskTemplateId')
+    public async getTaskTemplates(@Param('taskTemplateId') taskTemplateId: string){
+        return this.taskTemplateRepository.getTaskTemplateById(taskTemplateId)
     }
 
     @Get()
-    public async getTaskTemplateId(@Param('taskTemplateId') taskTemplateId: string){
-        return this.taskTemplateRepository.getTaskTemplateId(taskTemplateId)
+    public async getAllTaskTemplates(){
+        return this.taskTemplateRepository.getAllTaskTemplates()
     }
 }
+

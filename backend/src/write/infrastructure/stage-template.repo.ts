@@ -12,7 +12,7 @@ export class StageTemplateRepo {
         return this.prisma.stageTemplate.create({data: stageTemplate})
     }
 
-    public async deleteStageTemplateId(stageTemplateId: string){
+    public async deleteStageTemplate(stageTemplateId: string){
         return this.prisma.stageTemplate.delete({where:{id: stageTemplateId}})
     }
 
