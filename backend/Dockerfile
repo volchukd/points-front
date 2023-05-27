@@ -6,7 +6,7 @@ RUN apt-get install -y openssl
 ENV TZ=Europe/Moscow
 ENV DATABASE=mayak
 ENV USERNAME=mak
-ENV DATABASE_URL="postgresql://mak:123qwe@backend-postgres/mayak?schema=public"
+ENV DATABASE_URL="postgresql://mak:123qwe@backend-postgres:5432/mayak?schema=public"
 WORKDIR /app
 COPY package.json package-lock.json  ./
 
