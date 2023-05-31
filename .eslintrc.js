@@ -1,60 +1,46 @@
 module.exports = {
   env: {
     browser: true,
-    es2021: true,
+    es2021: true
   },
-  extends: [
-    'plugin:react/recommended',
-    'airbnb',
-  ],
+  extends: ['plugin:react/recommended', 'airbnb', 'plugin:storybook/recommended'],
   parser: '@typescript-eslint/parser',
   parserOptions: {
     project: './tsconfig.json',
     ecmaFeatures: {
-      jsx: true,
+      jsx: true
     },
     ecmaVersion: 'latest',
-    sourceType: 'module',
+    sourceType: 'module'
   },
-  plugins: [
-    'react',
-    '@typescript-eslint',
-    'import'
-  ],
+  plugins: ['react', '@typescript-eslint', 'import'],
   settings: {
     "import/resolver": {
       "node": {
         "extensions": [".js", ".jsx", ".ts", ".tsx"]
       }
     },
-    'import/extensions': [
-      'error',
-      'ignorePackages',
-      {
-        'js': 'never',
-        'jsx': 'never',
-        'ts': 'never',
-        'tsx': 'never'
-      }
-    ],
+    'import/extensions': ['error', 'ignorePackages', {
+      'js': 'never',
+      'jsx': 'never',
+      'ts': 'never',
+      'tsx': 'never'
+    }],
     'import/parsers': {
       '@typescript-eslint/parser': [2, '.ts', '.tsx']
-    },
+    }
   },
-  overrides: [
-    {
-      files: ['*.ts', '*.tsx'],
-      extends: [
-        'plugin:@typescript-eslint/recommended',
-        'plugin:@typescript-eslint/recommended-requiring-type-checking',
-      ],
-      parserOptions: {
-        project: ['./tsconfig.json'],
-      },
-    },
-  ],
+  overrides: [{
+    files: ['*.ts', '*.tsx'],
+    extends: ['plugin:@typescript-eslint/recommended', 'plugin:@typescript-eslint/recommended-requiring-type-checking'],
+    parserOptions: {
+      project: ['./tsconfig.json']
+    }
+  }],
   rules: {
-    'no-use-before-define': ['error', { 'functions': false }],
+    'no-use-before-define': ['error', {
+      'functions': false
+    }],
     'react/require-default-props': 'off',
     '@typescript-eslint/no-empty-interface': 'off',
     '@typescript-eslint/ban-types': 'off',
@@ -65,7 +51,10 @@ module.exports = {
     '@typescript-eslint/quotes': [2, 'single'],
     // '@typescript-eslint/comma-dangle': [2],
     'import/prefer-default-export': [0],
-    'import/no-unresolved': [2, { commonjs: true, amd: true }],
+    'import/no-unresolved': [2, {
+      commonjs: true,
+      amd: true
+    }],
     'import/named': 2,
     'import/namespace': 2,
     'import/default': 2,
@@ -82,23 +71,14 @@ module.exports = {
     }],
     "no-restricted-syntax": ["error", "ForInStatement", "LabeledStatement", "WithStatement"],
     "no-param-reassign": 0,
-    "react/jsx-filename-extension": [1, { "extensions": [".js", ".jsx", ".tsx"] }],
-    "import/extensions": [
-      "error",
-      "ignorePackages",
-      {
-        "js": "never",
-        "jsx": "never",
-        "ts": "never",
-        "tsx": "never"
-      }
-    ]
-  },
+    "react/jsx-filename-extension": [1, {
+      "extensions": [".js", ".jsx", ".tsx"]
+    }],
+    "import/extensions": ["error", "ignorePackages", {
+      "js": "never",
+      "jsx": "never",
+      "ts": "never",
+      "tsx": "never"
+    }]
+  }
 };
-// module.exports = {
-//   "extends": "next",
-//   "rules": {
-//     "react/no-unescaped-entities": "off",
-//     "@next/next/no-page-custom-font": "off"
-//   }
-// }

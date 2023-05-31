@@ -9,9 +9,9 @@
 - `components` -> Тут храним все компоненты
   - ... -> Возможны еще папки
   - `UI` -> Папка в которой храняться компоненты по уровням
-    - `atoms/core` -> Кнопки, инпуты, чекбоксы и т.д.
-    - `molecules`  -> Компоненты состоящие из атомарных компонентов
-    - `organisms`  -> Компоненты состоящие из молекул
+    - `core` -> Кнопки, инпуты, чекбоксы и т.д.
+    - `composite`  -> Компоненты состоящие из атомарных компонентов
+    - `section`  -> Компоненты состоящие из молекул
 - `app`   -> Папка со страницами сайта
   - `[page]` -> страницы [сайта](https://nextjs.org/docs/app/building-your-application/routing)
   - `page.tsx` -> корневая страница
@@ -34,10 +34,10 @@
 
 ```
   Button
-    - index.tsx
+    - index.tsx | Button.tsx
     - Button.module.scss
     - Button.types.ts
-    - Button.stories.tsx
+    - Button.stories.ts
     - hooks
       - useButton.ts
       - useButtonArea.ts
