@@ -1,7 +1,7 @@
 import React from 'react';
-import cn from 'classnames';
+import cs from 'classnames';
 
-import { Menu } from '@/components/Menu';
+import { Menu } from '@/components/UI.old/section/Menu';
 
 import { Inter, Roboto } from '@/styles/fonts';
 import '../styles/globalCss.css';
@@ -16,7 +16,7 @@ interface Props {
 
 export default function RootLayout({ children }: Props) {
   return (
-    <html lang="ru" className={cn(Inter.variable, Roboto.variable)}>
+    <html lang="ru" className={cs(Inter.variable, Roboto.variable)}>
       <body>
         {children}
         <Menu />

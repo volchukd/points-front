@@ -1,0 +1,22 @@
+.header {
+    display: grid;
+    grid-template-columns: 1fr 18fr 1fr;
+    padding: 34px 22px 50px;
+    margin-bottom: -16px;
+    background: var(--white-000);
+    &__text {
+        justify-self: center;
+        color: var(--txt-color);
+        font-size: 20px;
+        font-family: var(--font-main);
+        font-weight: 700;
+        line-height: 1.15;
+        letter-spacing: 0.05em;
+        text-align: center;
+    }
+    &__back {
+        justify-self: start;
+        border: none;
+        background: none;
+    }
+}

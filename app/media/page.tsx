@@ -1,6 +1,5 @@
-import React from 'react'
-import { MediaPage } from '../../components/MediaPage';
+import { MediaPage } from '@/components/UI.old/pages/MediaPage';
 
 export default function Quests() {
-  return <MediaPage />
+  return <MediaPage />;
 }

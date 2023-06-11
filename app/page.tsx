@@ -1,6 +1,4 @@
-import React from 'react';
-
-import { Dashboard } from '../components/Dashboard';
+import { Dashboard } from '@/components/UI.old/pages/Dashboard';
 
 export default function Home() {
   return <Dashboard />;

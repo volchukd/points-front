@@ -1,0 +1,32 @@
+.header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+
+    color: var(--txt-color);
+    font-family: var(--font-main);
+
+    &__username {
+        font-weight: 700;
+        font-size: 30px;
+        line-height: 34px;
+    }
+
+    &__button {
+        border: none;
+        background: none;
+
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 19px;
+        color: inherit;
+    }
+
+    &__button::after {
+        margin-left: 10px;
+        content: url('./bracket.svg');
+        vertical-align: middle;
+    }
+}

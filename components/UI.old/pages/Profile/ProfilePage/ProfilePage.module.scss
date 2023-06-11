@@ -1,0 +1,52 @@
+.profile {
+    box-sizing: border-box;
+    min-height: 100vh;
+
+    padding: 42px 0 90px;
+
+    background-color: var(--blue-005);
+
+    &__header {
+        display: flex;
+        justify-content: center;
+    }
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+
+        margin-top: 35px;
+    }
+
+    &__slider {
+        padding-left: 20px;
+    }
+
+    &__subheader {
+        margin-bottom: 10px;
+
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 24px;
+        font-family: var(--font-main);
+        color: var(--txt-color);
+    }
+
+    &__link {
+        cursor: pointer;
+
+        padding: 0;
+        background: none;
+        border: none;
+
+        font-size: inherit;
+        font-family: inherit;
+        font-weight: inherit;
+        color: inherit
+    }
+
+    &__btn {
+        padding: 0 20px;
+    }
+}

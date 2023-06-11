@@ -1,0 +1,12 @@
+.media {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+}
+
+.media__layout {
+    background-color: var(--blue-005);
+
+    padding: 22px 20px 100px 20px;
+}

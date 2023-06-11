@@ -1,6 +1,11 @@
-// 'use client'
-import { CountryPage } from '../../../components/OnBoarding/CountryPage/CountryPage';
+import { CountryPage } from '@/components/UI.old/pages/CountryPage';
 
-export default function Country({ params }: { params: { slug: string } }) {
-  return <CountryPage params={params} />
+interface Props {
+  params: {
+    slug: string;
+  }
+}
+
+export default function Country({ params }: Props) {
+  return <CountryPage slug={params.slug} />;
 }
