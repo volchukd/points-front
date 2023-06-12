@@ -23,7 +23,7 @@
 ## Папка компонента components/UI/...
 
 - `[ComponentNameFolder]` - Название компонента, например, Button
-  - `index.tsx` -> template компоненты 
+  - `index.tsx` -> template компоненты
   - `[ComponentName].module.scss` -> файл ститлей, например, Button.module.scss
   - `[ComponentName].types.ts` -> типы компонента Button.types.ts
   - `hooks` -> папка с хуками/behaviour
@@ -58,7 +58,7 @@
    - [Ссылка2](https://paulonteri.com/thoughts/atomic-design-react)
    - [Ссылка3](https://andela.com/insights/structuring-your-react-application-atomic-design-principles/)
    - [Ссылка4](https://blog.logrocket.com/applying-atomic-design-next-js-project/)
-- SSR 
+- SSR
   - [Ссылка1](https://habr.com/ru/articles/551948/)
   - [Ссылка2](https://habr.com/ru/companies/alfa/articles/725626/)
   - [Ссылка2](https://habr.com/ru/articles/588468/)
@@ -73,7 +73,7 @@
   > fix/<номер тикета> - ветка с исправлением существующего дефекта
   > hotfix/<номер тикета> - хотфикс к релизу
   > revert/<номер тикета> - откат изменений
-  
+
   >#### Пример
 
   ```
