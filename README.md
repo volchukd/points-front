@@ -102,7 +102,7 @@
     fix(Profile): MD-3 fix RegEx for validation fields
     feat(Button): MD-3 add type "primary"
   ```
-
+    [Соглашение о коммитах](https://www.conventionalcommits.org/ru/v1.0.0/)
 ## Роутинг
 
 ### Структура файлов и папок:
