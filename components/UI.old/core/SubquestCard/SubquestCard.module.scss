@@ -1,0 +1,78 @@
+.subquestCard {
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+
+    border: none;
+    padding: 0;
+
+    border-radius: 10px;
+
+    box-shadow: var(--shadow-down-s);
+
+    line-height: 19px;
+
+    background: var(--white-000);
+
+    &__state {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        padding: 15px 12px;
+
+        box-shadow: var(--shadow-down-s);
+
+        border-radius: 10px;
+
+        &_progress {
+            border-radius: 10px;
+
+            background: var(--blue-100);
+        }
+    }
+
+    &__svg {
+        width: 32px;
+        height: 32px;
+    }
+
+    &__started {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 32px;
+        height: 32px;
+
+        box-shadow: var(--shadow-down-s);
+
+        color: var(--white-000);
+        font-family: var(--font-secondary);
+        font-size: 1rem;
+
+        background: var(--blue-100);
+    }
+
+    &__description {
+        overflow: hidden;
+
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+
+        padding: 0 20px 0 30px;
+
+        font-size: 1rem;
+        text-align: left;
+        color: var(--txt-color);
+        font-family: var(--font-main);
+        overflow-wrap: break-word;
+        &_block {
+            color: var(--txt-color-gray);
+        }
+    }
+}

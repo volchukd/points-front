@@ -1,0 +1,18 @@
+.subquestGroup {
+    &__title {
+        margin-left: 86px;
+        margin-bottom: 22px;
+
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 21px;
+        color: var(--txt-color);
+        font-family: var(--font-main);
+    }
+
+    &__subquests {
+        display: flex;
+        flex-direction: column;
+        gap: 13px;
+    }
+}

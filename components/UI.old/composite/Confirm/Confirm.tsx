@@ -1,0 +1,45 @@
+import React from 'react';
+
+import { Radio } from '../../core/Radio';
+
+import classes from './Confirm.module.scss';
+
+interface Props {
+  id: string;
+  name: string;
+  confirmed: null | boolean; // Если null ни один не будет выбран
+  onChange: (value: boolean) => void;
+  text: string;
+}
+
+export function Confirm({
+  id, name, confirmed, onChange, text,
+}: Props) {
+  const yesId = `${id}y`;
+  const noId = `${id}n`;
+  return (
+    <div className={classes.confirm}>
+      <span className={classes.confirm__header}>{text}</span>
+      <Radio
+        key={yesId}
+        id={yesId}
+        name={name}
+        value
+        checked={confirmed ?? false}
+        className={classes.confirm__radio}
+        onChange={onChange}
+        text="Да"
+      />
+      <Radio
+        key={noId}
+        id={noId}
+        name={name}
+        value={false}
+        checked={confirmed === null ? false : !confirmed}
+        className={classes.confirm__radio}
+        onChange={onChange}
+        text="Нет"
+      />
+    </div>
+  );
+}

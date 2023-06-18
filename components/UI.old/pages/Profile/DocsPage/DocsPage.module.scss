@@ -1,0 +1,26 @@
+.docsPage {
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.docs {
+    flex-grow: 1;
+
+    padding: 35px 20px 20px;
+
+    border-radius: 15px 15px 0 0;
+
+    background-color: var(--blue-005);
+
+    &__cards {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px 20px;
+    }
+
+    &__btn {
+        margin-top: 25px;
+    }
+}

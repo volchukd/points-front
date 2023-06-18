@@ -1,0 +1,17 @@
+:root {
+    --white-000: #FFFFFF;
+    --white-005: #FEFEFF; /* white */
+    --gray-20: #DCDCE2; /* gray_dop */
+    --gray-100: #6C6C8F; /* gray */
+    --blue-005: #F1F7FF; /* light_blue */
+    --blue-100: #4763F1; /* blue */
+
+    --txt-color: #050556; /* dark */
+    --txt-color-gray-light: #CECED7;
+    --txt-color-gray: #9C9CB2; /* 2_grau */
+    --txt-color-blue: #4A6DF6;
+    --txt-color-black: #000;
+
+    --shadow-down-s: 0px 8px 32px rgba(60, 37, 125, 0.08);
+    --shadow-down-m: 0px 15px 28px 8px rgba(60, 37, 125, 0.08);
+}
