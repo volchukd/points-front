@@ -2,7 +2,7 @@ import { Meta, StoryObj } from '@storybook/react';
 import { InputLabel } from './InputLabel';
 
 const meta: Meta<typeof InputLabel> = {
-  title: 'Input/InputLabel',
+  title: 'Core/Input/InputLabel',
   component: InputLabel,
 };
 

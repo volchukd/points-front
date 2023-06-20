@@ -2,11 +2,13 @@ import React, { useState } from 'react';
 
 import  classes from './InputText.module.scss';
 import cn from 'classnames';
+import { InputField } from '../../core/InputField';
+import { InputLabel } from '../../core/InputLabel';
 
 interface Props {
   id: string;
-  type: 'text' | 'email';
-  placeholder: string;
+  type: 'text';
+  placeholder?: string;
   label: string;
   hasError: boolean;
   disabled: boolean;
@@ -35,30 +37,24 @@ export function InputText(
       })}
     >
 
-      <input
-        className={classes.input__field}
+      <InputField
         id={id}
+        className={cn(classes.input__field, {
+          [classes.input__field_withValue]: inputHasValue,
+        })}
+        placeholder={placeholder ?? ''}
         type={type}
-        value={value}
-        onChange={(e) => setValue(e.target.value)}
+        onChange={(e) => {
+          setValue(e.target.value);
+        }}
       />
 
-      <span
+      <InputLabel
+        text={label}
         className={cn(classes.input__label, {
-          [classes.input__label_top]: inputHasValue,
-          [classes.displayBlock]: inputHasValue,
+          [classes.input__label_visible]: inputHasValue,
         })}
-      >
-        {label}
-      </span>
-
-      <span
-        className={cn(classes.input__placeholder, {
-          [classes.displayNone]: inputHasValue,
-        })}
-      >
-        {placeholder}
-      </span>
+      />
 
     </label>
   );

@@ -1,3 +1,5 @@
+import React from 'react';
+
 export enum InfoTypesEnum {
   TEXT = 'TEXT',
   INPUT = 'INPUT',
@@ -31,3 +33,5 @@ export interface SubquestGroup {
   subquests: Subquest[];
   done?: boolean;
 }
+
+export type TInputOnChangeEvent = React.ChangeEvent<HTMLInputElement>;

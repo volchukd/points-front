@@ -2,13 +2,14 @@ import React, { useState } from 'react';
 
 import classes from './InputField.module.scss';
 import cn from 'classnames';
+import { TInputOnChangeEvent } from '@/common/types';
 
 interface Props {
   id?: string;
   type?: 'text' | 'email' | 'password';
   className?: string;
   placeholder?: string;
-  onChange?: (value: string) => void;
+  onChange?: (e: TInputOnChangeEvent) => void;
 }
 
 export function InputField(
@@ -32,7 +33,7 @@ export function InputField(
       onChange={(e) => {
         setValue(e.target.value);
         if (onChange) {
-          onChange(e.target.value);
+          onChange(e);
         }
       }}
     />

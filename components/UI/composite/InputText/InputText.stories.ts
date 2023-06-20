@@ -2,7 +2,7 @@ import { Meta, StoryObj } from '@storybook/react';
 import { InputText } from './InputText';
 
 const meta: Meta<typeof InputText> = {
-  title: 'InputText',
+  title: 'Composite/Input/InputText',
   component: InputText,
 };
 
