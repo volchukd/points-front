@@ -1,0 +1,29 @@
+{
+  "extends": [
+    "stylelint-config-standard-scss",
+    "stylelint-config-rational-order"
+  ],
+  "plugins": [
+    "stylelint-scss"
+  ],
+  "rules": {
+    "selector-class-pattern": ".+",
+
+    "declaration-colon-space-before": "never",
+    "block-opening-brace-space-before": "always",
+
+    "max-empty-lines": 1,
+
+    "rule-empty-line-before": "always",
+
+    "block-closing-brace-empty-line-before": "never",
+    "declaration-empty-line-before": ["never", {
+      "ignore": [
+        "after-declaration"
+      ]
+    }],
+    "plugin/rational-order": [true, {
+      "empty-line-between-groups": true
+    }]
+  }
+}

@@ -1,3 +1,5 @@
+const StylelintPlugin = require('stylelint-webpack-plugin');
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   webpack(config) {
@@ -22,6 +24,8 @@ const nextConfig = {
 
     // Modify the file loader rule to ignore *.svg, since we have it handled now.
     fileLoaderRule.exclude = /\.svg$/i;
+
+    config.plugins.push(new StylelintPlugin());
 
     return config;
   },
