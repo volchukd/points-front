@@ -3,12 +3,7 @@
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
 
-import {
-  mediaCardsCountries,
-  storiesData,
-  servicesData,
-  countriesData,
-} from '@/common/mockData';
+import { countriesData, mediaCardsCountries, servicesData, storiesData, } from '@/common/mockData';
 
 import { useQuest } from '@/common/hooks/useQuest';
 import { Slider } from '../../core/Slider';
@@ -20,6 +15,7 @@ import { TaskCard } from '../../core/TaskCard/TaskCard';
 import { SubquestCard } from '../../core/SubquestCard/SubquestCard';
 
 import classes from './Dashboard.module.scss';
+import { Icon32Px, EIcon32PxNames } from '@/components/UI/core/Icon32Px';
 
 const stories = storiesData.map((item) => (
   <Stories
@@ -46,6 +42,9 @@ export function Dashboard() {
       <div className={classes.dashboard__header}>
         {/* <Header /> */}
       </div>
+
+      <Icon32Px iconName={EIcon32PxNames.ArrowBack} />
+
       <div className={classes.dashboard__stories}>
         <Slider elements={stories} />
       </div>
