@@ -1,0 +1,27 @@
+@mixin text($fs, $lh, $fw) {
+    font-size: $fs;
+    line-height: $lh;
+    font-weight: $fw;
+}
+
+.text {
+    color: #1B1B1B;
+    &__pill {
+        @include text(12px, 14px, 400)
+    }
+    &__menu {
+        @include text(14px, 16px, 500)
+    }
+    &__button {
+        @include text(16px, 20px, 500)
+    }
+    &__small {
+        @include text(12px, 14px, 400)
+    }
+    &__middle {
+        @include text(12px, 14px, 400)
+    }
+    &__large {
+        @include text(12px, 14px, 400)
+    }
+}
