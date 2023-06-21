@@ -10855,18 +10855,7 @@
     "postcss-selector-parser" "^6.0.13"
     "postcss-value-parser" "^4.2.0"
 
-"stylelint-webpack-plugin@^4.1.1":
-  "integrity" "sha512-yOyd2AfrxfawxKDememazGVJX2vMq9o11E6HvBu4+SKvgK3ZulkjpYdI1muBTxItwoxH2UmfIZzQM+/M5V3kTQ=="
-  "resolved" "https://registry.npmjs.org/stylelint-webpack-plugin/-/stylelint-webpack-plugin-4.1.1.tgz"
-  "version" "4.1.1"
-  dependencies:
-    "globby" "^11.1.0"
-    "jest-worker" "^29.5.0"
-    "micromatch" "^4.0.5"
-    "normalize-path" "^3.0.0"
-    "schema-utils" "^4.0.0"
-
-"stylelint@^13.0.0 || ^14.0.0 || ^15.0.0", "stylelint@^14.0.0 || ^15.0.0", "stylelint@^14.5.1 || ^15.0.0", "stylelint@^15.5.0", "stylelint@^15.8.0":
+"stylelint@^14.0.0 || ^15.0.0", "stylelint@^14.5.1 || ^15.0.0", "stylelint@^15.5.0", "stylelint@^15.8.0":
   "integrity" "sha512-x9qBk84F3MEjMEUNCE7MtWmfj9G9y5XzJ0cpQeJdy2l/IoqjC8Ih0N0ytmOTnXE4Yv0J7I1cmVRQUVNSPCxTsA=="
   "resolved" "https://registry.npmjs.org/stylelint/-/stylelint-15.8.0.tgz"
   "version" "15.8.0"
