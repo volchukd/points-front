@@ -1,0 +1,70 @@
+import React, { useState } from 'react';
+
+import classes from './InputPassword.module.scss';
+import cn from 'classnames';
+import { InputField } from '../../core/InputField';
+import { InputLabel } from '../../core/InputLabel';
+import { EIcon32PxNames, Icon32Px } from '../../core/Icon32Px';
+
+interface Props {
+  id: string;
+  placeholder?: string;
+  label: string;
+  hasError: boolean;
+  disabled: boolean;
+}
+
+export function InputPassword(
+  {
+    id,
+    placeholder,
+    label,
+    hasError,
+    disabled,
+  }: Props,
+) {
+  const [value, setValue] = useState('');
+  const [isInputTypePassword, setIsInputTypePassword] = useState(true);
+
+  const changeTypeIcon = isInputTypePassword ? <Icon32Px iconName={EIcon32PxNames.EyeOff} /> : <Icon32Px iconName={EIcon32PxNames.EyeOn} />;
+  const inputHasValue = value !== '';
+  const inputType = isInputTypePassword ? 'password' : 'text';
+
+  return (
+    <label
+      htmlFor={id}
+      className={cn(classes.input, {
+        [classes.input_hasError]: hasError,
+        [classes.input_disabled]: disabled,
+      })}
+    >
+
+      <InputField
+        id={id}
+        className={cn(classes.input__field, {
+          [classes.input__field_withValue]: inputHasValue,
+        })}
+        placeholder={placeholder ?? ''}
+        type={inputType}
+        onChange={(e) => {
+          setValue(e.target.value);
+        }}
+      />
+
+      <InputLabel
+        text={label}
+        className={cn(classes.input__label, {
+          [classes.input__label_visible]: inputHasValue,
+        })}
+      />
+
+      <button
+        className={classes.input__changeType}
+        onClick={() => setIsInputTypePassword(!isInputTypePassword)}
+      >
+        {changeTypeIcon}
+      </button>
+
+    </label>
+  );
+}

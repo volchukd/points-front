@@ -7,7 +7,7 @@ import { InputLabel } from '../../core/InputLabel';
 
 interface Props {
   id: string;
-  type: 'text';
+  type: 'text' | 'email';
   placeholder?: string;
   label: string;
   hasError: boolean;
