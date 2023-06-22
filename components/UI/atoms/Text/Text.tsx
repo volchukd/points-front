@@ -1,5 +1,6 @@
-import React, { HTMLAttributes } from 'react';
 import clsx from 'clsx';
+import React, { HTMLAttributes } from 'react';
+
 import classes from './Text.module.scss';
 
 interface Props extends HTMLAttributes<HTMLSpanElement> {
@@ -7,21 +8,14 @@ interface Props extends HTMLAttributes<HTMLSpanElement> {
 }
 
 export function Text({ variant = 'pill', children }: Props) {
-  const textClasses = clsx(
-    [classes.text],
-    {
-      [classes.text__pill]: variant === 'pill',
-      [classes.text__menu]: variant === 'menu',
-      [classes.text__button]: variant === 'button',
-      [classes.text__small]: variant === 'small',
-      [classes.text__middle]: variant === 'middle',
-      [classes.text__large]: variant === 'large',
-    },
-  );
+  const textClasses = clsx([classes.text], {
+    [classes.text__pill]: variant === 'pill',
+    [classes.text__menu]: variant === 'menu',
+    [classes.text__button]: variant === 'button',
+    [classes.text__small]: variant === 'small',
+    [classes.text__middle]: variant === 'middle',
+    [classes.text__large]: variant === 'large',
+  });
 
-  return (
-    <span className={textClasses}>
-      {children}
-    </span>
-  );
+  return <span className={textClasses}>{children}</span>;
 }

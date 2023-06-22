@@ -5,13 +5,12 @@ import { useRouter } from 'next/navigation';
 
 import { ProgressBar } from '../../core/ProgressBar';
 
-import IconPlane from './icons/plane.svg';
+import classes from './CountryCard.module.scss';
+import IconAnimal from './icons/animal.svg';
 import IconApple from './icons/apple.svg';
 import IconHome from './icons/home.svg';
+import IconPlane from './icons/plane.svg';
 import IconWeather from './icons/weather.svg';
-import IconAnimal from './icons/animal.svg';
-
-import classes from './CountryCard.module.scss';
 
 interface Props {
   countryName: string;

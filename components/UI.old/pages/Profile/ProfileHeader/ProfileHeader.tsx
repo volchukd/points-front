@@ -1,7 +1,10 @@
-import React from 'react';
 import { useRouter } from 'next/navigation';
-import classes from './ProfileHeader.module.scss';
+import React from 'react';
+
 import Foto from '../foto.svg';
+
+import classes from './ProfileHeader.module.scss';
+
 
 interface Props {
   name: string;

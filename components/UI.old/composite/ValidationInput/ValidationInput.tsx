@@ -1,8 +1,9 @@
 import React from 'react';
 
+import { Input } from '../../core/Input';
+
 import classes from './ValidationInput.module.scss';
 
-import { Input } from '../../core/Input';
 
 interface Props {
   name: string;

@@ -6,7 +6,6 @@ import {
 } from '@/common/mockData';
 
 import { MediaBlock } from './MediaBlock';
-
 import classes from './MediaPage.module.scss';
 
 export function MediaPage() {

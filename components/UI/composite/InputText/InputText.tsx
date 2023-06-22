@@ -1,9 +1,10 @@
+import cn from 'classnames';
 import React, { useState } from 'react';
 
-import  classes from './InputText.module.scss';
-import cn from 'classnames';
 import { InputField } from '../../core/InputField';
 import { InputLabel } from '../../core/InputLabel';
+
+import classes from './InputText.module.scss';
 
 interface Props {
   id: string;
@@ -14,16 +15,14 @@ interface Props {
   disabled: boolean;
 }
 
-export function InputText(
-  {
-    id,
-    type,
-    placeholder,
-    label,
-    hasError,
-    disabled,
-  }: Props,
-) {
+export function InputText({
+  id,
+  type,
+  placeholder,
+  label,
+  hasError,
+  disabled,
+}: Props) {
   const [value, setValue] = useState('');
 
   const inputHasValue = value !== '';
@@ -36,7 +35,6 @@ export function InputText(
         [classes.input_disabled]: disabled,
       })}
     >
-
       <InputField
         id={id}
         className={cn(classes.input__field, {
@@ -55,7 +53,6 @@ export function InputText(
           [classes.input__label_visible]: inputHasValue,
         })}
       />
-
     </label>
   );
 }

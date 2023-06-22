@@ -1,9 +1,9 @@
 import React from 'react';
 
-import { RenderComponent } from './components/RenderComponent';
-import { IRresponseInfo } from './InfoBlock.types';
-
 import classes from './InfoBlock.module.scss';
+import { IRresponseInfo } from './InfoBlock.types';
+import { RenderComponent } from './components/RenderComponent';
+
 
 export function InfoBlock({ data }: { data: IRresponseInfo[] }) {
   return (

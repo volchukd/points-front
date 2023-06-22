@@ -1,10 +1,11 @@
+import cn from 'classnames';
 import React, { useState } from 'react';
 
-import classes from './InputPassword.module.scss';
-import cn from 'classnames';
+import { EIcon32PxNames, Icon32Px } from '../../core/Icon32Px';
 import { InputField } from '../../core/InputField';
 import { InputLabel } from '../../core/InputLabel';
-import { EIcon32PxNames, Icon32Px } from '../../core/Icon32Px';
+
+import classes from './InputPassword.module.scss';
 
 interface Props {
   id: string;
@@ -14,19 +15,21 @@ interface Props {
   disabled: boolean;
 }
 
-export function InputPassword(
-  {
-    id,
-    placeholder,
-    label,
-    hasError,
-    disabled,
-  }: Props,
-) {
+export function InputPassword({
+  id,
+  placeholder,
+  label,
+  hasError,
+  disabled,
+}: Props) {
   const [value, setValue] = useState('');
   const [isInputTypePassword, setIsInputTypePassword] = useState(true);
 
-  const changeTypeIcon = isInputTypePassword ? <Icon32Px iconName={EIcon32PxNames.EyeOff} /> : <Icon32Px iconName={EIcon32PxNames.EyeOn} />;
+  const changeTypeIcon = isInputTypePassword ? (
+    <Icon32Px iconName={EIcon32PxNames.EyeOff} />
+  ) : (
+    <Icon32Px iconName={EIcon32PxNames.EyeOn} />
+  );
   const inputHasValue = value !== '';
   const inputType = isInputTypePassword ? 'password' : 'text';
 
@@ -38,7 +41,6 @@ export function InputPassword(
         [classes.input_disabled]: disabled,
       })}
     >
-
       <InputField
         id={id}
         className={cn(classes.input__field, {
@@ -64,7 +66,6 @@ export function InputPassword(
       >
         {changeTypeIcon}
       </button>
-
     </label>
   );
 }

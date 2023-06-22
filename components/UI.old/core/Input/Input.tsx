@@ -1,5 +1,5 @@
-import React, { useRef, useLayoutEffect } from 'react';
 import cn from 'classnames';
+import React, { useRef, useLayoutEffect } from 'react';
 
 import classes from './Input.module.scss';
 

@@ -1,15 +1,16 @@
 'use client';
 
-import React from 'react';
 import { useRouter } from 'next/navigation';
+import React from 'react';
 
 import { ActualCard } from '@/components/UI.old/core/ActualCard';
 import { BigInfoCard } from '@/components/UI.old/core/BigInfoCard';
 import { Slider } from '@/components/UI.old/core/Slider';
 
+import { MediaCardData } from '../MediaPageInterfaces';
+
 import classes from './MediaBlock.module.scss';
 
-import { MediaCardData } from '../MediaPageInterfaces';
 
 interface Props {
   title?: string | undefined;

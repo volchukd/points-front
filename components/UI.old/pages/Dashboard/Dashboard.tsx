@@ -1,8 +1,10 @@
 'use client';
 
-import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
+import React, { useState } from 'react';
 
+
+import { useQuest } from '@/common/hooks/useQuest';
 import {
   mediaCardsCountries,
   storiesData,
@@ -10,16 +12,15 @@ import {
   countriesData,
 } from '@/common/mockData';
 
-import { useQuest } from '@/common/hooks/useQuest';
 import { Slider } from '../../core/Slider';
-import { Stories } from './Stories/Stories';
-import { Actual } from './Actual';
-import { Services } from './Services';
-import { Quest } from './Quest/Quest';
-import { TaskCard } from '../../core/TaskCard/TaskCard';
 import { SubquestCard } from '../../core/SubquestCard/SubquestCard';
+import { TaskCard } from '../../core/TaskCard/TaskCard';
 
+import { Actual } from './Actual';
 import classes from './Dashboard.module.scss';
+import { Quest } from './Quest/Quest';
+import { Services } from './Services';
+import { Stories } from './Stories/Stories';
 
 const stories = storiesData.map((item) => (
   <Stories img={item.img} key={item.id} isActive={item.isActive} />

@@ -1,8 +1,10 @@
 'use client';
 
-import React from 'react';
 import { useRouter } from 'next/navigation';
+import React from 'react';
 
+import { addDocumentData } from '@/common/mockData/Profile/AddDocuments';
+import { documentData } from '@/common/mockData/Profile/Documents';
 import { Header } from '@/components/UI.old/composite/Header';
 import {
   ActionButton,
@@ -10,8 +12,6 @@ import {
   ActionButtonSizes,
 } from '@/components/UI.old/core/ActionButton';
 
-import { documentData } from '@/common/mockData/Profile/Documents';
-import { addDocumentData } from '@/common/mockData/Profile/AddDocuments';
 
 import { AddDocument } from '../AddDocument/AddDocument';
 import { Document } from '../Documents/Documents';

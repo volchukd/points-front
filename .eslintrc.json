@@ -57,6 +57,15 @@
         "some": ["nesting", "id"]
       }
     }],
+    "import/no-extraneous-dependencies":[
+      "error",
+      {
+        "devDependencies":[
+          "**/*.stories.ts",
+          "**/*.stories.tsx"
+        ]
+      }
+    ],
     "no-restricted-syntax": ["error", "ForInStatement", "LabeledStatement", "WithStatement"],
     "no-param-reassign": 0,
     "react/jsx-filename-extension": [1, {

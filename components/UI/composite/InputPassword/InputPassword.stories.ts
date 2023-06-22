@@ -1,4 +1,5 @@
 import { Meta, StoryObj } from '@storybook/react';
+
 import { InputPassword } from './InputPassword';
 
 const meta: Meta<typeof InputPassword> = {

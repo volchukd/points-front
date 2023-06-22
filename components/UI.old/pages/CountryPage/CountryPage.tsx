@@ -1,18 +1,18 @@
 'use client';
 
-import React, { useState, useEffect } from 'react';
 import Image from 'next/image';
 import { useRouter } from 'next/navigation';
+import React, { useState, useEffect } from 'react';
 
 import { countriesData } from '@/common/mockData';
 
 import { Header } from '../../composite/Header';
-import { Radio } from '../../core/Radio';
 import {
   ActionButton,
   ActionButtonVariants,
   ActionButtonSizes,
 } from '../../core/ActionButton';
+import { Radio } from '../../core/Radio';
 
 import classes from './CountryPage.module.scss';
 

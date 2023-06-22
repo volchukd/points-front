@@ -1,8 +1,7 @@
-import React from 'react';
 import cn from 'classnames';
+import React from 'react';
 
 import classes from './Header.module.scss';
-
 import Arrow from './arrow.svg';
 
 interface Props {

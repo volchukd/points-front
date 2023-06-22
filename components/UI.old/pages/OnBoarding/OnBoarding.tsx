@@ -2,21 +2,19 @@
 
 // Нужно придумать как сделать нормальный степпер совместимый с next
 
-import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
+import React, { useState } from 'react';
 
 import { Header } from '../../composite/Header';
-import { ProgressBar } from '../../core/ProgressBar';
 import {
   ActionButton,
   ActionButtonVariants,
   ActionButtonSizes,
 } from '../../core/ActionButton';
-
-import { useStepperState } from './hooks/useStepperState';
+import { ProgressBar } from '../../core/ProgressBar';
 
 import classes from './OnBoarding.module.scss';
-
+import { useStepperState } from './hooks/useStepperState';
 import steps from './steps';
 
 const defaultData = [

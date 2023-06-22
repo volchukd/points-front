@@ -1,8 +1,7 @@
+import cn from 'classnames';
 import React from 'react';
 
-import cn from 'classnames';
 import classes from './SubquestCard.module.scss';
-
 import Lamp from './lamp.svg';
 import Lock from './lock.svg';
 

@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
 import cn from 'classnames';
+import React, { useState } from 'react';
 
 import classes from './Input.module.scss';
 

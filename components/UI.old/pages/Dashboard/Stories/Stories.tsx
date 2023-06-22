@@ -1,7 +1,6 @@
-import React from 'react';
 import cn from 'classnames';
-
 import Image from 'next/image';
+import React from 'react';
 
 import classes from './Stories.module.scss';
 
