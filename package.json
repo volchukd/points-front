@@ -10,7 +10,7 @@
     "fix": "prettier --write \"**/*.{ts,tsx,scss,css}\" & stylelint \"**/*.{css,scss}\" --fix & next lint --fix",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build",
-    "init-husky": "husky install"
+    "init-husky": "husky install && bash -c 'chmod ug+x .husky/*'"
   },
   "lint-staged": {
     "*.{ts,tsx,css,scss}": [
