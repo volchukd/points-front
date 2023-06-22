@@ -13,7 +13,13 @@
   },
   "lint-staged": {
     "*.{ts,tsx,css,scss}": [
-      "npm run fix"
+      "prettier --write"
+    ],
+    "*.{ts,tsx}": [
+      "eslint --fix"
+    ],
+    "*.{css,scss}": [
+      "stylelint --fix"
     ]
   },
   "dependencies": {
