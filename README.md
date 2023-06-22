@@ -47,7 +47,7 @@
 
   > - interface |  `I[NameInCamelCaseOrSimpleName]`, например, `IResponseUser` | `IUser`
   > - type |  `[NameInCamelCaseOrSimpleName]`, например, `ResponseUser` | `User`
-  > - enum |  `[NameInCamelCaseOrSimpleName]Enum`, например, `ResponseUserEnum` | `UserEnum`
+  > - enum |  `E[NameInCamelCaseOrSimpleName]`, например, `EResponseUser` | `EUser`
 
 ## Полезные ссылки
 
@@ -63,46 +63,46 @@
   - [Ссылка2](https://habr.com/ru/companies/alfa/articles/725626/)
   - [Ссылка2](https://habr.com/ru/articles/588468/)
 
-  ## Git
+## Git
 
-  Управление ветками осуществляется по методике [`git-flow`](http://danielkummer.github.io/git-flow-cheatsheet/index.ru_RU.html)
+Управление ветками осуществляется по методике [`git-flow`](http://danielkummer.github.io/git-flow-cheatsheet/index.ru_RU.html)
 
-  ### Именование веток
+### Именование веток
 
-  > feat/<номер тикета> - ветка с разработкой нового/доработкой старого функционала
-  > fix/<номер тикета> - ветка с исправлением существующего дефекта
-  > hotfix/<номер тикета> - хотфикс к релизу
-  > revert/<номер тикета> - откат изменений
+> feat/<номер тикета> - ветка с разработкой нового/доработкой старого функционала
+> fix/<номер тикета> - ветка с исправлением существующего дефекта
+> hotfix/<номер тикета> - хотфикс к релизу
+> revert/<номер тикета> - откат изменений
 
-  >#### Пример
+>#### Пример
 
-  ```
-    feat/MD-3-profile
-    feat/MD-8
-    fix/MD-15-footer
-  ```
+```
+  feat/MD-3-profile
+  feat/MD-8
+  fix/MD-15-footer
+```
 
-  ### Общие правила по формату коммита
-  ```
+### Общие правила по формату коммита
+```
   <type>(<area>):<номер тикета> <сообщение коммита>
   или
   <type>:<номер тикета> <сообщение коммита>
-  ```
-  Где `<type>` тип изменения в коммите соответствующий списку:
-    - feat - для фич
-    - fix - для исправлений
-    - revert - для отката изменений
+```
+Где `<type>` тип изменения в коммите соответствующий списку:
+  - feat - для фич
+  - fix - для исправлений
+  - revert - для отката изменений
 
-  `<area>` - название блока, части проекта или компонента в котором проводились работы (можно опустить)
+`<area>` - название блока, части проекта или компонента в котором проводились работы (можно опустить)
 
-  >#### Пример
+>#### Пример
 
-  ```
-    feat(Profile): MD-3 add fields validation
-    fix(Profile): MD-3 fix RegEx for validation fields
-    feat(Button): MD-3 add type "primary"
-  ```
-    [Соглашение о коммитах](https://www.conventionalcommits.org/ru/v1.0.0/)
+```
+  feat(Profile): MD-3 add fields validation
+  fix(Profile): MD-3 fix RegEx for validation fields
+  feat(Button): MD-3 add type "primary"
+```
+[Соглашение о коммитах](https://www.conventionalcommits.org/ru/v1.0.0/)
 ## Роутинг
 
 ### Структура файлов и папок:
