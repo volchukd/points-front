@@ -11,6 +11,11 @@
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"
   },
+  "lint-staged": {
+    "*.{ts,tsx,css,scss}": [
+      "npm run fix"
+    ]
+  },
   "dependencies": {
     "@svgr/webpack": "^8.0.1",
     "@types/node": "20.2.5",
@@ -44,6 +49,8 @@
     "eslint-plugin-react": "^7.32.2",
     "eslint-plugin-react-hooks": "^4.6.0",
     "eslint-plugin-storybook": "^0.6.12",
+    "husky": "^8.0.3",
+    "lint-staged": "^13.2.2",
     "prettier": "^2.8.8",
     "storybook": "^7.0.18",
     "stylelint": "^15.8.0",
