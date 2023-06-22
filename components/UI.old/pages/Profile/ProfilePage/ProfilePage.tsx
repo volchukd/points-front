@@ -3,7 +3,11 @@
 import { useRouter } from 'next/navigation';
 
 import { Slider } from '@/components/UI.old/core/Slider';
-import { ActionButton, ActionButtonVariants, ActionButtonSizes } from '@/components/UI.old/core/ActionButton';
+import {
+  ActionButton,
+  ActionButtonVariants,
+  ActionButtonSizes,
+} from '@/components/UI.old/core/ActionButton';
 import { documentData } from '@/common/mockData/Profile/Documents';
 import { achievementData } from '@/common/mockData/Profile/Achievement';
 

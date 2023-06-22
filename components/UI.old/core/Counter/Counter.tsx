@@ -26,12 +26,10 @@ export function Counter({ value, onChange }: Props) {
         type="text"
         disabled
         value={value}
-        className={
-          classNames(
-            classes.counter__input,
-            value > 0 ? classes.counter__input_active : null,
-          )
-        }
+        className={classNames(
+          classes.counter__input,
+          value > 0 ? classes.counter__input_active : null,
+        )}
       />
       <button
         type="button"

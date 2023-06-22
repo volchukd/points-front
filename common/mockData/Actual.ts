@@ -1,9 +1,9 @@
 // Нигде не используется
 
 export const actualData: {
-  id: string,
-  text: string,
-  imageUrl: string,
+  id: string;
+  text: string;
+  imageUrl: string;
 }[] = [
   {
     id: 'HJstHEZtWS2ZSLu8EnadT',

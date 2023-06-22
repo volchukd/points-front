@@ -7,7 +7,11 @@ import { useRouter } from 'next/navigation';
 
 import { Header } from '../../composite/Header';
 import { ProgressBar } from '../../core/ProgressBar';
-import { ActionButton, ActionButtonVariants, ActionButtonSizes } from '../../core/ActionButton';
+import {
+  ActionButton,
+  ActionButtonVariants,
+  ActionButtonSizes,
+} from '../../core/ActionButton';
 
 import { useStepperState } from './hooks/useStepperState';
 
@@ -58,10 +62,7 @@ export function OnBoarding() {
           Пройдите опрос, чтоб мы знали, с чем вам нужно помочь
         </span>
         <div className={classes.onboarding__progressbar}>
-          <ProgressBar
-            progress={activeStep * 50}
-            transitionTime={0.3}
-          />
+          <ProgressBar progress={activeStep * 50} transitionTime={0.3} />
         </div>
         <div className={classes.onboarding__fields}>
           <Component getValue={getValue} setValue={setValue} />

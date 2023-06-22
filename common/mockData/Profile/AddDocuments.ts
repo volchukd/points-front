@@ -1,6 +1,6 @@
 export const addDocumentData: {
-  id: string,
-  name: string,
+  id: string;
+  name: string;
 }[] = [
   {
     id: 'HJstHEZtWS2ZSdsfgdfgdf',

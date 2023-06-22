@@ -1,26 +1,27 @@
 .tag {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     width: min-content;
 
     padding: 4px 16px;
-    border-radius: 50px;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    background-color: transparent;
-    color: var(--blue-100);
 
     border: 2px solid var(--blue-100);
+    border-radius: 50px;
+
+    background-color: transparent;
+
+    color: var(--blue-100);
+    font-family: RaleWay, sans-serif;
 
     font-size: 12px;
-    font-family: RaleWay, sans-serif;
     font-weight: bold;
 
     white-space: nowrap;
 
     &_bold {
         background-color: var(--blue-100);
+
         color: var(--white-005);
     }
 }

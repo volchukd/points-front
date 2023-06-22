@@ -7,9 +7,5 @@ interface Props {
 }
 
 export function ErrorMessage({ children }: Props) {
-  return (
-    <div className={classes.errorMessage}>
-      {children}
-    </div>
-  );
+  return <div className={classes.errorMessage}>{children}</div>;
 }

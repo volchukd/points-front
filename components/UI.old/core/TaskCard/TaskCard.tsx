@@ -27,9 +27,7 @@ export function TaskCard({ description, done, action }: Props) {
         </div>
       </div>
       <div className={classes.taskCard__descriptionWrapper}>
-        <div className={classes.taskCard__description}>
-          {description}
-        </div>
+        <div className={classes.taskCard__description}>{description}</div>
       </div>
     </button>
   );

@@ -7,7 +7,11 @@ import { ErrorMessage } from '@/components/UI.old/core/ErrorMessage/ErrorMessage
 
 import { tasks } from '@/common/mockData/Quests';
 
-import { ActionButton, ActionButtonSizes, ActionButtonVariants } from '../../../core/ActionButton';
+import {
+  ActionButton,
+  ActionButtonSizes,
+  ActionButtonVariants,
+} from '../../../core/ActionButton';
 
 import classes from './TaskPage.module.scss';
 

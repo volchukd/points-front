@@ -1,14 +1,14 @@
 import { shuffle } from 'radash';
 
 type MediaCardData = {
-  id: string,
-  title: string,
-  imageUrl: string,
-  tags: string[],
-  text: string,
-  author: string,
-  date: string,
-  hasImage: boolean,
+  id: string;
+  title: string;
+  imageUrl: string;
+  tags: string[];
+  text: string;
+  author: string;
+  date: string;
+  hasImage: boolean;
 };
 
 export const mediaCards: MediaCardData[] = [
@@ -18,18 +18,19 @@ export const mediaCards: MediaCardData[] = [
     title: 'Черногория по&nbsp;пунктам',
     imageUrl: '/images/media/montenegro.jpg',
     tags: ['Переезд', 'Черногория', ''],
-    text: ''
-      + '<a href="/media-article/af6812f9-ee6d-4325-8be4-e038c6719b9b">Документы для въезда и правила</a>'
-      + '<a href="/media-article/142e1a06-3a00-4725-ad8d-585a6794cfd4">Как въехать</a>'
-      + '<a href="/media-article/ffa50a72-0820-4c5a-8dc8-da5643985757">Переезд с питомцем</a>'
-      + '<a href="/media-article/02b38864-e0e2-476a-8a7d-920bfca57ae6">Легализация</a>'
-      + '<a href="/media-article/9b3d3e4d-56f3-43fa-bfb7-169f088c81b2">Мобильная связь и интернет</a>'
-      + '<a href="/media-article/b745ef2c-4c8b-4001-919f-34d9196cace5">Финансы</a>'
-      + '<a href="/media-article/16d17066-9a5a-4a1a-b37a-939066e2a13f">Медицина</a>'
-      + '<a href="/media-article/b8558944-cdc9-4f2a-a8d3-40a95ac71d32">Стоимость жизни</a>'
-      + '<a href="/media-article/2798f1c8-dcfd-430b-9060-52a2b8044ffd">Детские сады</a>'
-      + '<a href="/media-article/23a77278-37e5-4658-bc18-96cce285f6c2">Школы</a>'
-      + '',
+    text:
+      '' +
+      '<a href="/media-article/af6812f9-ee6d-4325-8be4-e038c6719b9b">Документы для въезда и правила</a>' +
+      '<a href="/media-article/142e1a06-3a00-4725-ad8d-585a6794cfd4">Как въехать</a>' +
+      '<a href="/media-article/ffa50a72-0820-4c5a-8dc8-da5643985757">Переезд с питомцем</a>' +
+      '<a href="/media-article/02b38864-e0e2-476a-8a7d-920bfca57ae6">Легализация</a>' +
+      '<a href="/media-article/9b3d3e4d-56f3-43fa-bfb7-169f088c81b2">Мобильная связь и интернет</a>' +
+      '<a href="/media-article/b745ef2c-4c8b-4001-919f-34d9196cace5">Финансы</a>' +
+      '<a href="/media-article/16d17066-9a5a-4a1a-b37a-939066e2a13f">Медицина</a>' +
+      '<a href="/media-article/b8558944-cdc9-4f2a-a8d3-40a95ac71d32">Стоимость жизни</a>' +
+      '<a href="/media-article/2798f1c8-dcfd-430b-9060-52a2b8044ffd">Детские сады</a>' +
+      '<a href="/media-article/23a77278-37e5-4658-bc18-96cce285f6c2">Школы</a>' +
+      '',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,
@@ -39,14 +40,15 @@ export const mediaCards: MediaCardData[] = [
     title: 'Турция по&nbsp;пунктам',
     imageUrl: '/images/media/turkey.png',
     tags: ['Переезд', 'Турция', ''],
-    text: '<a href="/media-article/montenegro">Документы для въезда и правила</a>'
-      + '<a href="/media-article/montenegro">Как въехать</a>'
-      + '<a href="/media-article/montenegro">Переезд с питомцем</a>'
-      + '<a href="/media-article/montenegro">Легализация</a>'
-      + '<a href="/media-article/montenegro">Мобильная связь и интернет</a>'
-      + '<a href="/media-article/montenegro">Финансы</a>'
-      + '<a href="/media-article/montenegro">Медицина</a>'
-      + '<a href="/media-article/montenegro">Стоимость жизни</a>',
+    text:
+      '<a href="/media-article/montenegro">Документы для въезда и правила</a>' +
+      '<a href="/media-article/montenegro">Как въехать</a>' +
+      '<a href="/media-article/montenegro">Переезд с питомцем</a>' +
+      '<a href="/media-article/montenegro">Легализация</a>' +
+      '<a href="/media-article/montenegro">Мобильная связь и интернет</a>' +
+      '<a href="/media-article/montenegro">Финансы</a>' +
+      '<a href="/media-article/montenegro">Медицина</a>' +
+      '<a href="/media-article/montenegro">Стоимость жизни</a>',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,
@@ -56,14 +58,15 @@ export const mediaCards: MediaCardData[] = [
     title: 'Казахстан по&nbsp;пунктам',
     imageUrl: '/images/media/kazakhstan.png',
     tags: ['Переезд', 'Казахстан', ''],
-    text: '<a href="/media-article/montenegro">Документы для въезда и правила</a>'
-      + '<a href="/media-article/montenegro">Как въехать</a>'
-      + '<a href="/media-article/montenegro">Переезд с питомцем</a>'
-      + '<a href="/media-article/montenegro">Легализация</a>'
-      + '<a href="/media-article/montenegro">Мобильная связь и интернет</a>'
-      + '<a href="/media-article/montenegro">Финансы</a>'
-      + '<a href="/media-article/montenegro">Медицина</a>'
-      + '<a href="/media-article/montenegro">Стоимость жизни</a>',
+    text:
+      '<a href="/media-article/montenegro">Документы для въезда и правила</a>' +
+      '<a href="/media-article/montenegro">Как въехать</a>' +
+      '<a href="/media-article/montenegro">Переезд с питомцем</a>' +
+      '<a href="/media-article/montenegro">Легализация</a>' +
+      '<a href="/media-article/montenegro">Мобильная связь и интернет</a>' +
+      '<a href="/media-article/montenegro">Финансы</a>' +
+      '<a href="/media-article/montenegro">Медицина</a>' +
+      '<a href="/media-article/montenegro">Стоимость жизни</a>',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,
@@ -74,8 +77,7 @@ export const mediaCards: MediaCardData[] = [
     title: '(Не)резидентство: налоговые отношения релоканта с РФ',
     imageUrl: '/images/media/nalog.png',
     tags: ['Актуальное', 'Налоги'],
-    text: ''
-      + '',
+    text: '' + '',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,
@@ -85,8 +87,7 @@ export const mediaCards: MediaCardData[] = [
     title: 'РВП, ВНЖ, ПМЖ: как отличить одно от другого',
     imageUrl: '/images/media/pmg.png',
     tags: ['Актуальное', 'Документы'],
-    text: ''
-      + '',
+    text: '' + '',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,
@@ -96,8 +97,7 @@ export const mediaCards: MediaCardData[] = [
     title: 'Второе vs. двойное гражданство',
     imageUrl: '/images/media/residence.png',
     tags: ['Актуальное', 'Документы'],
-    text: ''
-      + '',
+    text: '' + '',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,
@@ -107,8 +107,7 @@ export const mediaCards: MediaCardData[] = [
     title: 'Как уведомить РФ о получении ВНЖ и зачем это делать',
     imageUrl: '/images/media/notif.png',
     tags: ['Актуальное', 'Документы'],
-    text: ''
-      + '',
+    text: '' + '',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,
@@ -119,12 +118,13 @@ export const mediaCards: MediaCardData[] = [
     title: 'Документы для въезда и правила',
     imageUrl: '/images/media/documents.png',
     tags: ['Черногория', 'Документы'],
-    text: ''
-      + '<p>Граждане РФ могут пребывать в Черногории до 30 дней с действующим загранпаспортом, без визы.</p>'
-      + '<p>Как пройдёт 30 дней, нужно выехать из страны (например, в соседнюю Сербию или Боснию и Герцеговину) и вернуться снова — тогда счётчик обнулится. Или получить туристическую визу: за ней нужно обращаться в посольство Черногории.</p>'
-      + '<p>После въезда в страну нужно в течение суток зарегистрироваться в бюро туристической информации (нужен адрес отеля/квартиры + ФИО его владельца) и заплатить туристический налог (примерно евро за сутки). Нарушение этого правила приводит к неизбежному штрафу при попытке выехать из Черногории (у пограничников есть база регистрации).</p>'
-      + '<p>Ввозить в Черногорию без декларации разрешено не более 10000€ на человека или на семью. Партнёры не в браке могут ввести на двоих без декларирования 20000€, в браке — только 10000€.</p>'
-      + '',
+    text:
+      '' +
+      '<p>Граждане РФ могут пребывать в Черногории до 30 дней с действующим загранпаспортом, без визы.</p>' +
+      '<p>Как пройдёт 30 дней, нужно выехать из страны (например, в соседнюю Сербию или Боснию и Герцеговину) и вернуться снова — тогда счётчик обнулится. Или получить туристическую визу: за ней нужно обращаться в посольство Черногории.</p>' +
+      '<p>После въезда в страну нужно в течение суток зарегистрироваться в бюро туристической информации (нужен адрес отеля/квартиры + ФИО его владельца) и заплатить туристический налог (примерно евро за сутки). Нарушение этого правила приводит к неизбежному штрафу при попытке выехать из Черногории (у пограничников есть база регистрации).</p>' +
+      '<p>Ввозить в Черногорию без декларации разрешено не более 10000€ на человека или на семью. Партнёры не в браке могут ввести на двоих без декларирования 20000€, в браке — только 10000€.</p>' +
+      '',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,
@@ -134,16 +134,17 @@ export const mediaCards: MediaCardData[] = [
     title: 'Как въехать',
     imageUrl: '/images/media/road.png',
     tags: ['Черногория', 'Дорога'],
-    text: ''
-      + '<h6>Самолётом:</h6>'
-      + '<p>Прямого авиасообщения у РФ с Черногорией нет, страна небольшая, в ней всего два аэропорта — в Подгорице и в Тивате.<br>'
-      + 'Маршруты с удобными пересадками:<br>'
-      + 'Москва-Стамбул-Подгорица/Тиват<br>'
-      + 'Москва-Белград-Подгорица/Тиват<br>'
-      + 'Из Белграда также можно доехать до Черногории на поезде.</p>'
-      + '<h6>На машине:</h6>'
-      + '<p>Сейчас возможно переехать из России в Черногорию на автомобиле по маршруту Россия-Грузия-Турция-Болгария-Сербия-Черногория. Такой путь проехали ребята из команды POINTS, мы рассказывали об этом подробно в нашем Telegram-канале.</p'
-      + '',
+    text:
+      '' +
+      '<h6>Самолётом:</h6>' +
+      '<p>Прямого авиасообщения у РФ с Черногорией нет, страна небольшая, в ней всего два аэропорта — в Подгорице и в Тивате.<br>' +
+      'Маршруты с удобными пересадками:<br>' +
+      'Москва-Стамбул-Подгорица/Тиват<br>' +
+      'Москва-Белград-Подгорица/Тиват<br>' +
+      'Из Белграда также можно доехать до Черногории на поезде.</p>' +
+      '<h6>На машине:</h6>' +
+      '<p>Сейчас возможно переехать из России в Черногорию на автомобиле по маршруту Россия-Грузия-Турция-Болгария-Сербия-Черногория. Такой путь проехали ребята из команды POINTS, мы рассказывали об этом подробно в нашем Telegram-канале.</p' +
+      '',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,
@@ -153,9 +154,7 @@ export const mediaCards: MediaCardData[] = [
     title: 'Переезд с питомцем',
     imageUrl: '/images/media/cat.png',
     tags: ['Черногория'],
-    text: ''
-      + ''
-      + '',
+    text: '' + '' + '',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,
@@ -165,9 +164,7 @@ export const mediaCards: MediaCardData[] = [
     title: 'Легализация',
     imageUrl: '/images/media/ligalize.png',
     tags: ['Черногория'],
-    text: ''
-      + ''
-      + '',
+    text: '' + '' + '',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,
@@ -177,9 +174,7 @@ export const mediaCards: MediaCardData[] = [
     title: 'Мобильная связь и интернет',
     imageUrl: '/images/allImage.jpg',
     tags: ['Черногория'],
-    text: ''
-      + ''
-      + '',
+    text: '' + '' + '',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,
@@ -189,9 +184,7 @@ export const mediaCards: MediaCardData[] = [
     title: 'Финансы',
     imageUrl: '/images/allImage.jpg',
     tags: ['Черногория'],
-    text: ''
-      + ''
-      + '',
+    text: '' + '' + '',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,
@@ -201,9 +194,7 @@ export const mediaCards: MediaCardData[] = [
     title: 'Медицина',
     imageUrl: '/images/allImage.jpg',
     tags: ['Черногория'],
-    text: ''
-      + ''
-      + '',
+    text: '' + '' + '',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,
@@ -213,9 +204,7 @@ export const mediaCards: MediaCardData[] = [
     title: 'Стоимость жизни',
     imageUrl: '/images/allImage.jpg',
     tags: ['Черногория'],
-    text: ''
-      + ''
-      + '',
+    text: '' + '' + '',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,
@@ -225,9 +214,7 @@ export const mediaCards: MediaCardData[] = [
     title: 'Детские сады',
     imageUrl: '/images/allImage.jpg',
     tags: ['Черногория'],
-    text: ''
-      + ''
-      + '',
+    text: '' + '' + '',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,
@@ -237,9 +224,7 @@ export const mediaCards: MediaCardData[] = [
     title: 'Школы',
     imageUrl: '/images/allImage.jpg',
     tags: ['Черногория'],
-    text: ''
-      + ''
-      + '',
+    text: '' + '' + '',
     author: '@pointsmedia',
     date: '1.3.2023',
     hasImage: true,

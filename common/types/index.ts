@@ -6,9 +6,9 @@ export enum InfoTypesEnum {
 }
 
 export interface IRresponseInfo {
-  id: number,
-  type: keyof typeof InfoTypesEnum,
-  value: Record<string, string>
+  id: number;
+  type: keyof typeof InfoTypesEnum;
+  value: Record<string, string>;
 }
 
 export interface Task {

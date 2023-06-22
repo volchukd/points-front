@@ -1,16 +1,16 @@
-export const countryCards : {
-  id: string,
-  countryName: string,
-  countryEnglishName: string,
-  townName: string,
-  imageUrl: string,
+export const countryCards: {
+  id: string;
+  countryName: string;
+  countryEnglishName: string;
+  townName: string;
+  imageUrl: string;
   parameters: {
-    flightCost: number,
-    foodCost: number,
-    flatCost: number,
-    weather: string,
-    pet: number,
-  },
+    flightCost: number;
+    foodCost: number;
+    flatCost: number;
+    weather: string;
+    pet: number;
+  };
 }[] = [
   {
     id: 'montenegro',

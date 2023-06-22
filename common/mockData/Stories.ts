@@ -1,7 +1,7 @@
 export const storiesData: {
-  id: string,
-  img: string,
-  isActive: boolean,
+  id: string;
+  img: string;
+  isActive: boolean;
 }[] = [
   {
     id: '79FzBZYByEhAt6m5dLd5C',
