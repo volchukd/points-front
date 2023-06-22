@@ -14,21 +14,25 @@ import IconAnimal from './icons/animal.svg';
 import classes from './CountryCard.module.scss';
 
 interface Props {
-  countryName: string,
-  countryEnglishName: string,
-  townName: string,
-  imageUrl: string,
+  countryName: string;
+  countryEnglishName: string;
+  townName: string;
+  imageUrl: string;
   parameters: {
-    flightCost: number,
-    foodCost: number,
-    flatCost: number,
-    weather: string,
-    pet: number,
-  },
+    flightCost: number;
+    foodCost: number;
+    flatCost: number;
+    weather: string;
+    pet: number;
+  };
 }
 
 export function CountryCard({
-  countryName, countryEnglishName, townName, imageUrl, parameters,
+  countryName,
+  countryEnglishName,
+  townName,
+  imageUrl,
+  parameters,
 }: Props) {
   const router = useRouter();
   return (

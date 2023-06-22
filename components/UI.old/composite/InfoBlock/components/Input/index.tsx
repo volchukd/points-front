@@ -6,12 +6,10 @@ import classes from './Input.module.scss';
 export function Input({ id, title, ...other }: InputProps) {
   return (
     <div className={classes.Input}>
-      <label htmlFor={id} className={classes.Input__title}>{title}</label>
-      <input
-        id={id}
-        className={classes.Input__element}
-        {...other}
-      />
+      <label htmlFor={id} className={classes.Input__title}>
+        {title}
+      </label>
+      <input id={id} className={classes.Input__element} {...other} />
     </div>
   );
 }

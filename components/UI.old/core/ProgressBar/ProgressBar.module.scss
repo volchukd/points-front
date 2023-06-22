@@ -4,13 +4,19 @@
     left: 0;
     height: 100%;
     overflow: hidden;
+
     &__line {
         position: absolute;
         top: 0;
         left: 0;
         height: 100%;
+
         background: linear-gradient(
-            97.31deg,#F58020 0%, #B352FF 23.96%, #278BFF 51.04%, #00D8A4 100%
+            97.31deg,
+            #f58020 0%,
+            #b352ff 23.96%,
+            #278bff 51.04%,
+            #00d8a4 100%
         );
     }
 }

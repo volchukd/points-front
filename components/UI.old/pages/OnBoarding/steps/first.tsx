@@ -6,11 +6,14 @@ import { ValidationInput } from '@/components/UI.old/composite/ValidationInput';
 import classes from './style.module.scss';
 
 interface Props {
-  getValue: (index: number, subValueName?: string) => string | number | boolean | null | undefined;
+  getValue: (
+    index: number,
+    subValueName?: string,
+  ) => string | number | boolean | null | undefined;
   setValue: (
     newValue: string | number | boolean | undefined,
     index: number,
-    subValueName?: string
+    subValueName?: string,
   ) => void;
 }
 
@@ -44,27 +47,27 @@ export function First({ getValue, setValue }: Props) {
               id="spouse"
               name="spouse"
               text="Супруг(a)"
-              confirmed={getValue(INDEX, 'spouse') as boolean ?? null}
+              confirmed={(getValue(INDEX, 'spouse') as boolean) ?? null}
               onChange={(val) => setValue(val, INDEX, 'spouse')}
             />
             <div className={classes.fields__counter}>
               <span>Дети</span>
               <Counter
-                value={getValue(INDEX, 'children') as number || 0}
+                value={(getValue(INDEX, 'children') as number) || 0}
                 onChange={(val) => setValue(val, INDEX, 'children')}
               />
             </div>
             <div className={classes.fields__counter}>
               <span>Родители</span>
               <Counter
-                value={getValue(INDEX, 'parents') as number ?? 0}
+                value={(getValue(INDEX, 'parents') as number) ?? 0}
                 onChange={(val) => setValue(val, INDEX, 'parents')}
               />
             </div>
             <div className={classes.fields__counter}>
               <span>Друзья</span>
               <Counter
-                value={getValue(INDEX, 'friends') as number ?? 0}
+                value={(getValue(INDEX, 'friends') as number) ?? 0}
                 onChange={(val) => setValue(val, INDEX, 'friends')}
               />
             </div>
@@ -92,7 +95,7 @@ export function First({ getValue, setValue }: Props) {
             <ValidationInput
               name="caseDescription"
               placeholder=" опишите свой случай"
-              value={getValue(INDEX, 'caseDescription') as string ?? ''}
+              value={(getValue(INDEX, 'caseDescription') as string) ?? ''}
               onChange={(val) => setValue(val, INDEX, 'caseDescription')}
               multiline
             />

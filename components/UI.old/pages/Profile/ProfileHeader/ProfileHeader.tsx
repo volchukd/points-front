@@ -4,7 +4,7 @@ import classes from './ProfileHeader.module.scss';
 import Foto from '../foto.svg';
 
 interface Props {
-  name: string
+  name: string;
 }
 export function ProfileHeader({ name }: Props) {
   const router = useRouter();

@@ -7,7 +7,7 @@ export enum InfoTypesEnum {
 }
 
 export interface IRresponseInfo {
-  id: number,
-  type: keyof typeof InfoTypesEnum,
-  value: Record<string, string | number | boolean>
+  id: number;
+  type: keyof typeof InfoTypesEnum;
+  value: Record<string, string | number | boolean>;
 }

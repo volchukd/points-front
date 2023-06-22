@@ -2,14 +2,18 @@
     display: flex;
     align-items: center;
     gap: 8px;
+
     &__header {
+        margin-right: auto;
+
         color: var(--txt-color);
         font-family: RaleWay, serif;
         font-weight: 700;
-        margin-right: auto;
     }
+
     &__radio {
         padding: 10px 20px;
+
         box-shadow: var(--shadow-down-s);
     }
 }

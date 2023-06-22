@@ -3,7 +3,11 @@
 import React from 'react';
 
 import { Header } from '@/components/UI.old/composite/Header';
-import { ActionButton, ActionButtonVariants, ActionButtonSizes } from '@/components/UI.old/core/ActionButton';
+import {
+  ActionButton,
+  ActionButtonVariants,
+  ActionButtonSizes,
+} from '@/components/UI.old/core/ActionButton';
 import { Input } from '../Input/Input';
 
 import classes from './DocEditPage.module.scss';
@@ -14,10 +18,7 @@ export function DocEditPage() {
       <Header text="Документы" className={classes.docEditPage__header} />
       <div className={classes.docEditPage__content}>
         <div className={classes.docEditPage__fields}>
-          <Input
-            label="Серия и номер паспорта"
-            initialValue="6012 245977"
-          />
+          <Input label="Серия и номер паспорта" initialValue="6012 245977" />
           <div>
             <h2 className={classes.docEditPage__subheader}>Владелец</h2>
             <div className={classes.docEditPage__fieldsBlock}>
@@ -29,63 +30,45 @@ export function DocEditPage() {
                 label="ФИО (Латинскими буквами)"
                 initialValue="Malkova Xenia"
               />
-              <Input
-                label="Дата рождения"
-                initialValue="24.06.1997"
-              />
-              <Input
-                label="Пол"
-                initialValue="Женский"
-              />
+              <Input label="Дата рождения" initialValue="24.06.1997" />
+              <Input label="Пол" initialValue="Женский" />
             </div>
           </div>
           <div>
             <h2 className={classes.docEditPage__subheader}>Документ</h2>
             <div className={classes.docEditPage__fieldsBlock}>
-              <Input
-                label="Код подразделеня"
-                initialValue="57839503"
-              />
-              <Input
-                label="Кем выдан"
-                initialValue="ГУ МВД по г. Москве"
-              />
-              <Input
-                label="Дата выдачи"
-                initialValue="20.08.2020"
-              />
+              <Input label="Код подразделеня" initialValue="57839503" />
+              <Input label="Кем выдан" initialValue="ГУ МВД по г. Москве" />
+              <Input label="Дата выдачи" initialValue="20.08.2020" />
             </div>
           </div>
           <div>
             <h2 className={classes.docEditPage__subheader}>Адрес регистраци</h2>
             <div className={classes.docEditPage__fieldsBlock}>
-              <Input
-                label="Адрес регистраци"
-                initialValue="-"
-              />
-              <Input
-                label="Район"
-                initialValue="-"
-              />
-              <Input
-                label="Город"
-                initialValue="Москва"
-              />
-              <Input
-                label="Улица"
-              />
+              <Input label="Адрес регистраци" initialValue="-" />
+              <Input label="Район" initialValue="-" />
+              <Input label="Город" initialValue="Москва" />
+              <Input label="Улица" />
               <div className={classes.docEditPage__fieldsInline}>
-                <Input label="Дом" className={classes.docEditPage__inlineInput} />
-                <Input label="Кор." className={classes.docEditPage__inlineInput} />
-                <Input label="Стр." className={classes.docEditPage__inlineInput} />
-                <Input label="Кв." className={classes.docEditPage__inlineInput} />
+                <Input
+                  label="Дом"
+                  className={classes.docEditPage__inlineInput}
+                />
+                <Input
+                  label="Кор."
+                  className={classes.docEditPage__inlineInput}
+                />
+                <Input
+                  label="Стр."
+                  className={classes.docEditPage__inlineInput}
+                />
+                <Input
+                  label="Кв."
+                  className={classes.docEditPage__inlineInput}
+                />
               </div>
-              <Input
-                label="Кем зарегистирован"
-              />
-              <Input
-                label="Дата регистрации"
-              />
+              <Input label="Кем зарегистирован" />
+              <Input label="Дата регистрации" />
             </div>
           </div>
         </div>

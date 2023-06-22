@@ -1,2 +1,2 @@
-import '../styles/globalCss.css';
+import '../styles/global.css';
 import './fonts.css';

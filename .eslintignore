@@ -1,1 +1,2 @@
-./src/infoblock/**/*
+node_modules
+.next

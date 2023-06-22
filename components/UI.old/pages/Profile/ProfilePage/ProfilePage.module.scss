@@ -26,24 +26,28 @@
     &__subheader {
         margin-bottom: 10px;
 
+        color: var(--txt-color);
+        font-family: var(--font-main);
+
         font-size: 20px;
         font-weight: 700;
         line-height: 24px;
-        font-family: var(--font-main);
-        color: var(--txt-color);
     }
 
     &__link {
-        cursor: pointer;
-
         padding: 0;
-        background: none;
+
         border: none;
 
-        font-size: inherit;
+        background: none;
+
+        color: inherit;
         font-family: inherit;
+
+        font-size: inherit;
         font-weight: inherit;
-        color: inherit
+
+        cursor: pointer;
     }
 
     &__btn {

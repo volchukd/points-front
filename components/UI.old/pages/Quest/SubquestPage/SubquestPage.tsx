@@ -37,14 +37,16 @@ export function SubquestPage({ id }: Props) {
               count={subquest?.tasks?.length ?? 0}
             />
             <div className={classes.subquest__tasks}>
-              {!subquest.tasks ? null : subquest.tasks.map((item) => (
-                <TaskCard
-                  key={item.id}
-                  description={item.description}
-                  done={item.done ?? false}
-                  action={() => router.push(`/quest/task/${item.id}`)}
-                />
-              ))}
+              {!subquest.tasks
+                ? null
+                : subquest.tasks.map((item) => (
+                    <TaskCard
+                      key={item.id}
+                      description={item.description}
+                      done={item.done ?? false}
+                      action={() => router.push(`/quest/task/${item.id}`)}
+                    />
+                  ))}
             </div>
             {!nextSubquest ? null : (
               <SubquestCard
@@ -63,16 +65,21 @@ export function SubquestPage({ id }: Props) {
   );
 }
 
-function findSubquestsCouple(questData: SubquestGroup[], subquestId: string | undefined): {
-  subquest?: Subquest,
-  nextSubquest?: Subquest
+function findSubquestsCouple(
+  questData: SubquestGroup[],
+  subquestId: string | undefined,
+): {
+  subquest?: Subquest;
+  nextSubquest?: Subquest;
 } {
   if (!subquestId) {
     return {};
   }
 
   for (const group of questData) {
-    const i = group.subquests.findIndex((subquest) => subquest.id === subquestId);
+    const i = group.subquests.findIndex(
+      (subquest) => subquest.id === subquestId,
+    );
 
     if (i !== -1) {
       return {

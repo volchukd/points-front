@@ -1,10 +1,12 @@
 .infoCard {
     width: 330px;
+
     //min-height: 300px;
     min-width: 330px;
-    background-color: var(--white-005);
 
     border-radius: 15px;
+
+    background-color: var(--white-005);
 
     cursor: pointer;
 }
@@ -19,18 +21,16 @@
 }
 
 .infoCard__content {
-    padding: 20px 18px 22px 18px;
-
     display: flex;
     flex-direction: column;
+    padding: 20px 18px 22px;
     gap: 14px;
-
 }
 
 .infoCard__title {
-    font-size: 20px;
-    font-family: RaleWay, sans-serif;
     color: var(--txt-color);
+    font-family: RaleWay, sans-serif;
+    font-size: 20px;
     font-weight: bold;
 }
 

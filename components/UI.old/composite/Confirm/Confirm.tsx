@@ -12,9 +12,7 @@ interface Props {
   text: string;
 }
 
-export function Confirm({
-  id, name, confirmed, onChange, text,
-}: Props) {
+export function Confirm({ id, name, confirmed, onChange, text }: Props) {
   const yesId = `${id}y`;
   const noId = `${id}n`;
   return (

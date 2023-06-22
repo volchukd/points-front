@@ -10,12 +10,14 @@
     --blue-100: #4763F1; /* blue */
     --red-100: #FF0000;
 
+    /* Текст */
     --txt-color: #050556; /* dark */
-    --txt-color-gray-light: #CECED7;
-    --txt-color-gray: #9C9CB2; /* 2_grau */
-    --txt-color-blue: #4A6DF6;
+    --txt-color-gray-light: #ceced7;
+    --txt-color-gray: #9c9cb2; /* 2_grau */
+    --txt-color-blue: #4a6df6;
     --txt-color-black: #000;
 
-    --shadow-down-s: 0px 8px 32px rgba(60, 37, 125, 0.08);
-    --shadow-down-m: 0px 15px 28px 8px rgba(60, 37, 125, 0.08);
+    /* Тени */
+    --shadow-down-s: 0px 8px 32px rgb(60 37 125 / 8%);
+    --shadow-down-m: 0px 15px 28px 8px rgb(60 37 125 / 8%);
 }

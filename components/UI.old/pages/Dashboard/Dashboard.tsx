@@ -3,7 +3,12 @@
 import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
 
-import { countriesData, mediaCardsCountries, servicesData, storiesData, } from '@/common/mockData';
+import {
+  mediaCardsCountries,
+  storiesData,
+  servicesData,
+  countriesData,
+} from '@/common/mockData';
 
 import { useQuest } from '@/common/hooks/useQuest';
 import { Slider } from '../../core/Slider';
@@ -15,14 +20,9 @@ import { TaskCard } from '../../core/TaskCard/TaskCard';
 import { SubquestCard } from '../../core/SubquestCard/SubquestCard';
 
 import classes from './Dashboard.module.scss';
-import { Icon32Px, EIcon32PxNames } from '@/components/UI/core/Icon32Px';
 
 const stories = storiesData.map((item) => (
-  <Stories
-    img={item.img}
-    key={item.id}
-    isActive={item.isActive}
-  />
+  <Stories img={item.img} key={item.id} isActive={item.isActive} />
 ));
 
 export function Dashboard() {
@@ -30,21 +30,19 @@ export function Dashboard() {
 
   const defaultQuestData = {
     title: 'Переезд',
-    description: 'Проведем за руку по всем задачам для переезда и первого времени в новом месте',
+    description:
+      'Проведем за руку по всем задачам для переезда и первого времени в новом месте',
     action: () => router.push('/onboarding'),
   };
 
   const [countryId] = useState(() => localStorage.getItem('countryId'));
-  const countryName = countriesData.find((item) => item.id === countryId)?.title;
+  const countryName = countriesData.find(
+    (item) => item.id === countryId,
+  )?.title;
 
   return (
     <div className={classes.dashboard}>
-      <div className={classes.dashboard__header}>
-        {/* <Header /> */}
-      </div>
-
-      <Icon32Px iconName={EIcon32PxNames.ArrowBack} />
-
+      <div className={classes.dashboard__header}>{/* <Header /> */}</div>
       <div className={classes.dashboard__stories}>
         <Slider elements={stories} />
       </div>
@@ -102,8 +100,6 @@ function CurrentSubquests() {
   });
 
   return (
-    <div className={classes.dashboard__currentSubquests}>
-      {subquestsCards}
-    </div>
+    <div className={classes.dashboard__currentSubquests}>{subquestsCards}</div>
   );
 }

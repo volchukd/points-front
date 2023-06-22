@@ -17,9 +17,7 @@ export function Header({ text, onBack, className }: Props) {
       <button type="button" className={classes.header__back} onClick={onBack}>
         {onBack ? <Arrow /> : null}
       </button>
-      <span className={classes.header__text}>
-        {text}
-      </span>
+      <span className={classes.header__text}>{text}</span>
     </div>
   );
 }

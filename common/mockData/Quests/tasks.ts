@@ -1,7 +1,7 @@
 export const tasks: {
-  id: string,
-  description: string,
-  content: string,
+  id: string;
+  description: string;
+  content: string;
 }[] = [
   {
     id: 'fhwejhfiuwehuifahnuae',

@@ -1,5 +1,9 @@
 import React from 'react';
-import { ActionButton, ActionButtonVariants, ActionButtonSizes } from '../../../core/ActionButton';
+import {
+  ActionButton,
+  ActionButtonVariants,
+  ActionButtonSizes,
+} from '../../../core/ActionButton';
 import classes from './Quest.module.scss';
 
 interface Props {
@@ -9,12 +13,7 @@ interface Props {
   action?: () => void;
 }
 
-export function Quest({
-  title,
-  content,
-  description,
-  action,
-}: Props) {
+export function Quest({ title, content, description, action }: Props) {
   return (
     <div className={classes.quest}>
       <h2 className={classes.quest__header}>
@@ -23,9 +22,7 @@ export function Quest({
       </h2>
       {!content ? (
         <>
-          <span className={classes.quest__description}>
-            {description}
-          </span>
+          <span className={classes.quest__description}>{description}</span>
           {!action ? null : (
             <ActionButton
               text="Начать"
@@ -36,7 +33,9 @@ export function Quest({
             />
           )}
         </>
-      ) : content}
+      ) : (
+        content
+      )}
     </div>
   );
 }

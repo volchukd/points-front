@@ -14,7 +14,14 @@ interface Props<T extends string | boolean> {
 }
 
 export function Radio<T extends string | boolean>({
-  id, name, value, checked, className, onChange, text, children,
+  id,
+  name,
+  value,
+  checked,
+  className,
+  onChange,
+  text,
+  children,
 }: Props<T>) {
   return (
     <>
