@@ -1,21 +1,20 @@
 .subquestCard {
-    box-sizing: border-box;
-
     display: flex;
+    box-sizing: border-box;
     align-items: center;
 
     width: 100%;
-
-    border: none;
     padding: 0;
 
+    border: none;
+
     border-radius: 10px;
+
+    background: var(--white-000);
 
     box-shadow: var(--shadow-down-s);
 
     line-height: 19px;
-
-    background: var(--white-000);
 
     &__state {
         display: flex;
@@ -24,9 +23,9 @@
 
         padding: 15px 12px;
 
-        box-shadow: var(--shadow-down-s);
-
         border-radius: 10px;
+
+        box-shadow: var(--shadow-down-s);
 
         &_progress {
             border-radius: 10px;
@@ -48,29 +47,30 @@
         width: 32px;
         height: 32px;
 
+        background: var(--blue-100);
+
         box-shadow: var(--shadow-down-s);
 
         color: var(--white-000);
         font-family: var(--font-secondary);
         font-size: 1rem;
-
-        background: var(--blue-100);
     }
 
     &__description {
-        overflow: hidden;
-
         display: -webkit-box;
-        -webkit-line-clamp: 2;
-        -webkit-box-orient: vertical;
 
         padding: 0 20px 0 30px;
+        overflow: hidden;
+
+        color: var(--txt-color);
+        font-family: var(--font-main);
 
         font-size: 1rem;
         text-align: left;
-        color: var(--txt-color);
-        font-family: var(--font-main);
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
         overflow-wrap: break-word;
+
         &_block {
             color: var(--txt-color-gray);
         }

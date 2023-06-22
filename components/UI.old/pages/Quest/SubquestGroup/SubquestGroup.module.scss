@@ -1,13 +1,14 @@
 .subquestGroup {
     &__title {
-        margin-left: 86px;
         margin-bottom: 22px;
+        margin-left: 86px;
+
+        color: var(--txt-color);
+        font-family: var(--font-main);
 
         font-size: 18px;
         font-weight: 600;
         line-height: 21px;
-        color: var(--txt-color);
-        font-family: var(--font-main);
     }
 
     &__subquests {

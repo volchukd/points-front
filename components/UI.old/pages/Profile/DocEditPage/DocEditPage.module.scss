@@ -1,11 +1,10 @@
 .docEditPage {
-    min-height: 100vh;
-
     display: flex;
     flex-direction: column;
+    min-height: 100vh;
 
     &__header {
-        background-color: rgba(#050556, .2);
+        background-color: rgba(#050556, 0.2);
     }
 
     &__content {
@@ -25,11 +24,11 @@
     }
 
     &__subheader {
-        font-size: 1rem;
-        line-height: 1.1875em;
-        font-weight: 700;
         color: var(--txt-color);
         font-family: var(--font-main);
+        font-size: 1rem;
+        font-weight: 700;
+        line-height: 1.1875em;
     }
 
     &__fieldsBlock {

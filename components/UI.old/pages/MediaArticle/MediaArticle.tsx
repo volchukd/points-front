@@ -21,60 +21,48 @@ export function MediaArticle({ id }: Props) {
 
   return (
     <>
-      {
-        currentArticle && (
-          <div className={classes.media}>
+      {currentArticle && (
+        <div className={classes.media}>
+          {currentArticle.hasImage && (
+            <div
+              className={classes.media__img}
+              style={{
+                backgroundImage: `url("${currentArticle.imageUrl}")`,
+              }}
+            />
+          )}
 
-            {currentArticle.hasImage && (
-              <div
-                className={classes.media__img}
-                style={{
-                  backgroundImage: `url("${currentArticle.imageUrl}")`,
-                }}
-              />
-            )}
+          <div className={classes.media__content}>
+            <div className={classes.media__additional}>
+              <span className={classes.media__additional_txt}>
+                {currentArticle.author}
+              </span>
 
-            <div className={classes.media__content}>
-
-              <div className={classes.media__additional}>
-
-                <span className={classes.media__additional_txt}>
-                  {currentArticle.author}
-                </span>
-
-                <span className={classes.media__additional_txt}>
-                  {currentArticle.date}
-                </span>
-
-              </div>
-
-              <div
-                className={classes.media__title}
-                dangerouslySetInnerHTML={{ __html: currentArticle.title }}
-              />
-
-              <div className={classes.media__tags}>
-
-                {
-                  !tags ? null : tags.map((tag, index) => (
-                    <Tag
-                      key={tag}
-                      withBackground={index === 0}
-                      text={tag}
-                    />
-                  ))
-                }
-
-              </div>
-
-              <div
-                className={classes.media__article}
-                dangerouslySetInnerHTML={{ __html: currentArticle.text }}
-              />
-
+              <span className={classes.media__additional_txt}>
+                {currentArticle.date}
+              </span>
             </div>
 
-            {/* <Footer
+            <div
+              className={classes.media__title}
+              dangerouslySetInnerHTML={{ __html: currentArticle.title }}
+            />
+
+            <div className={classes.media__tags}>
+              {!tags
+                ? null
+                : tags.map((tag, index) => (
+                    <Tag key={tag} withBackground={index === 0} text={tag} />
+                  ))}
+            </div>
+
+            <div
+              className={classes.media__article}
+              dangerouslySetInnerHTML={{ __html: currentArticle.text }}
+            />
+          </div>
+
+          {/* <Footer
               classname={classes.media__footer}
             >
 
@@ -96,10 +84,8 @@ export function MediaArticle({ id }: Props) {
               </button>
 
             </Footer> */}
-
-          </div>
-        )
-      }
+        </div>
+      )}
       <div />
     </>
   );

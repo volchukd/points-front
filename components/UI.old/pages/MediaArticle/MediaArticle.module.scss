@@ -1,18 +1,20 @@
 .media {
-    background-color: var(--white-010);
     height: 100%;
     padding-bottom: 83px;
+
+    background-color: var(--white-010);
 }
 
 .media__content {
-    padding: 18px 20px 20px 20px;
+    padding: 18px 20px 20px;
 }
 
 .media__img {
-    height: 204px;
     width: 100%;
-    background-size: cover;
+    height: 204px;
+
     background-repeat: no-repeat;
+    background-size: cover;
 }
 
 .media__additional {
@@ -21,92 +23,94 @@
     justify-content: space-between;
 
     &_txt {
+        color: var(--blue-100);
         font-family: RaleWay, sans-serif;
         font-size: 12px;
-        color: var(--blue-100);
     }
-
 }
 
 .media__title {
     padding-top: 30px;
     padding-bottom: 22px;
 
+    color: var(--txt-color);
+    font-family: RaleWay, sans-serif;
+
     font-size: 30px;
     font-weight: bold;
-    font-family: RaleWay, sans-serif;
-    color: var(--txt-color);
 }
 
 .media__tags {
-
     display: flex;
     gap: 6px;
+
     align-items: center;
 
     padding-bottom: 30px;
 }
 
 .media__article {
-    font-size: 16px;
-    font-family: RaleWay, sans-serif;
-
     display: flex;
     flex-direction: column;
+
+    font-family: RaleWay, sans-serif;
+    font-size: 16px;
     gap: 25px;
 
     a {
+        color: #050556;
         font-size: 18px;
         text-decoration: none;
-        color: #050556;
     }
 
     h6 {
+        margin-bottom: -15px;
+
+        color: #050556;
         font-size: 22px;
         text-decoration: none;
-        color: #050556;
-        margin-bottom: -15px;
     }
 }
 
 .media__footer {
-    z-index: 50;
-    padding-left: 20px;
-    padding-right: 20px;
-
     display: flex;
-    justify-content: space-between;
+    z-index: 50;
     align-items: center;
+    justify-content: space-between;
+    padding-right: 20px;
+    padding-left: 20px;
 
     &_btn_back {
-        background-color: transparent;
-        border: none;
-        outline: none;
-
-        cursor: pointer;
-
         display: flex;
         align-items: center;
 
+        border: none;
+        outline: none;
+
+        background-color: transparent;
+
         color: var(--txt-color);
-        font-size: 16px;
         font-family: RaleWay, serif;
+        font-size: 16px;
         font-weight: bold;
+
+        cursor: pointer;
     }
 
     &_btn_main {
-        background-color: transparent;
-        border: none;
-        outline: none;
-
-        cursor: pointer;
-
         display: flex;
         align-items: center;
 
+        border: none;
+        outline: none;
+
+        background-color: transparent;
+
         color: var(--txt-color);
-        font-size: 16px;
         font-family: RaleWay, serif;
+        font-size: 16px;
         font-weight: bold;
+
+        cursor: pointer;
     }
 }

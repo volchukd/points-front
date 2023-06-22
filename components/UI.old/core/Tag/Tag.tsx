@@ -8,12 +8,7 @@ interface Props {
   text: string;
 }
 
-export function Tag(
-  {
-    withBackground,
-    text,
-  }: Props,
-) {
+export function Tag({ withBackground, text }: Props) {
   return (
     <div
       className={cn(classes.tag, {

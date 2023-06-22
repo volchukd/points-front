@@ -1,5 +1,3 @@
 export function Textarea() {
-  return (
-    <div>Textarea</div>
-  );
+  return <div>Textarea</div>;
 }

@@ -5,5 +5,9 @@ import quest from './quests.svg';
 import service from './services.svg';
 
 export default {
-  main, media, profile, quest, service,
+  main,
+  media,
+  profile,
+  quest,
+  service,
 };

@@ -7,22 +7,31 @@ import Lamp from './lamp.svg';
 import Lock from './lock.svg';
 
 interface Props {
-  description: string,
-  progress: number,
-  count: number,
-  isBlock?: boolean,
-  action?: () => void,
+  description: string;
+  progress: number;
+  count: number;
+  isBlock?: boolean;
+  action?: () => void;
 }
 
 export function SubquestCard({
-  description, progress, count, isBlock, action,
+  description,
+  progress,
+  count,
+  isBlock,
+  action,
 }: Props) {
   type RenderContent = () => JSX.Element | null;
 
   const renderContent: RenderContent = () => {
     if (progress > 0) {
       return (
-        <div className={cn(classes.subquestCard__state, classes.subquestCard__state_progress)}>
+        <div
+          className={cn(
+            classes.subquestCard__state,
+            classes.subquestCard__state_progress,
+          )}
+        >
           <div className={classes.subquestCard__started}>
             {`${progress}/${count}`}
           </div>
@@ -37,9 +46,19 @@ export function SubquestCard({
   };
 
   return (
-    <button type="button" className={classes.subquestCard} onClick={action} disabled={isBlock}>
+    <button
+      type="button"
+      className={classes.subquestCard}
+      onClick={action}
+      disabled={isBlock}
+    >
       {renderContent()}
-      <div className={cn(classes.subquestCard__description, isBlock ? classes.subquestCard__description_block : '')}>
+      <div
+        className={cn(
+          classes.subquestCard__description,
+          isBlock ? classes.subquestCard__description_block : '',
+        )}
+      >
         {description}
       </div>
     </button>

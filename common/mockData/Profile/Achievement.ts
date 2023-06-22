@@ -1,7 +1,7 @@
 export const achievementData: {
-  id: string,
-  imageUrl: string,
-  description: string,
+  id: string;
+  imageUrl: string;
+  description: string;
 }[] = [
   {
     id: 'HJstHEZtWghfjhgfgdfdf',

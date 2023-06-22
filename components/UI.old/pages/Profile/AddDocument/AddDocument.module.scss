@@ -1,31 +1,31 @@
 .document {
-    cursor: pointer;
+    display: flex;
+
+    box-sizing: border-box;
+    flex-direction: column;
+
+    flex-shrink: 0;
+    justify-content: space-between;
 
     width: 155px;
     height: 140px;
 
-    box-sizing: border-box;
+    padding: 14px 16px;
     overflow: hidden;
 
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-
     border: none;
-
-    background: var(--white-005);
     border-radius: 15px;
 
-    padding: 14px 16px;
+    background: var(--white-005);
 
-    flex-shrink: 0;
+    cursor: pointer;
 
     &__name {
-        font-family: 'Raleway';
+        color: #aeb8ea;
+        font-family: Raleway;
+        font-size: 16px;
         font-style: normal;
         font-weight: 400;
-        font-size: 16px;
         line-height: 19px;
-        color: #AEB8EA;;
     }
 }

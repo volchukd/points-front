@@ -1,32 +1,42 @@
 .counter {
     display: inline-flex;
     align-items: center;
-    user-select: none;
     column-gap: 10px;
+
+    user-select: none;
+
     &__button {
-        border-radius: 50%;
-        flex: 0 0 31px;
-        height: 31px;
-        background: var(--blue-100);
-        border: none;
         display: flex;
+        flex: 0 0 31px;
         align-items: center;
+        height: 31px;
+
+        border: none;
+        border-radius: 50%;
+
+        background: var(--blue-100);
+
         &:disabled {
             background: var(--gray-20);
         }
     }
+
     &__input {
         box-sizing: border-box;
         width: 52px;
         height: 40px;
-        text-align: center;
+
         border: none;
         border-radius: 15px;
+
         background: var(--white-005);
         box-shadow: var(--shadow-down-s);
+
+        color: var(--txt-color-blue);
         font-family: RaleWay, serif;
         font-size: 16px;
-        color: var(--txt-color-blue);
+        text-align: center;
+
         &_active {
             border: 2px solid var(--blue-100);
         }

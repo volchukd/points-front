@@ -1,13 +1,13 @@
 {
-  "name": "mover",
+  "name": "points",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "prettier --check \"./**/*.{ts,tsx,scss,css}\" & stylelint --allow-empty-input \"**/*.{css,scss}\" & next lint",
-    "fix": "prettier --write \"./**/*.{ts,tsx,scss,css}\" & stylelint --allow-empty-input \"**/*.{css,scss}\" --fix & next lint --fix",
+    "lint": "prettier --check \"**/*.{ts,tsx,scss,css}\" & stylelint \"**/*.{css,scss}\" & next lint",
+    "fix": "prettier --write \"**/*.{ts,tsx,scss,css}\" & stylelint \"**/*.{css,scss}\" --fix & next lint --fix",
     "storybook": "storybook dev -p 6006",
     "build-storybook": "storybook build"
   },

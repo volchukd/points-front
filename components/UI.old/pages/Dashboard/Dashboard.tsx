@@ -22,11 +22,7 @@ import { SubquestCard } from '../../core/SubquestCard/SubquestCard';
 import classes from './Dashboard.module.scss';
 
 const stories = storiesData.map((item) => (
-  <Stories
-    img={item.img}
-    key={item.id}
-    isActive={item.isActive}
-  />
+  <Stories img={item.img} key={item.id} isActive={item.isActive} />
 ));
 
 export function Dashboard() {
@@ -34,18 +30,19 @@ export function Dashboard() {
 
   const defaultQuestData = {
     title: 'Переезд',
-    description: 'Проведем за руку по всем задачам для переезда и первого времени в новом месте',
+    description:
+      'Проведем за руку по всем задачам для переезда и первого времени в новом месте',
     action: () => router.push('/onboarding'),
   };
 
   const [countryId] = useState(() => localStorage.getItem('countryId'));
-  const countryName = countriesData.find((item) => item.id === countryId)?.title;
+  const countryName = countriesData.find(
+    (item) => item.id === countryId,
+  )?.title;
 
   return (
     <div className={classes.dashboard}>
-      <div className={classes.dashboard__header}>
-        {/* <Header /> */}
-      </div>
+      <div className={classes.dashboard__header}>{/* <Header /> */}</div>
       <div className={classes.dashboard__stories}>
         <Slider elements={stories} />
       </div>
@@ -103,8 +100,6 @@ function CurrentSubquests() {
   });
 
   return (
-    <div className={classes.dashboard__currentSubquests}>
-      {subquestsCards}
-    </div>
+    <div className={classes.dashboard__currentSubquests}>{subquestsCards}</div>
   );
 }

@@ -13,11 +13,7 @@ interface ServicesProps {
 
 export function Services({ data }: ServicesProps) {
   const cards = data.map((item) => (
-    <ServicesCard
-      imageUrl={item.imageUrl}
-      text={item.text}
-      key={item.id}
-    />
+    <ServicesCard imageUrl={item.imageUrl} text={item.text} key={item.id} />
   ));
 
   return (

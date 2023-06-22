@@ -15,11 +15,7 @@ interface ActualProps {
 
 export function Actual({ data }: ActualProps) {
   const cards = data.map((item) => (
-    <ActualCard
-      imageUrl={item.imageUrl}
-      text={item.title}
-      key={item.id}
-    />
+    <ActualCard imageUrl={item.imageUrl} text={item.title} key={item.id} />
   ));
 
   return (

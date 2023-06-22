@@ -1,7 +1,7 @@
 export const servicesData: {
-  id: string,
-  text: string,
-  imageUrl: string,
+  id: string;
+  text: string;
+  imageUrl: string;
 }[] = [
   {
     id: '7upxpnRPcCtE5nfGxVwNc',

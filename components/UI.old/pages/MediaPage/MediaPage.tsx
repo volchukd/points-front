@@ -18,18 +18,9 @@ export function MediaPage() {
           // smallCards={mediaCards}
           bigCards={mediaCardsCountries}
         />
-        <MediaBlock
-          title="Актуальное"
-          smallCards={mediaCardsActual}
-        />
-        <MediaBlock
-          title="Черногория"
-          bigCards={mediaCardsmontenegro}
-        />
-        <MediaBlock
-          title="Все публикации"
-          smallCards={mediaCardsAll}
-        />
+        <MediaBlock title="Актуальное" smallCards={mediaCardsActual} />
+        <MediaBlock title="Черногория" bigCards={mediaCardsmontenegro} />
+        <MediaBlock title="Все публикации" smallCards={mediaCardsAll} />
       </div>
     </div>
   );

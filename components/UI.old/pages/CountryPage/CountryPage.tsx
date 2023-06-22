@@ -8,7 +8,11 @@ import { countriesData } from '@/common/mockData';
 
 import { Header } from '../../composite/Header';
 import { Radio } from '../../core/Radio';
-import { ActionButton, ActionButtonVariants, ActionButtonSizes } from '../../core/ActionButton';
+import {
+  ActionButton,
+  ActionButtonVariants,
+  ActionButtonSizes,
+} from '../../core/ActionButton';
 
 import classes from './CountryPage.module.scss';
 
