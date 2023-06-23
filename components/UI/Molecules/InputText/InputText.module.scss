@@ -13,24 +13,6 @@
     cursor: text;
 }
 
-.input_hasError {
-    outline: 1px solid var(--red-100);
-}
-
-.input_disabled {
-    background-color: var(--gray-20);
-
-    pointer-events: none;
-}
-
-.input_disabled .input__field {
-    background-color: var(--gray-20);
-}
-
-.input_disabled .input__placeholder {
-    color: var(--gray-60);
-}
-
 .input__field {
     position: absolute;
     top: 21px;
@@ -60,6 +42,24 @@
     &_visible {
         display: block;
     }
+}
+
+.input_hasError {
+    outline: 1px solid var(--red-100);
+}
+
+.input_disabled {
+    background-color: var(--gray-20);
+
+    pointer-events: none;
+}
+
+.input_disabled .input__field {
+    background-color: var(--gray-20);
+}
+
+.input_disabled .input__placeholder {
+    color: var(--gray-60);
 }
 
 .input:focus-within {

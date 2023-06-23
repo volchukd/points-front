@@ -1,11 +1,10 @@
 import cn from 'classnames';
 import React, { useState } from 'react';
 
-import { InputField } from '../../core/InputField';
-import { InputLabel } from '../../core/InputLabel';
+import { InputField } from '../../atoms/InputField';
+import { InputLabel } from '../../atoms/InputLabel';
 
 import classes from './InputText.module.scss';
-
 
 interface Props {
   id: string;
@@ -27,8 +26,6 @@ export function InputText({
   const [value, setValue] = useState('');
 
   const inputHasValue = value !== '';
-
-  console.log('test');
 
   return (
     <label

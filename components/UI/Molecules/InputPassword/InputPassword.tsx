@@ -1,9 +1,9 @@
 import cn from 'classnames';
 import React, { useState } from 'react';
 
-import { EIcon32PxNames, Icon32Px } from '../../core/Icon32Px';
-import { InputField } from '../../core/InputField';
-import { InputLabel } from '../../core/InputLabel';
+import { EIcon32PxNames, Icon32Px } from '../../atoms/Icon32Px';
+import { InputField } from '../../atoms/InputField';
+import { InputLabel } from '../../atoms/InputLabel';
 
 import classes from './InputPassword.module.scss';
 
@@ -62,6 +62,7 @@ export function InputPassword({
 
       <button
         className={classes.input__changeType}
+        type="button"
         onClick={() => setIsInputTypePassword(!isInputTypePassword)}
       >
         {changeTypeIcon}

@@ -1,20 +1,19 @@
 import { Meta, StoryObj } from '@storybook/react';
 
-import { InputText } from './InputText';
+import { InputPassword } from './InputPassword';
 
-const meta: Meta<typeof InputText> = {
-  title: 'Composite/Input/InputText',
-  component: InputText,
+const meta: Meta<typeof InputPassword> = {
+  title: 'Molecules/Input/InputPassword',
+  component: InputPassword,
 };
 
 export default meta;
 
-type Story = StoryObj<typeof InputText>;
+type Story = StoryObj<typeof InputPassword>;
 
 export const Default: Story = {
   args: {
     id: '1',
-    type: 'text',
     label: 'Label',
     placeholder: 'Text',
     disabled: false,
