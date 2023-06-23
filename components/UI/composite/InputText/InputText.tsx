@@ -6,6 +6,7 @@ import { InputLabel } from '../../core/InputLabel';
 
 import classes from './InputText.module.scss';
 
+
 interface Props {
   id: string;
   type: 'text' | 'email';
@@ -26,6 +27,8 @@ export function InputText({
   const [value, setValue] = useState('');
 
   const inputHasValue = value !== '';
+
+  console.log('test');
 
   return (
     <label
