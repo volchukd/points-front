@@ -1,0 +1,13 @@
+.notification {
+    display: flex;
+    gap: 8px;
+
+    align-items: center;
+}
+
+.notification__text {
+    color: #000;
+    font-family: Inter, sans-serif;
+    font-size: 14px;
+    line-height: 16px;
+}
