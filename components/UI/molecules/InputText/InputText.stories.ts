@@ -3,7 +3,7 @@ import { Meta, StoryObj } from '@storybook/react';
 import { InputText } from './InputText';
 
 const meta: Meta<typeof InputText> = {
-  title: 'Molecules/Input/InputText',
+  title: 'molecules/Input/InputText',
   component: InputText,
 };
 
