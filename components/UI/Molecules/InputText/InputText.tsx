@@ -3,16 +3,18 @@ import React, { useState } from 'react';
 
 import { InputField } from '../../atoms/InputField';
 import { InputLabel } from '../../atoms/InputLabel';
+import { Notification } from '../../atoms/Notification';
 
 import classes from './InputText.module.scss';
 
 interface Props {
   id: string;
   type: 'text' | 'email';
-  placeholder?: string;
   label: string;
+  errorMessage: string;
   hasError: boolean;
   disabled: boolean;
+  placeholder?: string;
 }
 
 export function InputText({
@@ -20,6 +22,7 @@ export function InputText({
   type,
   placeholder,
   label,
+  errorMessage,
   hasError,
   disabled,
 }: Props) {
@@ -28,31 +31,35 @@ export function InputText({
   const inputHasValue = value !== '';
 
   return (
-    <label
-      htmlFor={id}
-      className={cn(classes.input, {
-        [classes.input_hasError]: hasError,
-        [classes.input_disabled]: disabled,
-      })}
-    >
-      <InputField
-        id={id}
-        className={cn(classes.input__field, {
-          [classes.input__field_withValue]: inputHasValue,
+    <div className={classes.wrapper}>
+      <label
+        htmlFor={id}
+        className={cn(classes.input, {
+          [classes.input_hasError]: hasError,
+          [classes.input_disabled]: disabled,
         })}
-        placeholder={placeholder ?? ''}
-        type={type}
-        onChange={(e) => {
-          setValue(e.target.value);
-        }}
-      />
+      >
+        <InputField
+          id={id}
+          className={cn(classes.input__field, {
+            [classes.input__field_withValue]: inputHasValue,
+          })}
+          placeholder={placeholder ?? ''}
+          type={type}
+          onChange={(e) => {
+            setValue(e.target.value);
+          }}
+        />
 
-      <InputLabel
-        text={label}
-        className={cn(classes.input__label, {
-          [classes.input__label_visible]: inputHasValue,
-        })}
-      />
-    </label>
+        <InputLabel
+          text={label}
+          className={cn(classes.input__label, {
+            [classes.input__label_visible]: inputHasValue,
+          })}
+        />
+      </label>
+
+      {hasError && <Notification text={errorMessage} />}
+    </div>
   );
 }

@@ -18,5 +18,6 @@ export const Default: Story = {
     placeholder: 'Text',
     disabled: false,
     hasError: false,
+    errorMessage: 'errorMessage',
   },
 };
