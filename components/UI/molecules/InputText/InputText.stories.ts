@@ -1,8 +1,9 @@
 import { Meta, StoryObj } from '@storybook/react';
+
 import { InputText } from './InputText';
 
 const meta: Meta<typeof InputText> = {
-  title: 'Composite/Input/InputText',
+  title: 'molecules/Input/InputText',
   component: InputText,
 };
 
@@ -18,5 +19,6 @@ export const Default: Story = {
     placeholder: 'Text',
     disabled: false,
     hasError: false,
+    errorMessage: 'Error message',
   },
 };

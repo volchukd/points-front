@@ -1,5 +1,6 @@
-import React from 'react';
 import cs from 'classnames';
+import React from 'react';
+
 import classes from './ProgressBar.module.scss';
 
 interface Props {
@@ -38,7 +39,10 @@ export function ProgressBar({
   );
 }
 
-function getProgressFromMaxProgress(currentProgress: number, maxProgress?: number) {
+function getProgressFromMaxProgress(
+  currentProgress: number,
+  maxProgress?: number,
+) {
   if (maxProgress) {
     return Math.round((currentProgress / maxProgress) * 100);
   }

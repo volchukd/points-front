@@ -1,24 +1,25 @@
 .inputField {
+    padding: 0;
+
     border: none;
     outline: none;
 
-    padding: 0;
+    color: var(--txt-color-black);
+    font-family: Inter, sans-serif;
 
     font-size: 16px;
-    font-family: Inter, sans-serif;
     font-weight: 400;
     line-height: 24px;
-    color: var(--txt-color-black);
 
     cursor: text;
 }
 
 .inputField::placeholder {
-    font-size: 16px;
+    color: var(--gray-25);
     font-family: Inter, sans-serif;
+    font-size: 16px;
     font-weight: 400;
     line-height: 24px;
-    color: var(--gray-25);
 }
 
 .inputField:focus::placeholder {

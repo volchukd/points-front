@@ -19,7 +19,8 @@ export function useStepperState(defaultState: Value[] = []) {
     subValueName?: string,
   ): string | number | boolean | null | undefined {
     if (subValueName) {
-      return state[index].subValues.find((item) => item.name === subValueName)?.value;
+      return state[index].subValues.find((item) => item.name === subValueName)
+        ?.value;
     }
     return state[index].value;
   }
@@ -35,7 +36,9 @@ export function useStepperState(defaultState: Value[] = []) {
         newData[index].value = newValue;
         return newData;
       }
-      const subIndex = newData[index].subValues.findIndex((item) => item.name === subValueName);
+      const subIndex = newData[index].subValues.findIndex(
+        (item) => item.name === subValueName,
+      );
       if (subIndex !== -1) {
         newData[index].subValues[subIndex].value = newValue;
       } else {
@@ -57,7 +60,10 @@ export function useStepperState(defaultState: Value[] = []) {
         case 'alone':
           return true;
         case 'notAlone':
-          return getValue(0, 'spouse') !== null && getValue(0, 'spouse') !== undefined;
+          return (
+            getValue(0, 'spouse') !== null &&
+            getValue(0, 'spouse') !== undefined
+          );
         case 'withCompany':
           return true;
         case 'anotherCase':

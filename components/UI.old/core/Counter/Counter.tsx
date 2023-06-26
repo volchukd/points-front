@@ -1,10 +1,9 @@
-import React from 'react';
 import classNames from 'classnames';
+import React from 'react';
 
 import classes from './Counter.module.scss';
-
-import IconPlus from './assets/plus.svg';
 import IconMinus from './assets/minus.svg';
+import IconPlus from './assets/plus.svg';
 
 interface Props {
   value: number;
@@ -26,12 +25,10 @@ export function Counter({ value, onChange }: Props) {
         type="text"
         disabled
         value={value}
-        className={
-          classNames(
-            classes.counter__input,
-            value > 0 ? classes.counter__input_active : null,
-          )
-        }
+        className={classNames(
+          classes.counter__input,
+          value > 0 ? classes.counter__input_active : null,
+        )}
       />
       <button
         type="button"

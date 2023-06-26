@@ -1,17 +1,17 @@
 'use client';
 
-import React from 'react';
 import { useRouter } from 'next/navigation';
+import React from 'react';
 
+import { SubquestGroup, Subquest } from '@/common/types';
 import { Header } from '@/components/UI.old/composite/Header';
 import { ErrorMessage } from '@/components/UI.old/core/ErrorMessage/ErrorMessage';
 
-import { SubquestGroup, Subquest } from '@/common/types';
 
+import { useQuest } from '../../../../../common/hooks/useQuest';
 import { SubquestCard } from '../../../core/SubquestCard/SubquestCard';
 import { TaskCard } from '../../../core/TaskCard/TaskCard';
 
-import { useQuest } from '../../../../../common/hooks/useQuest';
 
 import classes from './SubquestPage.module.scss';
 
@@ -37,14 +37,16 @@ export function SubquestPage({ id }: Props) {
               count={subquest?.tasks?.length ?? 0}
             />
             <div className={classes.subquest__tasks}>
-              {!subquest.tasks ? null : subquest.tasks.map((item) => (
-                <TaskCard
-                  key={item.id}
-                  description={item.description}
-                  done={item.done ?? false}
-                  action={() => router.push(`/quest/task/${item.id}`)}
-                />
-              ))}
+              {!subquest.tasks
+                ? null
+                : subquest.tasks.map((item) => (
+                    <TaskCard
+                      key={item.id}
+                      description={item.description}
+                      done={item.done ?? false}
+                      action={() => router.push(`/quest/task/${item.id}`)}
+                    />
+                  ))}
             </div>
             {!nextSubquest ? null : (
               <SubquestCard
@@ -63,16 +65,21 @@ export function SubquestPage({ id }: Props) {
   );
 }
 
-function findSubquestsCouple(questData: SubquestGroup[], subquestId: string | undefined): {
-  subquest?: Subquest,
-  nextSubquest?: Subquest
+function findSubquestsCouple(
+  questData: SubquestGroup[],
+  subquestId: string | undefined,
+): {
+  subquest?: Subquest;
+  nextSubquest?: Subquest;
 } {
   if (!subquestId) {
     return {};
   }
 
   for (const group of questData) {
-    const i = group.subquests.findIndex((subquest) => subquest.id === subquestId);
+    const i = group.subquests.findIndex(
+      (subquest) => subquest.id === subquestId,
+    );
 
     if (i !== -1) {
       return {

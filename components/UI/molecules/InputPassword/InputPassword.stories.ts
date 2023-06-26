@@ -1,8 +1,9 @@
 import { Meta, StoryObj } from '@storybook/react';
+
 import { InputPassword } from './InputPassword';
 
 const meta: Meta<typeof InputPassword> = {
-  title: 'Composite/Input/InputPassword',
+  title: 'molecules/Input/InputPassword',
   component: InputPassword,
 };
 
@@ -17,5 +18,6 @@ export const Default: Story = {
     placeholder: 'Text',
     disabled: false,
     hasError: false,
+    errorMessage: 'errorMessage',
   },
 };

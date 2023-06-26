@@ -1,6 +1,8 @@
 import React from 'react';
-import { Slider } from '@/components/UI.old/core/Slider';
+
 import { ActualCard } from '@/components/UI.old/core/ActualCard';
+import { Slider } from '@/components/UI.old/core/Slider';
+
 import classes from './Actual.module.scss';
 
 interface ActualData {
@@ -15,11 +17,7 @@ interface ActualProps {
 
 export function Actual({ data }: ActualProps) {
   const cards = data.map((item) => (
-    <ActualCard
-      imageUrl={item.imageUrl}
-      text={item.title}
-      key={item.id}
-    />
+    <ActualCard imageUrl={item.imageUrl} text={item.title} key={item.id} />
   ));
 
   return (

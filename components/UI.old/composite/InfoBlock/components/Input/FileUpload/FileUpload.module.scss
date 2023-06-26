@@ -1,49 +1,55 @@
 .FileUpload {
-  width: auto;
+    width: auto;
 
-  font-family: 'RaleWay', sans-serif;
-  font-size: 18px;
+    font-family: RaleWay, sans-serif;
+    font-size: 18px;
 
-  &__image {
-    width: 100%;
+    &__image {
+        width: 100%;
+        margin-bottom: 30px;
 
-    border-radius: 12px;
-    margin-bottom: 30px;
-  }
-
-  &__label {
-    position: relative;
-	  display: inline-block;
-    width: 100%;
-
-    span {
-      position: relative;
-      display: inline-block;
-      cursor: pointer;
-      outline: none;
-      width: inherit;
-      text-decoration: none;
-      vertical-align: middle;
-      color: #FEFEFF;
-      text-align: center;
-      border-radius: 12px;
-      background-color: #4763F1;
-      padding: 18px 40px;
-      box-sizing: border-box;
-      transition: background-color 0.2s;
-
-      &:hover {
-        background-color: #2849ed;
-      }
+        border-radius: 12px;
     }
-  }
 
-  &__element {
-    position: absolute;
-    z-index: -1;
-    opacity: 0;
-    display: block;
-    width: 0;
-    height: 0;
-  }
+    &__label {
+        display: inline-block;
+        position: relative;
+        width: 100%;
+
+        span {
+            display: inline-block;
+            position: relative;
+            box-sizing: border-box;
+            width: inherit;
+            padding: 18px 40px;
+
+            transition: background-color 0.2s;
+
+            border-radius: 12px;
+            outline: none;
+
+            background-color: #4763f1;
+
+            color: #fefeff;
+            text-align: center;
+            text-decoration: none;
+            vertical-align: middle;
+
+            cursor: pointer;
+
+            &:hover {
+                background-color: #2849ed;
+            }
+        }
+    }
+
+    &__element {
+        display: block;
+        position: absolute;
+        z-index: -1;
+        width: 0;
+        height: 0;
+
+        opacity: 0;
+    }
 }

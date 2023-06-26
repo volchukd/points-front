@@ -3,11 +3,14 @@ import { Radio } from '@/components/UI.old/core/Radio';
 import classes from './style.module.scss';
 
 interface Props {
-  getValue: (index: number, subValueName?: string) => string | number | boolean | null | undefined;
+  getValue: (
+    index: number,
+    subValueName?: string,
+  ) => string | number | boolean | null | undefined;
   setValue: (
     newValue: string | number | boolean | undefined,
     index: number,
-    subValueName?: string
+    subValueName?: string,
   ) => void;
 }
 
@@ -23,7 +26,7 @@ export function Second({ getValue, setValue }: Props) {
           id="Да"
           name="job"
           value
-          checked={getValue(INDEX) as boolean ?? false}
+          checked={(getValue(INDEX) as boolean) ?? false}
           onChange={(val) => setValue(val, INDEX)}
           text="Да"
         />

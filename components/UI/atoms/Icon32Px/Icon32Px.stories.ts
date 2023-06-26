@@ -1,8 +1,9 @@
 import { Meta, StoryObj } from '@storybook/react';
+
 import { Icon32Px, EIcon32PxNames } from './Icon32Px';
 
 const meta: Meta<typeof Icon32Px> = {
-  title: 'Core/Icons/Icon32Px',
+  title: 'Atoms/Icons/Icon32Px',
   component: Icon32Px,
 };
 

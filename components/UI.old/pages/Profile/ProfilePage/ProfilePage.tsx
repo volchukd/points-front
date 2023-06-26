@@ -2,14 +2,18 @@
 
 import { useRouter } from 'next/navigation';
 
-import { Slider } from '@/components/UI.old/core/Slider';
-import { ActionButton, ActionButtonVariants, ActionButtonSizes } from '@/components/UI.old/core/ActionButton';
-import { documentData } from '@/common/mockData/Profile/Documents';
 import { achievementData } from '@/common/mockData/Profile/Achievement';
+import { documentData } from '@/common/mockData/Profile/Documents';
+import {
+  ActionButton,
+  ActionButtonVariants,
+  ActionButtonSizes,
+} from '@/components/UI.old/core/ActionButton';
+import { Slider } from '@/components/UI.old/core/Slider';
 
-import { ProfileHeader } from '../ProfileHeader/ProfileHeader';
-import { Document } from '../Documents/Documents';
 import { Achievement } from '../Achievement/Achievement';
+import { Document } from '../Documents/Documents';
+import { ProfileHeader } from '../ProfileHeader/ProfileHeader';
 
 import classes from './ProfilePage.module.scss';
 

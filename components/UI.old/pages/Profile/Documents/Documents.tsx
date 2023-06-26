@@ -3,15 +3,13 @@ import Image from 'next/image';
 import classes from './Documents.module.scss';
 
 interface Props {
-  name: string,
-  imageUrl: string,
-  information?: string,
-  action?: () => void,
+  name: string;
+  imageUrl: string;
+  information?: string;
+  action?: () => void;
 }
 
-export function Document({
-  name, imageUrl, information, action,
-} : Props) {
+export function Document({ name, imageUrl, information, action }: Props) {
   return (
     <button type="button" className={classes.document} onClick={action}>
       <div>

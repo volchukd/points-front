@@ -1,19 +1,20 @@
 :root {
-    --white-000: #FFFFFF;
-    --white-005: #FEFEFF; /* white */
-    --gray-20: #DCDCE2; /* gray_dop */
-    --gray-25: #B7B7B7;
-    --gray-30: #CFCFCF;
-    --gray-60: #666666;
-    --gray-100: #6C6C8F; /* gray */
-    --blue-005: #F1F7FF; /* light_blue */
-    --blue-100: #4763F1; /* blue */
-    --red-100: #FF0000;
+    --white-000: #fff;
+    --white-005: #fefeff; /* white */
+    --gray-20: #dcdce2; /* gray_dop */
+    --gray-25: #b7b7b7;
+    --gray-30: #cfcfcf;
+    --gray-60: #666;
+    --gray-100: #6c6c8f; /* gray */
+    --blue-005: #f1f7ff; /* light_blue */
+    --blue-100: #4763f1; /* blue */
+    --red-100: #f00;
 
+    /* Текст */
     --txt-color: #050556; /* dark */
-    --txt-color-gray-light: #CECED7;
-    --txt-color-gray: #9C9CB2; /* 2_grau */
-    --txt-color-blue: #4A6DF6;
+    --txt-color-gray-light: #ceced7;
+    --txt-color-gray: #9c9cb2; /* 2_grau */
+    --txt-color-blue: #4a6df6;
     --txt-color-black: #000;
 
     --blue-button-active: #3851D2; /*hover blue*/

@@ -1,20 +1,25 @@
 .actualCard {
     display: block;
-    cursor: pointer;
-    background-color: var(--white-005);
+    box-sizing: border-box;
+    flex-shrink: 0;
     width: 160px;
     height: 140px;
-    border-radius: 15px;
-    overflow: hidden;
-    box-sizing: border-box;
-    border: none;
     padding: 0;
-    flex-shrink: 0;
+    overflow: hidden;
+
+    border: none;
+    border-radius: 15px;
+
+    background-color: var(--white-005);
+
+    cursor: pointer;
+
     &__thumbnail {
         position: relative;
         width: 100%;
         height: 50%;
     }
+
     img {
         position: absolute;
         top: 0;
@@ -23,19 +28,22 @@
         height: 100%;
         object-fit: cover;
     }
+
     &__description {
-        padding: 19px 10px;
         height: 50%;
+        padding: 19px 10px;
     }
+
     &__descriptionText {
         display: -webkit-box;
         overflow: hidden;
+
+        color: var(--txt-color);
+        font-family: RaleWay, serif;
+        font-size: 14px;
+        font-weight: 700;
+        text-align: center;
         -webkit-line-clamp: 2;
         -webkit-box-orient: vertical;
-        text-align: center;
-        font-family: RaleWay, serif;
-        font-weight: 700;
-        font-size: 14px;
-        color: var(--txt-color);
     }
 }

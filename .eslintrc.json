@@ -6,12 +6,10 @@
   "extends": [
     "next/core-web-vitals",
     "plugin:react/recommended",
-    "plugin:react-hooks/recommended",
-    "plugin:jsx-a11y/recommended",
     "airbnb",
     "airbnb-typescript",
-    "plugin:import/typescript",
-    "plugin:storybook/recommended"
+    "plugin:storybook/recommended",
+    "prettier"
   ],
   "parser": "@typescript-eslint/parser",
   "parserOptions": {
@@ -59,6 +57,15 @@
         "some": ["nesting", "id"]
       }
     }],
+    "import/no-extraneous-dependencies":[
+      "error",
+      {
+        "devDependencies":[
+          "**/*.stories.ts",
+          "**/*.stories.tsx"
+        ]
+      }
+    ],
     "no-restricted-syntax": ["error", "ForInStatement", "LabeledStatement", "WithStatement"],
     "no-param-reassign": 0,
     "react/jsx-filename-extension": [1, {
@@ -69,6 +76,22 @@
       "jsx": "never",
       "ts": "never",
       "tsx": "never"
-    }]
+    }],
+    "import/order": [
+      "error",
+      {
+        "groups": ["builtin", "external", "internal", "parent", "sibling", "index"],
+        "newlines-between": "always",
+        "pathGroups": [
+          {
+            "pattern": "@/**",
+            "group": "internal"
+          }
+        ],
+        "alphabetize": {
+          "order": "asc"
+        }
+      }
+    ]
   }
 }

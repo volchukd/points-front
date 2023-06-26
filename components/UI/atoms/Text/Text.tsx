@@ -1,5 +1,6 @@
-import React, { HTMLAttributes } from 'react';
 import clsx from 'clsx';
+import React, { HTMLAttributes } from 'react';
+
 import classes from './Text.module.scss';
 
 interface Props extends HTMLAttributes<HTMLElement> {

@@ -1,8 +1,8 @@
 export const documentData: {
-  id: string,
-  name: string,
-  imageUrl: string,
-  information?: string,
+  id: string;
+  name: string;
+  imageUrl: string;
+  information?: string;
 }[] = [
   {
     id: 'HJstHEZtWS2ZSdsfgdfgdf',

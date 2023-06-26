@@ -1,8 +1,9 @@
+import cn from 'classnames';
 import React, { useState } from 'react';
 
-import classes from './InputField.module.scss';
-import cn from 'classnames';
 import { TInputOnChangeEvent } from '@/common/types';
+
+import classes from './InputField.module.scss';
 
 interface Props {
   id?: string;
@@ -12,15 +13,13 @@ interface Props {
   onChange?: (e: TInputOnChangeEvent) => void;
 }
 
-export function InputField(
-  {
-    id,
-    type = 'text',
-    className,
-    placeholder,
-    onChange,
-  } : Props,
-) {
+export function InputField({
+  id,
+  type = 'text',
+  className,
+  placeholder,
+  onChange,
+}: Props) {
   const [value, setValue] = useState('');
 
   return (

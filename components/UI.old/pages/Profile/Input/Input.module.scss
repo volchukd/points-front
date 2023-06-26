@@ -16,9 +16,10 @@
     &__label {
         display: block;
 
-        line-height: 19px;
         color: var(--gray-20);
         font-family: var(--font-main);
+
+        line-height: 19px;
     }
 
     &__field {
@@ -30,13 +31,15 @@
         padding: 0;
 
         border: none;
-        background: none;
         outline: none;
+
+        background: none;
+
+        color: var(--txt-color);
+        font-family: inherit;
 
         font-size: 1rem;
         line-height: 19px;
-        color: var(--txt-color);
-        font-family: inherit;
 
         caret-color: var(--txt-color);
     }

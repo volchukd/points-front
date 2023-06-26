@@ -1,5 +1,5 @@
-import React, { useRef, useLayoutEffect } from 'react';
 import cn from 'classnames';
+import React, { useRef, useLayoutEffect } from 'react';
 
 import classes from './Input.module.scss';
 
@@ -12,7 +12,12 @@ interface Props {
   onBlur: (event: React.FocusEvent<HTMLTextAreaElement>) => void;
 }
 export function Input({
-  name, value, placeholder, onChange, multiline, onBlur,
+  name,
+  value,
+  placeholder,
+  onChange,
+  multiline,
+  onBlur,
 }: Props) {
   const textareaRef = useRef<HTMLTextAreaElement | null>(null);
   useLayoutEffect(() => {

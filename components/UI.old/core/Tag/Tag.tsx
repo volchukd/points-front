@@ -1,5 +1,5 @@
-import React from 'react';
 import cn from 'classnames';
+import React from 'react';
 
 import classes from './Tag.module.scss';
 
@@ -8,12 +8,7 @@ interface Props {
   text: string;
 }
 
-export function Tag(
-  {
-    withBackground,
-    text,
-  }: Props,
-) {
+export function Tag({ withBackground, text }: Props) {
   return (
     <div
       className={cn(classes.tag, {

@@ -2,17 +2,19 @@
 
 // Нужно придумать как сделать нормальный степпер совместимый с next
 
-import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
+import React, { useState } from 'react';
 
 import { Header } from '../../composite/Header';
+import {
+  ActionButton,
+  ActionButtonVariants,
+  ActionButtonSizes,
+} from '../../core/ActionButton';
 import { ProgressBar } from '../../core/ProgressBar';
-import { ActionButton, ActionButtonVariants, ActionButtonSizes } from '../../core/ActionButton';
-
-import { useStepperState } from './hooks/useStepperState';
 
 import classes from './OnBoarding.module.scss';
-
+import { useStepperState } from './hooks/useStepperState';
 import steps from './steps';
 
 const defaultData = [
@@ -58,10 +60,7 @@ export function OnBoarding() {
           Пройдите опрос, чтоб мы знали, с чем вам нужно помочь
         </span>
         <div className={classes.onboarding__progressbar}>
-          <ProgressBar
-            progress={activeStep * 50}
-            transitionTime={0.3}
-          />
+          <ProgressBar progress={activeStep * 50} transitionTime={0.3} />
         </div>
         <div className={classes.onboarding__fields}>
           <Component getValue={getValue} setValue={setValue} />

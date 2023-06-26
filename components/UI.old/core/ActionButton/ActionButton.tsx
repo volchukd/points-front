@@ -1,5 +1,5 @@
-import React from 'react';
 import cs from 'classnames';
+import React from 'react';
 
 import classes from './ActionButton.module.scss';
 
@@ -26,12 +26,23 @@ interface ActionButtonProps {
 }
 
 export function ActionButton({
-  type, variant, size, className, disabled, onClick, text,
+  type,
+  variant,
+  size,
+  className,
+  disabled,
+  onClick,
+  text,
 }: ActionButtonProps) {
   return (
     <button
       type={type === 'submit' ? 'submit' : 'button'}
-      className={cs(classes.actionButton, classes[variant], classes[size], className)}
+      className={cs(
+        classes.actionButton,
+        classes[variant],
+        classes[size],
+        className,
+      )}
       disabled={disabled}
       onClick={onClick}
     >

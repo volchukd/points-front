@@ -29,10 +29,12 @@ export function useQuest() {
       ...group,
       subquests: group.subquests.map((subquest) => ({
         ...subquest,
-        tasks: !subquest.tasks ? undefined : subquest.tasks.map((task) => ({
-          ...task,
-          done: completedTasksSet.has(task.id),
-        })),
+        tasks: !subquest.tasks
+          ? undefined
+          : subquest.tasks.map((task) => ({
+              ...task,
+              done: completedTasksSet.has(task.id),
+            })),
       })),
     }));
 
@@ -41,12 +43,16 @@ export function useQuest() {
       let count = 0;
       // рассчитываем какие сабквесты выполнены и сколько задач выполнено
       for (const subquest of group.subquests) {
-        subquest.progress = subquest.tasks?.reduce((res, task) => (
-          (task?.done ? res + 1 : res)
-        ), 0);
+        subquest.progress = subquest.tasks?.reduce(
+          (res, task) => (task?.done ? res + 1 : res),
+          0,
+        );
 
         // если задач нет, будет считаться как невыполнный
-        if (subquest.tasks !== undefined && subquest.progress === subquest.tasks?.length) {
+        if (
+          subquest.tasks !== undefined &&
+          subquest.progress === subquest.tasks?.length
+        ) {
           subquest.done = true;
           count += 1;
         } else {
@@ -72,7 +78,10 @@ export function useQuest() {
     // добавляет `id` в сет завершенных подзадач
     completedTasks.add(id);
     // сохраняет обновленный массив в `localStorage`
-    localStorage.setItem('completedTasks', JSON.stringify(Array.from(completedTasks)));
+    localStorage.setItem(
+      'completedTasks',
+      JSON.stringify(Array.from(completedTasks)),
+    );
   }
   return { questData, saveCompletedTask };
 }

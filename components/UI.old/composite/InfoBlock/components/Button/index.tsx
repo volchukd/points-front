@@ -1,5 +1,5 @@
-import React from 'react';
 import cs from 'classnames';
+import React from 'react';
 
 import classes from './Button.module.scss';
 
@@ -18,12 +18,23 @@ interface ButtonProps {
 }
 
 export function Button({
-  type, variant, size, className, disabled, onClick, text,
+  type,
+  variant,
+  size,
+  className,
+  disabled,
+  onClick,
+  text,
 }: ButtonProps) {
   return (
     <button
       type={type === 'submit' ? 'submit' : 'button'}
-      className={cs(classes.button, classes[`button_${variant}`], classes[`button_${size}`], className)}
+      className={cs(
+        classes.button,
+        classes[`button_${variant}`],
+        classes[`button_${size}`],
+        className,
+      )}
       disabled={disabled}
       onClick={onClick}
     >

@@ -9,9 +9,7 @@ interface SliderProps {
 export function Slider({ elements }: SliderProps) {
   return (
     <div className={classes.slider}>
-      <div className={classes.slider__container}>
-        {elements}
-      </div>
+      <div className={classes.slider__container}>{elements}</div>
     </div>
   );
 }

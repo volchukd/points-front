@@ -1,3 +1,0 @@
-export {
-  InputPassword,
-} from './InputPassword';

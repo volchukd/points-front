@@ -1,8 +1,9 @@
 import { Meta, StoryObj } from '@storybook/react';
+
 import { InputField } from './InputField';
 
 const meta: Meta<typeof InputField> = {
-  title: 'Core/Input/InputField',
+  title: 'Atoms/Input/InputField',
   component: InputField,
 };
 

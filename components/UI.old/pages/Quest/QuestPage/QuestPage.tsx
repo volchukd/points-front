@@ -1,11 +1,12 @@
 'use client';
 
 import { Header } from '@/components/UI.old/composite/Header';
+
+import { useQuest } from '../../../../../common/hooks/useQuest';
 import { SubquestGroup } from '../SubquestGroup/SubquestGroup';
 
 import classes from './QuestPage.module.scss';
 
-import { useQuest } from '../../../../../common/hooks/useQuest';
 
 export function QuestPage() {
   const { questData } = useQuest();

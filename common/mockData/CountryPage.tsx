@@ -1,9 +1,9 @@
 export const countriesData: {
-  id: string,
-  imageUrl: string,
-  name: string,
-  title: string,
-  content: (string | React.ReactNode)[]
+  id: string;
+  imageUrl: string;
+  name: string;
+  title: string;
+  content: (string | React.ReactNode)[];
 }[] = [
   {
     id: 'montenegro',

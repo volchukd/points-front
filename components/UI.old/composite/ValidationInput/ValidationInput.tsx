@@ -1,8 +1,9 @@
 import React from 'react';
 
+import { Input } from '../../core/Input';
+
 import classes from './ValidationInput.module.scss';
 
-import { Input } from '../../core/Input';
 
 interface Props {
   name: string;
@@ -13,7 +14,11 @@ interface Props {
 }
 
 export function ValidationInput({
-  name, value, placeholder, onChange, multiline,
+  name,
+  value,
+  placeholder,
+  onChange,
+  multiline,
 }: Props) {
   const [touched, setTouched] = React.useState<boolean>(false);
   const handleFocusEvent = () => {
@@ -31,7 +36,11 @@ export function ValidationInput({
         multiline={multiline}
         onBlur={handleFocusEvent}
       />
-      {!touched ? null : <span className={classes.search__text}>Обязательно для заполнения!</span>}
+      {!touched ? null : (
+        <span className={classes.search__text}>
+          Обязательно для заполнения!
+        </span>
+      )}
     </div>
   );
 }

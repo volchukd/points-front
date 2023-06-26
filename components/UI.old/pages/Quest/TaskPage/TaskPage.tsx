@@ -2,16 +2,20 @@
 
 import { useRouter } from 'next/navigation';
 
+import { tasks } from '@/common/mockData/Quests';
 import { Header } from '@/components/UI.old/composite/Header';
 import { ErrorMessage } from '@/components/UI.old/core/ErrorMessage/ErrorMessage';
 
-import { tasks } from '@/common/mockData/Quests';
 
-import { ActionButton, ActionButtonSizes, ActionButtonVariants } from '../../../core/ActionButton';
+import { useQuest } from '../../../../../common/hooks/useQuest';
+import {
+  ActionButton,
+  ActionButtonSizes,
+  ActionButtonVariants,
+} from '../../../core/ActionButton';
 
 import classes from './TaskPage.module.scss';
 
-import { useQuest } from '../../../../../common/hooks/useQuest';
 
 interface Props {
   id: string;

@@ -1,5 +1,6 @@
-import React from 'react';
 import cs from 'classnames';
+import React from 'react';
+
 import classes from './Radio.module.scss';
 
 interface Props<T extends string | boolean> {
@@ -14,7 +15,14 @@ interface Props<T extends string | boolean> {
 }
 
 export function Radio<T extends string | boolean>({
-  id, name, value, checked, className, onChange, text, children,
+  id,
+  name,
+  value,
+  checked,
+  className,
+  onChange,
+  text,
+  children,
 }: Props<T>) {
   return (
     <>
