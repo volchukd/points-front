@@ -16,6 +16,11 @@
     --txt-color-blue: #4A6DF6;
     --txt-color-black: #000;
 
+    --blue-button-active: #3851D2; /*hover blue*/
+    --blue-button-disable: #C4CDFA;
+    --white-button-active: #3851D2; /*hover blue*/
+    --white-button-disable: #C4CDFA;
+
     --shadow-down-s: 0px 8px 32px rgba(60, 37, 125, 0.08);
     --shadow-down-m: 0px 15px 28px 8px rgba(60, 37, 125, 0.08);
 }
