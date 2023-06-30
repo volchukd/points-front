@@ -4,7 +4,7 @@
 // но в будущем он будет использовать TabBar из UiKit,
 // и будет организмом, так что закинул сюда
 
-import cn from 'classnames';
+import classNames from 'classnames';
 import Link from 'next/link';
 
 import { useIsActivePath } from './hooks/useIsActivePath';
@@ -23,7 +23,7 @@ export function Menu() {
           <li key={to}>
             <Link
               href={to}
-              className={cn(classes.menu__item, {
+              className={classNames(classes.menu__item, {
                 [classes.menu__item_active]: isActivePath(to),
               })}
             >

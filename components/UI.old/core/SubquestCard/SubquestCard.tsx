@@ -1,6 +1,6 @@
 import React from 'react';
 
-import cn from 'classnames';
+import classNames from 'classnames';
 import classes from './SubquestCard.module.scss';
 
 import Lamp from './lamp.svg';
@@ -27,7 +27,7 @@ export function SubquestCard({
     if (progress > 0) {
       return (
         <div
-          className={cn(
+          className={classNames(
             classes.subquestCard__state,
             classes.subquestCard__state_progress,
           )}
@@ -54,7 +54,7 @@ export function SubquestCard({
     >
       {renderContent()}
       <div
-        className={cn(
+        className={classNames(
           classes.subquestCard__description,
           isBlock ? classes.subquestCard__description_block : '',
         )}

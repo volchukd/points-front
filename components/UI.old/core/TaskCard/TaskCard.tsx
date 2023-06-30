@@ -1,5 +1,5 @@
 import React from 'react';
-import cn from 'classnames';
+import classNames from 'classnames';
 
 import classes from './TaskCard.module.scss';
 
@@ -16,7 +16,7 @@ export function TaskCard({ description, done, action }: Props) {
   return (
     <button
       type="button"
-      className={cn(classes.taskCard, {
+      className={classNames(classes.taskCard, {
         [classes.taskCard_active]: done,
       })}
       onClick={action}

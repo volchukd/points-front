@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import cn from 'classnames';
+import classNames from 'classnames';
 
 import classes from './Input.module.scss';
 
@@ -20,7 +20,7 @@ export function Input({
 }: Props) {
   const [value, setValue] = useState(initialValue);
   return (
-    <div className={cn(classes.input, className)}>
+    <div className={classNames(classes.input, className)}>
       <div className={classes.input__content}>
         <span className={classes.input__label}>{label}</span>
         <input

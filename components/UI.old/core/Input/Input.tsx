@@ -1,5 +1,5 @@
 import React, { useRef, useLayoutEffect } from 'react';
-import cn from 'classnames';
+import classNames from 'classnames';
 
 import classes from './Input.module.scss';
 
@@ -30,7 +30,9 @@ export function Input({
   return (
     <textarea
       name={name}
-      className={cn(classes.input, { [classes.input__singleline]: !multiline })}
+      className={classNames(classes.input, {
+        [classes.input__singleline]: !multiline,
+      })}
       placeholder={placeholder}
       value={value}
       onChange={onChange}

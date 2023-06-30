@@ -1,5 +1,5 @@
 import React from 'react';
-import cs from 'classnames';
+import classNames from 'classnames';
 
 import classes from './ActionButton.module.scss';
 
@@ -37,7 +37,7 @@ export function ActionButton({
   return (
     <button
       type={type === 'submit' ? 'submit' : 'button'}
-      className={cs(
+      className={classNames(
         classes.actionButton,
         classes[variant],
         classes[size],

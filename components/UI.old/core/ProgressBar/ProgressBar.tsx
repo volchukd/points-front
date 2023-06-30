@@ -1,5 +1,5 @@
 import React from 'react';
-import cs from 'classnames';
+import classNames from 'classnames';
 import classes from './ProgressBar.module.scss';
 
 interface Props {
@@ -21,7 +21,7 @@ export function ProgressBar({
 
   return (
     <div
-      className={cs(classes.progressbar, className)}
+      className={classNames(classes.progressbar, className)}
       style={{
         width: `${validProgress}%`,
         transition,

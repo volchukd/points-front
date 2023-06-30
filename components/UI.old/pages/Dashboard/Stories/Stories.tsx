@@ -1,5 +1,5 @@
 import React from 'react';
-import cn from 'classnames';
+import classNames from 'classnames';
 
 import Image from 'next/image';
 
@@ -13,7 +13,9 @@ interface StoriesProps {
 export function Stories({ img, isActive }: StoriesProps) {
   return (
     <div
-      className={cn(classes.stories, { [classes.stories__viewed]: !isActive })}
+      className={classNames(classes.stories, {
+        [classes.stories__viewed]: !isActive,
+      })}
     >
       <div className={classes.stories__item}>
         <Image src={img} alt="Stories" width={88} height={88} />

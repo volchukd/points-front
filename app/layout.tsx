@@ -1,5 +1,5 @@
 import React from 'react';
-import cs from 'classnames';
+import classNames from 'classnames';
 
 import { Menu } from '@/components/UI.old/section/Menu';
 
@@ -16,7 +16,7 @@ interface Props {
 
 export default function RootLayout({ children }: Props) {
   return (
-    <html lang="ru" className={cs(Inter.variable, Roboto.variable)}>
+    <html lang="ru" className={classNames(Inter.variable, Roboto.variable)}>
       <body>
         {children}
         <Menu />
