@@ -6,8 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "prettier --check \"**/*.{ts,tsx,scss,css}\" & stylelint \"**/*.{css,scss}\" & next lint",
-    "fix": "prettier --write \"**/*.{ts,tsx,scss,css}\" & stylelint \"**/*.{css,scss}\" --fix & next lint --fix",
+    "lint": "prettier --check \"**/*.{ts,tsx,scss,css}\" & stylelint \"**/*.{css,scss}\" & next lint --dir .",
+    "fix": "prettier --write \"**/*.{ts,tsx,scss,css}\" & stylelint \"**/*.{css,scss}\" --fix & next lint --dir . --fix",
     "sb": "storybook dev -p 6006",
     "build-storybook": "storybook build",
     "init-husky": "husky install && bash -c 'chmod ug+x .husky/*'"

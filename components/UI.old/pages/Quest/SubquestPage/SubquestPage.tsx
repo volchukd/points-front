@@ -3,7 +3,7 @@
 import { useRouter } from 'next/navigation';
 import React from 'react';
 
-import { SubquestGroup, Subquest } from '@/common/types';
+import { ISubquestGroup, ISubquest } from '@/common/types';
 import { Header } from '@/components/UI.old/composite/Header';
 import { ErrorMessage } from '@/components/UI.old/core/ErrorMessage/ErrorMessage';
 
@@ -64,11 +64,11 @@ export function SubquestPage({ id }: Props) {
 }
 
 function findSubquestsCouple(
-  questData: SubquestGroup[],
+  questData: ISubquestGroup[],
   subquestId: string | undefined,
 ): {
-  subquest?: Subquest;
-  nextSubquest?: Subquest;
+  subquest?: ISubquest;
+  nextSubquest?: ISubquest;
 } {
   if (!subquestId) {
     return {};

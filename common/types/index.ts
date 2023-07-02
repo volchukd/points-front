@@ -1,6 +1,6 @@
 import React from 'react';
 
-export enum InfoTypesEnum {
+export enum EInfoTypesEnum {
   TEXT = 'TEXT',
   INPUT = 'INPUT',
   TEXTAREA = 'TEXTAREA',
@@ -9,28 +9,28 @@ export enum InfoTypesEnum {
 
 export interface IRresponseInfo {
   id: number;
-  type: keyof typeof InfoTypesEnum;
+  type: keyof typeof EInfoTypesEnum;
   value: Record<string, string>;
 }
 
-export interface Task {
+export interface ITask {
   id: string;
   description: string;
   done?: boolean;
 }
 
-export interface Subquest {
+export interface ISubquest {
   id: string;
   description: string;
-  tasks?: Task[];
+  tasks?: ITask[];
   progress?: number;
   done?: boolean;
 }
 
-export interface SubquestGroup {
+export interface ISubquestGroup {
   id: string;
   title: string;
-  subquests: Subquest[];
+  subquests: ISubquest[];
   done?: boolean;
 }
 
