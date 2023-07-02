@@ -1,5 +1,6 @@
-import cn from 'classnames';
 import React from 'react';
+
+import cx from 'clsx';
 
 import classes from './InputLabel.module.scss';
 
@@ -9,5 +10,5 @@ interface IProps {
 }
 
 export function InputLabel({ text, className }: IProps) {
-  return <span className={cn(classes.inputLabel, className)}>{text}</span>;
+  return <span className={cx(classes.inputLabel, className)}>{text}</span>;
 }

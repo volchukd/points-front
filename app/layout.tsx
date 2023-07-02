@@ -1,5 +1,6 @@
-import cs from 'classnames';
 import React from 'react';
+
+import cx from 'clsx';
 
 import { Menu } from '@/components/UI.old/section/Menu';
 import '@/styles/global.css';
@@ -15,7 +16,7 @@ interface IProps {
 
 export default function RootLayout({ children }: IProps) {
   return (
-    <html lang="ru" className={cs(Inter.variable, Roboto.variable)}>
+    <html lang="ru" className={cx(Inter.variable, Roboto.variable)}>
       <body>
         {children}
         <Menu />

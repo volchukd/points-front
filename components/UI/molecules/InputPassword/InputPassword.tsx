@@ -1,7 +1,8 @@
-import cn from 'classnames';
 import React, { useState } from 'react';
 
-import { EIcon32PxNames, Icon32Px } from '../../atoms/Icon32Px';
+import cx from 'clsx';
+
+import { Icon32Px } from '../../atoms/Icon32Px';
 import { InputField } from '../../atoms/InputField';
 import { InputLabel } from '../../atoms/InputLabel';
 import { Notification } from '../../atoms/Notification';
@@ -29,9 +30,9 @@ export function InputPassword({
   const [isInputTypePassword, setIsInputTypePassword] = useState(true);
 
   const changeTypeIcon = isInputTypePassword ? (
-    <Icon32Px iconName={EIcon32PxNames.EyeOff} />
+    <Icon32Px name="eyeOff" />
   ) : (
-    <Icon32Px iconName={EIcon32PxNames.EyeOn} />
+    <Icon32Px name="eyeOn" />
   );
   const inputHasValue = value !== '';
   const inputType = isInputTypePassword ? 'password' : 'text';
@@ -40,14 +41,14 @@ export function InputPassword({
     <div className={classes.wrapper}>
       <label
         htmlFor={id}
-        className={cn(classes.input, {
+        className={cx(classes.input, {
           [classes.input_hasError]: hasError,
           [classes.input_disabled]: disabled,
         })}
       >
         <InputField
           id={id}
-          className={cn(classes.input__field, {
+          className={cx(classes.input__field, {
             [classes.input__field_withValue]: inputHasValue,
           })}
           placeholder={placeholder ?? ''}
@@ -59,7 +60,7 @@ export function InputPassword({
 
         <InputLabel
           text={label}
-          className={cn(classes.input__label, {
+          className={cx(classes.input__label, {
             [classes.input__label_visible]: inputHasValue,
           })}
         />

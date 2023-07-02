@@ -1,5 +1,6 @@
-import cx from 'clsx';
 import React, { MouseEvent } from 'react';
+
+import cx from 'clsx';
 
 import { Text } from '../Text/Text';
 

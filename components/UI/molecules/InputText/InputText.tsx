@@ -1,5 +1,6 @@
-import cn from 'classnames';
 import React, { useState } from 'react';
+
+import cx from 'clsx';
 
 import { InputField } from '../../atoms/InputField';
 import { InputLabel } from '../../atoms/InputLabel';
@@ -34,14 +35,14 @@ export function InputText({
     <div className={classes.wrapper}>
       <label
         htmlFor={id}
-        className={cn(classes.input, {
+        className={cx(classes.input, {
           [classes.input_hasError]: hasError,
           [classes.input_disabled]: disabled,
         })}
       >
         <InputField
           id={id}
-          className={cn(classes.input__field, {
+          className={cx(classes.input__field, {
             [classes.input__field_withValue]: inputHasValue,
           })}
           placeholder={placeholder ?? ''}
@@ -53,7 +54,7 @@ export function InputText({
 
         <InputLabel
           text={label}
-          className={cn(classes.input__label, {
+          className={cx(classes.input__label, {
             [classes.input__label_visible]: inputHasValue,
           })}
         />

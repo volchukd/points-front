@@ -1,5 +1,6 @@
-import cn from 'classnames';
 import React, { useState } from 'react';
+
+import cx from 'clsx';
 
 import { TInputOnChangeEvent } from '@/common/types';
 
@@ -24,7 +25,7 @@ export function InputField({
 
   return (
     <input
-      className={cn(classes.inputField, className)}
+      className={cx(classes.inputField, className)}
       id={id}
       type={type}
       value={value}

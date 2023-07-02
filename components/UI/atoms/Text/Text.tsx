@@ -1,5 +1,6 @@
-import cx from 'clsx';
 import React, { HTMLAttributes } from 'react';
+
+import cx from 'clsx';
 
 import classes from './Text.module.scss';
 
