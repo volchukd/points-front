@@ -8,24 +8,24 @@
     border-radius: 15px;
 
     background: linear-gradient(105.93deg, #f58020, #b352ff, #278bff, #00d8a4);
+}
 
-    &__item {
+.stories__item {
+    height: 100%;
+    margin: auto;
+    overflow: hidden;
+
+    border-radius: 14px;
+
+    img {
+        width: 100%;
         height: 100%;
-        margin: auto;
-        overflow: hidden;
-
-        border-radius: 14px;
-
-        img {
-            width: 100%;
-            height: 100%;
-        }
     }
+}
 
-    &__viewed {
-        padding: 0;
+.stories__viewed {
+    padding: 0;
 
-        opacity: 0.5;
-        background: none;
-    }
+    opacity: 0.5;
+    background: none;
 }

@@ -1,9 +1,10 @@
 import cn from 'classnames';
 import React from 'react';
 
-import classes from './TaskCard.module.scss';
 import Checkbox from './checkbox.svg';
 import Lamp from './lamp.svg';
+
+import classes from './TaskCard.module.scss';
 
 interface Props {
   description: string;

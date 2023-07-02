@@ -7,11 +7,9 @@ import { SubquestGroup, Subquest } from '@/common/types';
 import { Header } from '@/components/UI.old/composite/Header';
 import { ErrorMessage } from '@/components/UI.old/core/ErrorMessage/ErrorMessage';
 
-
 import { useQuest } from '../../../../../common/hooks/useQuest';
 import { SubquestCard } from '../../../core/SubquestCard/SubquestCard';
 import { TaskCard } from '../../../core/TaskCard/TaskCard';
-
 
 import classes from './SubquestPage.module.scss';
 

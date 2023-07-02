@@ -2,11 +2,11 @@ import React from 'react';
 
 import classes from './Notification.module.scss';
 
-interface Props {
+interface IProps {
   text: string;
 }
 
-export function Notification({ text }: Props) {
+export function Notification({ text }: IProps) {
   return (
     <div className={classes.notification}>
       <svg

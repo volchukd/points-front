@@ -22,11 +22,11 @@ export enum EIcon32PxNames {
   Time = 'time',
 }
 
-interface Props {
+interface IProps {
   iconName: EIcon32PxNames;
 }
 
-export function Icon32Px({ iconName }: Props) {
+export function Icon32Px({ iconName }: IProps) {
   const icon = getIcon32Px(iconName);
 
   return icon;

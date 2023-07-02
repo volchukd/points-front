@@ -13,9 +13,10 @@ import {
 } from '../../core/ActionButton';
 import { ProgressBar } from '../../core/ProgressBar';
 
-import classes from './OnBoarding.module.scss';
 import { useStepperState } from './hooks/useStepperState';
 import steps from './steps';
+
+import classes from './OnBoarding.module.scss';
 
 const defaultData = [
   {

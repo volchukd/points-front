@@ -7,7 +7,7 @@ import { Notification } from '../../atoms/Notification';
 
 import classes from './InputText.module.scss';
 
-interface Props {
+interface IProps {
   id: string;
   type: 'text' | 'email';
   label: string;
@@ -25,7 +25,7 @@ export function InputText({
   errorMessage,
   hasError,
   disabled,
-}: Props) {
+}: IProps) {
   const [value, setValue] = useState('');
 
   const inputHasValue = value !== '';

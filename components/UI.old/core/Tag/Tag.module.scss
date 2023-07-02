@@ -6,12 +6,12 @@
 
     padding: 4px 16px;
 
-    border: 2px solid var(--blue-100);
+    border: 2px solid var(--primary-blue);
     border-radius: 50px;
 
     background-color: transparent;
 
-    color: var(--blue-100);
+    color: var(--primary-blue);
     font-family: RaleWay, sans-serif;
 
     font-size: 12px;
@@ -20,7 +20,7 @@
     white-space: nowrap;
 
     &_bold {
-        background-color: var(--blue-100);
+        background-color: var(--primary-blue);
 
         color: var(--white-005);
     }

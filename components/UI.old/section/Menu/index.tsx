@@ -7,10 +7,10 @@
 import cn from 'classnames';
 import Link from 'next/link';
 
-import classes from './Menu.module.scss';
 import { useIsActivePath } from './hooks/useIsActivePath';
 import { mainMenu } from './routers';
 
+import classes from './Menu.module.scss';
 
 export function Menu() {
   const isActivePath = useIsActivePath();

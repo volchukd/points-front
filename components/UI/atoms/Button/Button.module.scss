@@ -3,34 +3,35 @@
     width: 100%;
     padding: 16px;
 
-    text-align: center;
-    font-size: 16px;
-
-    border-radius: 16px;
     border: none;
+    border-radius: var(--radius-lg);
 
-    &.primary {
-      background-color: var(--blue-100);
+    font-size: 16px;
+    text-align: center;
+}
 
-      &:hover {
+.button.primary {
+    background-color: var(--primary-blue);
+
+    &:hover {
         background-color: var(--blue-button-active);
-      }
+    }
 
-      &:disabled {
+    &:disabled {
         background-color: var(--blue-button-disable);
+
         cursor: not-allowed;
-      }
+    }
+}
+
+.button.secondary {
+    background-color: var(--user-interface-white);
+
+    &:hover {
+        background-color: var(--user-interface-white);
     }
 
-    &.secondary {
-      background-color: var(--white-000);
-
-      &:hover {
-        background-color: var(--white-000);
-      }
-
-      &:disabled {
-        background-color: var(--white-000);
-      }
+    &:disabled {
+        background-color: var(--user-interface-white);
     }
-  }
+}

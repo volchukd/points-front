@@ -3,11 +3,11 @@ import React from 'react';
 
 import classes from './InputLabel.module.scss';
 
-interface Props {
+interface IProps {
   text: string;
   className?: string;
 }
 
-export function InputLabel({ text, className }: Props) {
+export function InputLabel({ text, className }: IProps) {
   return <span className={cn(classes.inputLabel, className)}>{text}</span>;
 }

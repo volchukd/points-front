@@ -8,7 +8,7 @@ import { Notification } from '../../atoms/Notification';
 
 import classes from './InputPassword.module.scss';
 
-interface Props {
+interface IProps {
   id: string;
   label: string;
   errorMessage: string;
@@ -24,7 +24,7 @@ export function InputPassword({
   errorMessage,
   hasError,
   disabled,
-}: Props) {
+}: IProps) {
   const [value, setValue] = useState('');
   const [isInputTypePassword, setIsInputTypePassword] = useState(true);
 

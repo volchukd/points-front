@@ -5,7 +5,6 @@ import Foto from '../foto.svg';
 
 import classes from './ProfileHeader.module.scss';
 
-
 interface Props {
   name: string;
 }

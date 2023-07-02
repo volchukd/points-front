@@ -7,7 +7,6 @@ import { SubquestGroup } from '../SubquestGroup/SubquestGroup';
 
 import classes from './QuestPage.module.scss';
 
-
 export function QuestPage() {
   const { questData } = useQuest();
   return (

@@ -5,7 +5,7 @@ import { TInputOnChangeEvent } from '@/common/types';
 
 import classes from './InputField.module.scss';
 
-interface Props {
+interface IProps {
   id?: string;
   type?: 'text' | 'email' | 'password';
   className?: string;
@@ -19,7 +19,7 @@ export function InputField({
   className,
   placeholder,
   onChange,
-}: Props) {
+}: IProps) {
   const [value, setValue] = useState('');
 
   return (

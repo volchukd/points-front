@@ -1,10 +1,11 @@
+import cx from 'clsx';
 import React, { MouseEvent } from 'react';
-import clsx from 'clsx';
-import classes from './Button.module.scss';
 
 import { Text } from '../Text/Text';
 
-type Props = {
+import classes from './Button.module.scss';
+
+type IProps = {
   text: string;
   variant?: 'primary' | 'secondary';
   onClick?: (event: MouseEvent<HTMLButtonElement>) => void;
@@ -12,16 +13,21 @@ type Props = {
 };
 
 export function Button({
-  text, variant = 'primary', textColor, onClick,
-}: Props) {
-  const buttonClassName = clsx(classes.button, {
+  text,
+  variant = 'primary',
+  textColor,
+  onClick,
+}: IProps) {
+  const buttonClassName = cx(classes.button, {
     [classes.primary]: variant === 'primary',
     [classes.secondary]: variant === 'secondary',
   });
 
   return (
     <button type="button" className={buttonClassName} onClick={onClick}>
-      <Text variant="button" textColor={textColor}>{text}</Text>
+      <Text variant="button" textColor={textColor}>
+        {text}
+      </Text>
     </button>
   );
 }

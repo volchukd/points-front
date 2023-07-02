@@ -1,9 +1,10 @@
 import cn from 'classnames';
 import React from 'react';
 
-import classes from './SubquestCard.module.scss';
 import Lamp from './lamp.svg';
 import Lock from './lock.svg';
+
+import classes from './SubquestCard.module.scss';
 
 interface Props {
   description: string;

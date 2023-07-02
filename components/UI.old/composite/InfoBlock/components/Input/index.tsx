@@ -1,6 +1,7 @@
 import { FileUpload } from './FileUpload';
-import classes from './Input.module.scss';
 import { InputProps } from './Input.types';
+
+import classes from './Input.module.scss';
 
 export function Input({ id, title, ...other }: InputProps) {
   return (

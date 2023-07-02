@@ -6,7 +6,6 @@ import { tasks } from '@/common/mockData/Quests';
 import { Header } from '@/components/UI.old/composite/Header';
 import { ErrorMessage } from '@/components/UI.old/core/ErrorMessage/ErrorMessage';
 
-
 import { useQuest } from '../../../../../common/hooks/useQuest';
 import {
   ActionButton,
@@ -15,7 +14,6 @@ import {
 } from '../../../core/ActionButton';
 
 import classes from './TaskPage.module.scss';
-
 
 interface Props {
   id: string;

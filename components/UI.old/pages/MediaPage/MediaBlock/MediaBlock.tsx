@@ -11,7 +11,6 @@ import { MediaCardData } from '../MediaPageInterfaces';
 
 import classes from './MediaBlock.module.scss';
 
-
 interface Props {
   title?: string | undefined;
   smallCards?: MediaCardData[] | undefined;

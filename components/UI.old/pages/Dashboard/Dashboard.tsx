@@ -3,7 +3,6 @@
 import { useRouter } from 'next/navigation';
 import React, { useState } from 'react';
 
-
 import { useQuest } from '@/common/hooks/useQuest';
 import {
   mediaCardsCountries,
@@ -17,10 +16,11 @@ import { SubquestCard } from '../../core/SubquestCard/SubquestCard';
 import { TaskCard } from '../../core/TaskCard/TaskCard';
 
 import { Actual } from './Actual';
-import classes from './Dashboard.module.scss';
 import { Quest } from './Quest/Quest';
 import { Services } from './Services';
 import { Stories } from './Stories/Stories';
+
+import classes from './Dashboard.module.scss';
 
 const stories = storiesData.map((item) => (
   <Stories img={item.img} key={item.id} isActive={item.isActive} />
@@ -36,7 +36,7 @@ export function Dashboard() {
     action: () => router.push('/onboarding'),
   };
 
-  const [countryId] = useState(() => localStorage.getItem('countryId'));
+  const [countryId] = useState(() => localStorage?.getItem('countryId'));
   const countryName = countriesData.find(
     (item) => item.id === countryId,
   )?.title;
@@ -64,7 +64,7 @@ export function Dashboard() {
       <div className={classes.dashboard__actual}>
         <Actual data={mediaCardsCountries} />
       </div>
-      <div className={classes.dashboard__services}>
+      <div>
         <Services data={servicesData} />
       </div>
     </div>
@@ -82,7 +82,7 @@ function CurrentSubquests() {
     const firstUncompletedTask = subquest.tasks?.find((task) => !task.done);
 
     return (
-      <div key={subquest.id} className={classes.dashboard__subquest}>
+      <div key={subquest.id}>
         <SubquestCard
           description={subquest.description}
           count={subquest.tasks?.length ?? 0}
@@ -100,7 +100,5 @@ function CurrentSubquests() {
     );
   });
 
-  return (
-    <div className={classes.dashboard__currentSubquests}>{subquestsCards}</div>
-  );
+  return <div>{subquestsCards}</div>;
 }

@@ -4,7 +4,6 @@ import Foto from '../foto.svg';
 
 import classes from './CredentialsHeader.module.scss';
 
-
 export function CredentialsHeader() {
   return (
     <div className={classes.header}>

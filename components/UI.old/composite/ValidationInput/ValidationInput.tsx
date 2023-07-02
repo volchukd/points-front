@@ -4,7 +4,6 @@ import { Input } from '../../core/Input';
 
 import classes from './ValidationInput.module.scss';
 
-
 interface Props {
   name: string;
   value: string;

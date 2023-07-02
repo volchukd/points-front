@@ -2,42 +2,42 @@
     display: flex;
     flex-direction: column;
     gap: 13px;
+}
 
-    &__header {
-        margin-bottom: 10px;
+.fields__header {
+    margin-bottom: 10px;
 
-        color: var(--txt-color);
-        font-family: RaleWay, serif;
-        font-size: 18px;
-        font-weight: 600;
+    color: var(--txt-color);
+    font-family: RaleWay, serif;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.fields__counter {
+    display: flex;
+    align-items: center;
+
+    font-family: RaleWay, serif;
+    font-weight: 700;
+
+    span {
+        margin-right: auto;
     }
+}
 
-    &__counter {
-        display: flex;
-        align-items: center;
+.fields__subquestions {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
 
-        font-family: RaleWay, serif;
-        font-weight: 700;
+    padding: 15px 20px;
 
-        span {
-            margin-right: auto;
-        }
-    }
+    border-radius: 15px;
 
-    &__subquestions {
-        display: flex;
-        flex-direction: column;
-        gap: 20px;
+    background-color: var(--white-005);
+    box-shadow: var(--shadow-down-m);
+}
 
-        padding: 15px 20px;
-
-        border-radius: 15px;
-
-        background-color: var(--white-005);
-        box-shadow: var(--shadow-down-m);
-    }
-
-    &__input {
-        padding: 0 20px;
-    }
+.fields__input {
+    padding: 0 20px;
 }

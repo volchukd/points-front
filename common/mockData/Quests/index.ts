@@ -1,8 +1,8 @@
 import { SubquestGroup } from '../../types';
 
-import { preparation } from './preparationGroup';
-import { moving } from './movingGroup';
 import { afterMoving } from './afterMovingGroup';
+import { moving } from './movingGroup';
+import { preparation } from './preparationGroup';
 
 export const quest: SubquestGroup[] = [preparation, moving, afterMoving];
 
