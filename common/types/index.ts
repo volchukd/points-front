@@ -35,3 +35,23 @@ export interface ISubquestGroup {
 }
 
 export type TInputOnChangeEvent = React.ChangeEvent<HTMLInputElement>;
+
+export type Color =
+  | 'white'
+  | 'black'
+  | 'gray90'
+  | 'gray70'
+  | 'gray30'
+  | 'gray20'
+  | 'blue'
+  | 'blue30'
+  | 'darkBlue'
+  | 'darkBlue60'
+  | 'darkBlue40'
+  | 'spaceBlue'
+  | 'lightBlue'
+  | 'red'
+  | 'pink'
+  | 'purple'
+  | 'orange'
+  | 'primaryGradient';
