@@ -88,19 +88,25 @@
     "import/order": [
       "error",
       {
-        "groups": ["builtin", "external", "internal", "parent", "sibling", "index"],
-        "newlines-between": "always",
+        "groups": ["builtin", "external", "internal", "parent", "sibling", "type", "index"],
         "pathGroups": [
+          {
+            "pattern": "react",
+            "group": "builtin",
+            "position": "before"
+          },
           {
             "pattern": "@/**",
             "group": "internal"
           },
           {
             "pattern": "./**.module.scss",
-            "group": "sibling",
+            "group": "type",
             "position": "after"
           }
         ],
+        "pathGroupsExcludedImportTypes": ["react"], // исключить из стандартной проверки (нужно для переопределения)
+        "newlines-between": "always",
         "alphabetize": {
           "order": "asc"
         }
