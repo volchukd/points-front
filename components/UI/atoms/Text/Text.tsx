@@ -11,7 +11,7 @@ interface IProps extends HTMLAttributes<HTMLElement> {
   newClass?: string;
 }
 
-export function Text<T extends ElementType = 'span'>({
+export function Text({
   variant = 'pill',
   as: Component = 'span',
   color,
@@ -25,10 +25,10 @@ export function Text<T extends ElementType = 'span'>({
       [classes[variant]]: variant,
       [classes[Component as string]]: Component as string,
     },
-    newClass
+    newClass,
   );
 
-  const style = color ? { color: color } : {};
+  const style = color ? { color } : {};
 
   return React.createElement(
     Component,
@@ -36,4 +36,3 @@ export function Text<T extends ElementType = 'span'>({
     children,
   );
 }
-

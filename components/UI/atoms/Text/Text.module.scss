@@ -25,11 +25,11 @@
 }
 
 .middle {
-    @include text(12px, 14px, 400);
+    @include text(14px, 16px, 400);
 }
 
 .large {
-    @include text(12px, 14px, 400);
+    @include text(16px, 24px, 400);
 }
 
 .h1 {
