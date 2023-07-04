@@ -8,25 +8,35 @@ import classes from './Button.module.scss';
 
 type IProps = {
   text: string;
-  variant?: 'primary' | 'secondary';
+  variant?: 'primary' | 'secondary' | 'dp' | 'ds';
   onClick?: (event: MouseEvent<HTMLButtonElement>) => void;
-  textColor?: string;
+  color?: string;
+  disabled?: boolean;
+  type: 'button' | 'submit';
 };
 
 export function Button({
   text,
   variant = 'primary',
-  textColor,
+  color,
   onClick,
+  disabled,
+  type = 'button',
+  ...IProps
 }: IProps) {
   const buttonClassName = cx(classes.button, {
-    [classes.primary]: variant === 'primary',
-    [classes.secondary]: variant === 'secondary',
+    [classes[variant]]: variant,
   });
 
   return (
-    <button type="button" className={buttonClassName} onClick={onClick}>
-      <Text variant="button" textColor={textColor}>
+    <button
+      type={type}
+      className={buttonClassName}
+      onClick={onClick}
+      disabled={disabled}
+      {...IProps}
+    >
+      <Text variant="button" color={color}>
         {text}
       </Text>
     </button>

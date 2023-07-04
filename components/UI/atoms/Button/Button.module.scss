@@ -10,7 +10,7 @@
     text-align: center;
 }
 
-.button.primary {
+.primary {
     background-color: var(--primary-blue);
 
     &:hover {
@@ -24,7 +24,7 @@
     }
 }
 
-.button.secondary {
+.secondary {
     background-color: var(--user-interface-white);
 
     &:hover {
@@ -33,5 +33,7 @@
 
     &:disabled {
         background-color: var(--user-interface-white);
+
+        cursor: not-allowed;
     }
 }
