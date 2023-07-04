@@ -1,4 +1,4 @@
-import React, { HTMLAttributes } from 'react';
+import React, { ElementType, HTMLAttributes } from 'react';
 
 import cx from 'clsx';
 
@@ -6,35 +6,34 @@ import classes from './Text.module.scss';
 
 interface IProps extends HTMLAttributes<HTMLElement> {
   variant?: 'pill' | 'menu' | 'button' | 'small' | 'middle' | 'large';
-  as?: 'h1' | 'h2' | 'h3' | 'h4' | 'p' | 'span' | 'div';
-  textColor?: string;
+  as?: ElementType;
+  color?: string;
+  newClass?: string;
 }
 
-export function Text({
+export function Text<T extends ElementType = 'span'>({
   variant = 'pill',
-  as = 'span',
-  textColor,
+  as: Component = 'span',
+  color,
   children,
+  newClass,
   ...IProps
 }: IProps) {
-  const textClasses = cx([classes.text], {
-    [classes.text__pill]: variant === 'pill',
-    [classes.text__menu]: variant === 'menu',
-    [classes.text__button]: variant === 'button',
-    [classes.text__small]: variant === 'small',
-    [classes.text__middle]: variant === 'middle',
-    [classes.text__large]: variant === 'large',
-    [classes.text__h1]: as === 'h1',
-    [classes.text__h2]: as === 'h2',
-    [classes.text__h3]: as === 'h3',
-    [classes.text__h4]: as === 'h4',
-  });
+  const textClasses = cx(
+    [classes.text],
+    {
+      [classes[variant]]: variant,
+      [classes[Component as string]]: Component as string,
+    },
+    newClass
+  );
 
-  const style = textColor ? { color: textColor } : {};
+  const style = color ? { color: color } : {};
 
   return React.createElement(
-    as,
-    { ...IProps, className: textClasses, style },
+    Component,
+    { ...IProps, className: textClasses, style, newClass },
     children,
   );
 }
+

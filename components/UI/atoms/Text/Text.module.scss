@@ -6,44 +6,44 @@
 
 .text {
     color: #1b1b1b;
+}
 
-    &__pill {
-        @include text(12px, 14px, 400);
-    }
+.pill {
+    @include text(12px, 14px, 400);
+}
 
-    &__menu {
-        @include text(14px, 16px, 500);
-    }
+.menu {
+    @include text(14px, 16px, 500);
+}
 
-    &__button {
-        @include text(16px, 20px, 500);
-    }
+.button {
+    @include text(16px, 20px, 500);
+}
 
-    &__small {
-        @include text(12px, 14px, 400);
-    }
+.small {
+    @include text(12px, 14px, 400);
+}
 
-    &__middle {
-        @include text(12px, 14px, 400);
-    }
+.middle {
+    @include text(12px, 14px, 400);
+}
 
-    &__large {
-        @include text(12px, 14px, 400);
-    }
+.large {
+    @include text(12px, 14px, 400);
+}
 
-    &__h1 {
-        @include text(28px, 32px, 700);
-    }
+.h1 {
+    @include text(28px, 32px, 700);
+}
 
-    &__h2 {
-        @include text(24px, 28px, 700);
-    }
+.h2 {
+    @include text(24px, 28px, 700);
+}
 
-    &__h3 {
-        @include text(20px, 24px, 700);
-    }
+.h3 {
+    @include text(20px, 24px, 700);
+}
 
-    &__h4 {
-        @include text(16px, 20px, 500);
-    }
+.h4 {
+    @include text(16px, 20px, 500);
 }
