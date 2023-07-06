@@ -1,0 +1,11 @@
+.radio {
+    display: flex;
+    align-items: center;
+
+    background-color: aqua;
+    border-radius: 50%;
+    &__select {
+        background: var(--primary-blue);
+        border-radius: 50%;
+    }
+}
