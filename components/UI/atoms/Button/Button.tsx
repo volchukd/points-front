@@ -8,9 +8,9 @@ import classes from './Button.module.scss';
 
 type IProps = {
   text: string;
-  variant?: 'primary' | 'secondary' | 'dp' | 'ds';
+  variant?: 'primary' | 'secondary';
   onClick?: (event: MouseEvent<HTMLButtonElement>) => void;
-  color?: string;
+  color?: 'white' | 'black' | 'gray70' | 'gray30' | 'blue' | 'red';
   disabled?: boolean;
   type: 'button' | 'submit';
 };
@@ -18,7 +18,7 @@ type IProps = {
 export function Button({
   text,
   variant = 'primary',
-  color,
+  color = 'white',
   onClick,
   disabled,
   type = 'button',
