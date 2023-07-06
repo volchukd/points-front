@@ -1,3 +1,4 @@
+import path from 'path';
 import { StorybookConfig } from '@storybook/nextjs';
 
 const config: StorybookConfig = {
@@ -18,6 +19,20 @@ const config: StorybookConfig = {
     autodocs: true,
   },
   staticDirs: ['../public', '../styles'],
+  webpackFinal: (config) => {
+    if (!config.resolve) {
+      throw new Error(
+        'Что-то не так с вебпаком, config resolve is not defined',
+      );
+    }
+
+    config.resolve.alias = {
+      ...config.resolve.alias,
+      '@': path.resolve(__dirname, '../'),
+    };
+
+    return config;
+  },
 };
 
 module.exports = config;
