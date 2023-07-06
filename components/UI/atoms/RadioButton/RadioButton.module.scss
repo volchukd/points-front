@@ -2,10 +2,21 @@
     display: flex;
     align-items: center;
 
-    background-color: aqua;
-    border-radius: 50%;
     &__select {
+        width: 18px;
+        height: 18px;
+
         background: var(--primary-blue);
         border-radius: 50%;
+    }
+
+    &__unselect {
+        width: 18px;
+        height: 18px;
+        visibility: hidden;
+    }
+
+    &__text {
+        padding-left: 12px;
     }
 }

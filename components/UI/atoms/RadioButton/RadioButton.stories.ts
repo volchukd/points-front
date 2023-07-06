@@ -1,4 +1,3 @@
-// eslint-disable-next-line import/no-extraneous-dependencies
 import { StoryObj, Meta } from '@storybook/react';
 
 import { RadioButton } from './RadioButton';
@@ -14,6 +13,6 @@ type Story = StoryObj<typeof RadioButton>;
 
 export const Default: Story = {
   args: {
-    lable: 'Aaaaaaaaaaaa',
+    lable: 'Lable',
   },
 };

@@ -10,8 +10,16 @@ type IProps = {
 export function RadioButton({ selected = true, lable }: IProps) {
   return (
     <div className={classes.radio}>
-      {selected ?? <div className={classes.radio__select} />}
-      <Text>{lable}</Text>
+      {selected ? (
+        <div className={classes.radio__select} id="radio" />
+      ) : (
+        <div className={classes.radio__unselect} id="radio" />
+      )}
+      <div className={classes.radio__text}>
+        <Text as="label" variant="pill" htmlFor="radio">
+          {lable}
+        </Text>
+      </div>
     </div>
   );
 }
