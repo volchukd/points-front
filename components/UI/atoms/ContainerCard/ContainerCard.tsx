@@ -23,10 +23,10 @@ export function ContainerCard({
 
   return (
     <div className={cardClassName}>
-      <Text as="h1" color="var(--background-white)">
+      <Text as="h1" color="white">
         {title}
       </Text>
-      <Text variant="large" color="var(--background-white)">
+      <Text variant="large" color="white">
         {description}
       </Text>
       {children}
