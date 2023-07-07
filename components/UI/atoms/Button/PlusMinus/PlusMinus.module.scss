@@ -1,0 +1,14 @@
+.button {
+    width: 32px;
+    height: 32px;
+
+    border: none;
+}
+
+.plus {
+    background: url('./minus.svg') center no-repeat;
+}
+
+.minus {
+    background: url('./plus.svg') center no-repeat;
+}

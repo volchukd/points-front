@@ -1,0 +1,22 @@
+.button {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    box-sizing: border-box;
+
+    &__input {
+        box-sizing: border-box;
+        width: 48px;
+        padding: 4px;
+
+        border: none;
+        border-radius: 8px;
+
+        text-align: center;
+        font-size: 16px;
+
+        background: var(--user-interface-white);
+        color: var(--user-interface-black);
+    }
+}
