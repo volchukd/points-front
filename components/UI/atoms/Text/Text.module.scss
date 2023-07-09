@@ -5,7 +5,8 @@
 }
 
 .text {
-    color: #1b1b1b;
+    color: var(--txt-black);
+    font-family: var(--font-main);
 }
 
 .pill {
@@ -46,4 +47,43 @@
 
 .h4 {
     @include text(16px, 20px, 500);
+}
+
+.black {
+    color: var(--txt-black);
+}
+
+.white {
+    color: var(--txt-white);
+}
+
+.gray70 {
+    color: var(--txt-gray-70);
+}
+
+.gray30 {
+    color: var(--txt-gray-30);
+}
+
+.gray20 {
+    color: var(--txt-gray-20);
+}
+
+.ligthBlue {
+    color: var(--txt-light-blue);
+}
+
+.blue {
+    color: var(--txt-blue);
+}
+
+.orange {
+    color: var(--txt-orange);
+}
+
+.primaryGradient {
+    background-clip: text;
+    background-image: var(--primary-gradient);
+
+    color: transparent;
 }
