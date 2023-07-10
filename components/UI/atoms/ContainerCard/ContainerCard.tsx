@@ -23,12 +23,14 @@ export function ContainerCard({
 
   return (
     <div className={cardClassName}>
-      <Text as="h1" color="white">
+      <Text as="h1" variant="h1" color="white">
         {title}
       </Text>
-      <Text variant="large" color="white">
-        {description}
-      </Text>
+      {description ? (
+        <Text variant="large" color="white">
+          {description}
+        </Text>
+      ) : null}
       {children}
     </div>
   );

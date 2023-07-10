@@ -34,15 +34,15 @@
 }
 
 .h1 {
-    @include text(28px, 32px, 700);
+    @include text(28px, 32px, 600);
 }
 
 .h2 {
-    @include text(24px, 28px, 700);
+    @include text(24px, 28px, 600);
 }
 
 .h3 {
-    @include text(20px, 24px, 700);
+    @include text(20px, 24px, 600);
 }
 
 .h4 {
