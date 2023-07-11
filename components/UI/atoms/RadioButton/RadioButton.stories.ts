@@ -13,6 +13,7 @@ type Story = StoryObj<typeof RadioButton>;
 
 export const Default: Story = {
   args: {
-    lable: 'Lable',
+    id: 'dsfsdfdfsf',
+    label: 'Lable',
   },
 };
