@@ -1,22 +1,46 @@
 .radio {
     display: flex;
     align-items: center;
+    width: fit-content;
+    padding: 0;
 
-    &__select {
-        width: 18px;
-        height: 18px;
+    border: none;
+
+    background: none;
+
+    &__lable {
+        padding-left: 12px;
+    }
+}
+
+.input[type='radio'] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 28px;
+    height: 28px;
+    margin: 0;
+
+    border-radius: 48px;
+    outline: none;
+
+    background-color: var(--primary-space-blue);
+    appearance: none;
+
+    &:checked {
+        background-color: var(--primary-space-blue);
+    }
+
+    &:checked::after {
+        content: '';
+
+        display: block;
+        width: 65%;
+        height: 65%;
+
+        border-radius: 50%;
 
         background: var(--primary-blue);
-        border-radius: 50%;
-    }
-
-    &__unselect {
-        width: 18px;
-        height: 18px;
-        visibility: hidden;
-    }
-
-    &__text {
-        padding-left: 12px;
     }
 }
