@@ -1,35 +1,31 @@
 .checkbox {
-    input[type='checkbox'] {
-        appearance: none;
-        -webkit-appearance: none;
-        -moz-appearance: none;
+    display: flex;
+    align-items: center;
 
-        width: 32px;
-        height: 32px;
+    &__text {
+        padding-left: 12px;
+    }
+}
 
-        border-radius: 8px;
+.input[type='checkbox'] {
+    display: flex;
+    justify-content: center;
+
+    width: 32px;
+    height: 32px;
+    margin: 0;
+
+    border-radius: 8px;
+    outline: none;
+
+    background-color: var(--user-interface-white);
+    appearance: none;
+
+    &:checked {
         background-color: var(--user-interface-white);
-        outline: none;
+    }
 
-        display: flex;
-        align-items: center;
-        justify-content: center;
-
-        &:checked {
-            background-color: var(--user-interface-white);
-        }
-
-        &:checked::after {
-            content: '';
-            width: 7px;
-            height: 9px;
-
-            border: solid var(--primary-blue);
-            border-radius: 2px;
-            border-width: 0 3px 3px 0;
-
-            transform: rotate(45deg);
-            z-index: 1;
-        }
+    &:checked::after {
+        content: url('./icons.svg');
     }
 }
