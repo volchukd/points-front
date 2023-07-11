@@ -1,3 +1,5 @@
+import React, { MouseEvent } from 'react';
+
 import { Text } from '../Text/Text';
 
 import classes from './InputCheckbox.module.scss';
@@ -5,19 +7,20 @@ import classes from './InputCheckbox.module.scss';
 type IProps = {
   id?: string;
   label?: string;
+  onClick?: (event: MouseEvent<HTMLButtonElement>) => void;
 };
 
-export function InputChecbox({ id, label }: IProps) {
+export function InputChecbox({ id, label, onClick }: IProps) {
   return (
-    <div className={classes.checkbox}>
+    <button className={classes.checkbox} onClick={onClick}>
       <input type="checkbox" id={id} className={classes.input} />
       {label ? (
-        <div className={classes.checkbox__text}>
+        <div className={classes.checkbox__lable}>
           <Text as="label" variant="pill" htmlFor={id}>
             {label}
           </Text>
         </div>
       ) : null}
-    </div>
+    </button>
   );
 }

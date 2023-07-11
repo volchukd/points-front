@@ -1,8 +1,14 @@
 .checkbox {
     display: flex;
     align-items: center;
+    width: fit-content;
+    padding: 0;
 
-    &__text {
+    border: none;
+
+    background: none;
+
+    &__lable {
         padding-left: 12px;
     }
 }
@@ -18,11 +24,11 @@
     border-radius: 8px;
     outline: none;
 
-    background-color: var(--user-interface-white);
+    background-color: var(--primary-space-blue);
     appearance: none;
 
     &:checked {
-        background-color: var(--user-interface-white);
+        background-color: var(--primary-space-blue);
     }
 
     &:checked::after {
