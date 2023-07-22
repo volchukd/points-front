@@ -4,4 +4,5 @@ export type Status =
   | 'finished'
   | 'inProcess'
   | 'rejected'
+  | 'notice'
   | 'inProcessWithSpecificDate';

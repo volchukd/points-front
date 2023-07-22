@@ -1,5 +1,6 @@
 import { CrossSvg } from './CrossSvg';
 import { LoadSvg } from './LoadSvg';
+import { NoticeSvg } from './NoticeSvg';
 import { TickSvg } from './TickSvg';
 import { TimeSvg } from './TimeSvg';
 
@@ -9,6 +10,7 @@ export function getIconByStatus(status: Status) {
   const statusIcons: Partial<Record<Status, () => React.ReactNode>> = {
     rejected: CrossSvg,
     inProcessWithSpecificDate: LoadSvg,
+    notice: NoticeSvg,
     finished: TickSvg,
     inProcess: TimeSvg,
   };
