@@ -4,31 +4,13 @@ import cx from 'clsx';
 
 import type { Color } from '@/common/types';
 
+import type { TextVariant, TextElement } from './types';
+
 import classes from './Text.module.scss';
 
-type TextElement =
-  | 'p'
-  | 'span'
-  | 'a'
-  | 'h1'
-  | 'h2'
-  | 'h3'
-  | 'h4'
-  | 'div'
-  | 'label';
-
-type IProps<E extends TextElement = 'span'> = {
-  variant?:
-    | 'pill'
-    | 'menu'
-    | 'button'
-    | 'small'
-    | 'middle'
-    | 'large'
-    | 'h1'
-    | 'h2'
-    | 'h3'
-    | 'h4';
+interface IProps<E extends TextElement = 'span'> {
+  children: React.ReactNode;
+  variant?: TextVariant;
   as?: E;
   className?: string;
   maxLines?: number;
@@ -44,16 +26,15 @@ type IProps<E extends TextElement = 'span'> = {
     | 'orange'
     | 'primaryGradient'
   >;
-  children: React.ReactNode;
-};
+}
 
 type TextProps<E extends TextElement> = IProps<E> &
   Omit<ComponentProps<E>, keyof IProps<E>>;
 
 export function Text<E extends TextElement = 'span'>({
   variant = 'pill',
-  as = 'span' as E,
   color = 'black',
+  as,
   children,
   className,
   maxLines,
@@ -66,19 +47,15 @@ export function Text<E extends TextElement = 'span'>({
     className,
   );
 
-  const TagName = as || 'span';
-
-  const inlineStyle = maxLines
-    ? {
-        WebkitLineClamp: maxLines,
-        WebkitBoxOrient: 'vertical',
-        display: '-webkit-box',
-        overflow: 'hidden',
-      }
-    : {};
+  const inlineStyle = maxLines && {
+    WebkitLineClamp: maxLines,
+    WebkitBoxOrient: 'vertical',
+    display: '-webkit-box',
+    overflow: 'hidden',
+  };
 
   return React.createElement(
-    TagName,
+    as ?? 'span',
     {
       ...props,
       style: inlineStyle,

@@ -82,7 +82,7 @@
 }
 
 .primaryGradient {
-    background-clip: text;
+    -webkit-background-clip: text;
     background-image: var(--primary-gradient);
 
     color: transparent;
