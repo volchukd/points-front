@@ -34,6 +34,10 @@
     @include svg-color(var(--user-interface-gray-30));
 }
 
+.gray20 {
+    @include svg-color(var(--user-interface-gray-20));
+}
+
 .blue {
     @include svg-color(var(--primary-blue));
 }

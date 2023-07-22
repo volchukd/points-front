@@ -1,3 +1,5 @@
+import type { Color } from '@/common/types';
+
 export type TextElement =
   | 'p'
   | 'span'
@@ -20,3 +22,16 @@ export type TextVariant =
   | 'h2'
   | 'h3'
   | 'h4';
+
+export type TextColor = Extract<
+  Color,
+  | 'black'
+  | 'white'
+  | 'gray70'
+  | 'gray30'
+  | 'gray20'
+  | 'ligthBlue'
+  | 'blue'
+  | 'orange'
+  | 'primaryGradient'
+>;

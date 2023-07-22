@@ -2,9 +2,7 @@ import React, { ComponentProps } from 'react';
 
 import cx from 'clsx';
 
-import type { Color } from '@/common/types';
-
-import type { TextVariant, TextElement } from './types';
+import type { TextVariant, TextElement, TextColor } from './types';
 
 import classes from './Text.module.scss';
 
@@ -14,18 +12,7 @@ interface IProps<E extends TextElement = 'span'> {
   as?: E;
   className?: string;
   maxLines?: number;
-  color?: Extract<
-    Color,
-    | 'black'
-    | 'white'
-    | 'gray70'
-    | 'gray30'
-    | 'gray20'
-    | 'ligthBlue'
-    | 'blue'
-    | 'orange'
-    | 'primaryGradient'
-  >;
+  color?: TextColor;
 }
 
 type TextProps<E extends TextElement> = IProps<E> &

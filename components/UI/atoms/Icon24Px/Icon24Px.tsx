@@ -1,23 +1,14 @@
 import cx from 'clsx';
 
-import type { Color } from '@/common/types';
-
 import { icons, gradients } from './assets';
+
+import type { Icon24PxColor, Icon24PxName } from './types';
 
 import classes from './Icon24Px.module.scss';
 
 interface IProps {
-  name: keyof typeof icons;
-  color?: Extract<
-    Color,
-    | 'black'
-    | 'gray90'
-    | 'gray70'
-    | 'gray30'
-    | 'blue'
-    | 'red'
-    | 'primaryGradient'
-  >;
+  name: Icon24PxName;
+  color?: Icon24PxColor;
 }
 
 export function Icon24Px({ name, color = 'gray90' }: IProps) {

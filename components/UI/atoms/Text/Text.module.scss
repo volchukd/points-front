@@ -10,15 +10,15 @@
 }
 
 .pill {
-    @include text(12px, 14px, 400);
+    @include text(16px, 24px, 400);
 }
 
 .menu {
-    @include text(14px, 16px, 500);
+    @include text(10px, 12px, 500);
 }
 
 .button {
-    @include text(16px, 20px, 500);
+    @include text(20px, 28px, 500);
 }
 
 .small {
