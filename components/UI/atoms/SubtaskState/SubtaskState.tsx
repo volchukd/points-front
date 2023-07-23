@@ -2,12 +2,13 @@ import React from 'react';
 
 import cx from 'clsx';
 
-import { states } from '@/components/UI/atoms/SubtaskState/Assets';
+import { TSubTaskStates } from '@/common/types';
+import { subTaskStates } from '@/components/UI/atoms/SubtaskState/Assets';
 
 import classes from './SubtaskState.module.scss';
 
 interface IProps {
-  type: keyof typeof states;
+  type: TSubTaskStates;
   amountOfDoneTasks?: string;
   amountOfTasksToDo?: string;
 }
@@ -17,7 +18,7 @@ export function SubtaskState({
   amountOfTasksToDo,
   amountOfDoneTasks,
 }: IProps) {
-  const state = states[type]({
+  const state = subTaskStates[type]({
     amountOfTasksToDo,
     amountOfDoneTasks,
   });

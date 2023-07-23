@@ -1,5 +1,7 @@
 import React from 'react';
 
+import { subTaskStates } from '@/components/UI/atoms/SubtaskState/Assets';
+
 export enum EInfoTypesEnum {
   TEXT = 'TEXT',
   INPUT = 'INPUT',
@@ -7,7 +9,7 @@ export enum EInfoTypesEnum {
   PHOTOUPLOAD = 'PHOTOUPLOAD',
 }
 
-export interface IRresponseInfo {
+export interface IResponseInfo {
   id: number;
   type: keyof typeof EInfoTypesEnum;
   value: Record<string, string>;
@@ -35,6 +37,8 @@ export interface ISubquestGroup {
 }
 
 export type TInputOnChangeEvent = React.ChangeEvent<HTMLInputElement>;
+
+export type TSubTaskStates = keyof typeof subTaskStates;
 
 export type Color =
   | 'white'
