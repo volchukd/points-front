@@ -42,11 +42,9 @@
     --txt-orange: #ffb35f;
     --txt-blue: #4763f1;
 
-    /* Buttons */
-    --blue-button-active: #3851d2; /* hover blue */
-    --blue-button-disable: #c4cdfa;
-    --white-button-active: #3851d2; /* hover blue */
-    --white-button-disable: #c4cdfa;
+    /* Button non-standard colors */
+    --primary-button-active: #3851d2;
+    --primary-button-active-txt: #d7dcf6;
 
     /* LEGACY */
     --white-005: #fefeff; /* white */

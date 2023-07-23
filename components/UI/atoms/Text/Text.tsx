@@ -20,20 +20,13 @@ type TextProps<E extends TextElement> = IProps<E> &
 
 export function Text<E extends TextElement = 'span'>({
   variant = 'pill',
-  color = 'black',
+  color = 'inherit',
   as,
   children,
   className,
   maxLines,
   ...props
 }: TextProps<E>) {
-  const textClasses = cx(
-    classes.text,
-    classes[variant],
-    classes[color],
-    className,
-  );
-
   const inlineStyle = maxLines && {
     WebkitLineClamp: maxLines,
     WebkitBoxOrient: 'vertical',
@@ -46,7 +39,7 @@ export function Text<E extends TextElement = 'span'>({
     {
       ...props,
       style: inlineStyle,
-      className: cx(textClasses, classes[color], className),
+      className: cx(classes.text, classes[variant], classes[color], className),
     },
     children,
   );

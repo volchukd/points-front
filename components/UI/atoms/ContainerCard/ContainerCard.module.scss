@@ -1,9 +1,8 @@
 .card {
     display: flex;
-    flex-direction: column;
-    gap: 16px;
 
     box-sizing: border-box;
+    flex-direction: column;
 
     width: 100%;
     padding: 24px;
@@ -11,6 +10,7 @@
     border-radius: var(--radius-lg);
 
     background: var(--primary-blue);
+    gap: var(--spacing-lg);
 }
 
 .indented {

@@ -2,7 +2,7 @@ import React from 'react';
 
 import { StoryObj, Meta } from '@storybook/react';
 
-import { Button } from '../Button/Button';
+import { Button } from '../Button';
 
 import { ContainerCard } from './ContainerCard';
 
@@ -19,8 +19,6 @@ export const Default: Story = {
   args: {
     title: 'Выберите страну для переезда',
     description: 'Расскажем по пунктам, как безопасно переехать в новое место',
-    children: (
-      <Button text="Начать" type="button" variant="secondary" color="black" />
-    ),
+    children: <Button text="Начать" variant="secondary" />,
   },
 };

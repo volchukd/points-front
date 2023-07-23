@@ -25,6 +25,7 @@ export type TextVariant =
 
 export type TextColor = Extract<
   Color,
+  | 'inherit'
   | 'black'
   | 'white'
   | 'gray70'

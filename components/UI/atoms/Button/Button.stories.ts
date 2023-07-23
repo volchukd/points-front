@@ -3,7 +3,7 @@ import { StoryObj, Meta } from '@storybook/react';
 import { Button } from './Button';
 
 const meta: Meta<typeof Button> = {
-  title: 'Atoms/Buttons',
+  title: 'Atoms/Button',
   component: Button,
 };
 
