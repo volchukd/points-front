@@ -40,6 +40,14 @@ export type TInputOnChangeEvent = React.ChangeEvent<HTMLInputElement>;
 
 export type TSubTaskStates = keyof typeof subTaskStates;
 
+export type TStatusIconStatus =
+  | 'available'
+  | 'notAvailable'
+  | 'finished'
+  | 'inProcess'
+  | 'rejected'
+  | 'inProcessWithSpecificDate';
+
 export type Color =
   | 'white'
   | 'black'
