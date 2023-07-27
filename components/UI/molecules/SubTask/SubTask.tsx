@@ -22,11 +22,13 @@ interface IProps {
 export function SubTask({ title, subTaskStateProps, buttonOnClick }: IProps) {
   return (
     <div className={classes.subtask}>
-      <SubtaskState {...subTaskStateProps} />
+      <div className={classes.subtask__content}>
+        <SubtaskState {...subTaskStateProps} />
 
-      <Text as="h2" variant="large">
-        {title}
-      </Text>
+        <Text as="h2" variant="large">
+          {title}
+        </Text>
+      </div>
 
       <button
         type="button"
