@@ -4,6 +4,7 @@ import { icons } from './assets';
 
 export type Icon24PxColor = Extract<
   Color,
+  | 'inherit'
   | 'black'
   | 'gray90'
   | 'gray70'

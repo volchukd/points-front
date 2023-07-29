@@ -18,6 +18,10 @@
     }
 }
 
+.inherit {
+    @include svg-color(currentColor);
+}
+
 .black {
     @include svg-color(var(--user-interface-black));
 }
