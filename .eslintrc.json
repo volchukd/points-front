@@ -35,6 +35,8 @@
     "import/prefer-default-export": "off",
     "@typescript-eslint/explicit-function-return-type": "off",
     "@typescript-eslint/explicit-module-boundary-types": "off",
+    // правило, конечно правильное, но часто input лежит во вложенном компоненте + итак все это знают
+    "jsx-a11y/label-has-associated-control": "off",
 
     // Включенные правила
     "no-restricted-syntax": ["error", "ForInStatement", "LabeledStatement", "WithStatement"],
@@ -49,11 +51,6 @@
     // Исключения
     "@typescript-eslint/no-use-before-define": ["error", {
       "functions": false
-    }],
-    "jsx-a11y/label-has-associated-control": ["error", {
-      "required": {
-        "some": ["nesting", "id"]
-      }
     }],
     "import/no-extraneous-dependencies":[
       "error",
