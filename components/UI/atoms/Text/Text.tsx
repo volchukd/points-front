@@ -20,7 +20,7 @@ type TextProps<E extends TextElement> = IProps<E> &
 
 export function Text<E extends TextElement = 'span'>({
   variant = 'pill',
-  color = 'inherit',
+  color = 'black',
   as,
   children,
   className,
