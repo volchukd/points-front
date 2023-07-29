@@ -1,26 +1,29 @@
-import React, { MouseEvent } from 'react';
-
-import { Text } from '../Text/Text';
-
 import classes from './RadioButton.module.scss';
 
 type IProps = {
-  id?: string;
-  label?: string;
-  onClick?: (event: MouseEvent<HTMLButtonElement>) => void;
+  name: string;
+  value: string;
+  onChange: (value: string) => void;
+  disabled?: boolean;
+  required?: boolean;
 };
 
-export function RadioButton({ id, label, onClick }: IProps) {
+export function RadioButton({
+  name,
+  value,
+  onChange,
+  disabled,
+  required,
+}: IProps) {
   return (
-    <button className={classes.radio} onClick={onClick}>
-      <input type="radio" id={id} className={classes.input} />
-      {label ? (
-        <div className={classes.radio__lable}>
-          <Text as="label" variant="pill" htmlFor={id}>
-            {label}
-          </Text>
-        </div>
-      ) : null}
-    </button>
+    <input
+      className={classes.input}
+      type="radio"
+      name={name}
+      value={value}
+      onChange={(e) => onChange(e.target.value)}
+      disabled={disabled}
+      required={required}
+    />
   );
 }

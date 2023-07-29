@@ -3,7 +3,7 @@ import { StoryObj, Meta } from '@storybook/react';
 import { RadioButton } from './RadioButton';
 
 const meta: Meta<typeof RadioButton> = {
-  title: 'Atoms/RadioButton',
+  title: 'Atoms/Inputs/RadioButton',
   component: RadioButton,
 };
 
@@ -11,9 +11,4 @@ export default meta;
 
 type Story = StoryObj<typeof RadioButton>;
 
-export const Default: Story = {
-  args: {
-    id: 'dsfsdfdfsf',
-    label: 'Lable',
-  },
-};
+export const Default: Story = {};
