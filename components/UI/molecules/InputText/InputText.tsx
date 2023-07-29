@@ -60,7 +60,7 @@ export function InputText({
         />
       </label>
 
-      {hasError && <Notification text={errorMessage} />}
+      {hasError && <Notification text={errorMessage} iconColor="red" />}
     </div>
   );
 }
