@@ -52,7 +52,7 @@ table {
     border-collapse: collapse;
 }
 
-button {
+button, input {
     padding: 0;
 
     border: none;
