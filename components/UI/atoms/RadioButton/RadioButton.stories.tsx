@@ -5,6 +5,9 @@ import { RadioButton } from './RadioButton';
 const meta: Meta<typeof RadioButton> = {
   title: 'Atoms/Inputs/RadioButton',
   component: RadioButton,
+  parameters: {
+    backgrounds: { default: 'white' },
+  },
 };
 
 export default meta;
