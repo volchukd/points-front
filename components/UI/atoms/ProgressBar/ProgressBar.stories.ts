@@ -3,7 +3,7 @@ import { Meta, StoryObj } from '@storybook/react';
 import { ProgressBar } from './ProgressBar';
 
 const meta: Meta<typeof ProgressBar> = {
-  title: 'Atoms/Other/ProgressBar',
+  title: 'Atoms/Data display/ProgressBar',
   component: ProgressBar,
 };
 

@@ -8,8 +8,8 @@ export function MenuLayout({ children }: IProps) {
   return (
     <nav className={classes.menuLayout}>
       <ul className={classes.menuLayout__list}>
-        {children.map((child) => (
-          <li>{child}</li>
+        {children.map((child, i) => (
+          <li key={i}>{child}</li> // eslint-disable-line
         ))}
       </ul>
     </nav>

@@ -3,7 +3,7 @@ import { Meta, StoryObj } from '@storybook/react';
 import { StoryCard } from './StoryCard';
 
 const meta: Meta<typeof StoryCard> = {
-  title: 'Atoms/Other/StoryCard',
+  title: 'Organisms/StoryCard',
   component: StoryCard,
 };
 

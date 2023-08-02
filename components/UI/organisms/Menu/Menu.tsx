@@ -14,7 +14,7 @@ export function Menu() {
   return (
     <MenuLayout>
       {links.map((link) => (
-        <Link href={link.href}>
+        <Link key={link.label} href={link.href}>
           <Icon24PxWithLabel
             iconName={link.iconName}
             label={link.label}

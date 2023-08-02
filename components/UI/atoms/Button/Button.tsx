@@ -34,7 +34,9 @@ export function Button({
       disabled={disabled}
       {...IProps}
     >
-      <Text variant="button">{text}</Text>
+      <Text variant="button" color="inherit">
+        {text}
+      </Text>
     </button>
   );
 }

@@ -7,7 +7,7 @@ import { Button } from '../Button';
 import { ContainerCard } from './ContainerCard';
 
 const meta: Meta<typeof ContainerCard> = {
-  title: 'Atoms/ContainerCard',
+  title: 'Atoms/Data display/ContainerCard',
   component: ContainerCard,
 };
 

@@ -3,7 +3,7 @@ import { Meta, StoryObj } from '@storybook/react';
 import { UnviewedIndicator } from './UnviewedIndicator';
 
 const meta: Meta<typeof UnviewedIndicator> = {
-  title: 'Atoms/Other/UnviewedIndicator',
+  title: 'Atoms/Data display/UnviewedIndicator',
   component: UnviewedIndicator,
 };
 
