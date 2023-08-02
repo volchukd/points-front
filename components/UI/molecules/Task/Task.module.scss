@@ -1,0 +1,39 @@
+.task {
+    display: flex;
+    flex-direction: column;
+
+    padding: 16px 8px 16px 16px;
+
+    border-radius: var(--radius-lg);
+
+    background-color: var(--background-white);
+}
+
+.task_notAvailable {
+    pointer-events: none;
+}
+
+.task__content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.task__info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.task__button {
+    margin: 0;
+    padding: 0;
+
+    border: none;
+    outline: none;
+
+    background-color: transparent;
+}
+
+.task__specificDate {
+    padding-top: 8px;
+}

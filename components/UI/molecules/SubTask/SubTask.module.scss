@@ -1,0 +1,29 @@
+.subtask {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 4px 8px 4px 4px;
+
+    border-radius: var(--radius-lg);
+
+    background-color: var(--background-white);
+}
+
+.subtask__content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.subtask__button {
+    margin: 0;
+    padding: 0;
+
+    border: none;
+    outline: none;
+
+    background-color: transparent;
+
+    cursor: pointer;
+}
