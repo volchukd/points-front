@@ -1,7 +1,8 @@
 import React from 'react';
 
-import classes from './AddDocument.module.scss';
 import AddDoc from './addDoc.svg';
+
+import classes from './AddDocument.module.scss';
 
 interface Props {
   name: string;

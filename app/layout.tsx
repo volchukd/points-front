@@ -1,7 +1,6 @@
 import React from 'react';
-import classNames from 'classnames';
 
-import { Menu } from '@/components/UI.old/section/Menu';
+import cx from 'clsx';
 
 import '@/styles/global.css';
 import { Inter, Roboto } from '@/styles/fonts';
@@ -10,17 +9,14 @@ export const metadata = {
   title: 'Points',
 };
 
-interface Props {
+interface IProps {
   children: React.ReactNode;
 }
 
-export default function RootLayout({ children }: Props) {
+export default function RootLayout({ children }: IProps) {
   return (
-    <html lang="ru" className={classNames(Inter.variable, Roboto.variable)}>
-      <body>
-        {children}
-        <Menu />
-      </body>
+    <html lang="ru" className={cx(Inter.variable, Roboto.variable)}>
+      <body>{children}</body>
     </html>
   );
 }

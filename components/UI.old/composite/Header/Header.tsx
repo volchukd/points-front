@@ -1,9 +1,9 @@
-import React from 'react';
-import classNames from 'classnames';
-
-import classes from './Header.module.scss';
+import cn from 'classnames';
 
 import Arrow from './arrow.svg';
+
+import classes from './Header.module.scss';
+import React from 'react';
 
 interface Props {
   text: string | React.ReactNode;
@@ -13,7 +13,7 @@ interface Props {
 
 export function Header({ text, onBack, className }: Props) {
   return (
-    <div className={classNames(classes.header, className)}>
+    <div className={cn(classes.header, className)}>
       <button type="button" className={classes.header__back} onClick={onBack}>
         {onBack ? <Arrow /> : null}
       </button>

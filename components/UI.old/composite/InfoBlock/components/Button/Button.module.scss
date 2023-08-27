@@ -32,13 +32,13 @@
     }
 
     &_primary {
-        background-color: var(--blue-100);
+        background-color: var(--primary-blue);
     }
 
     &_outlinePrimary {
-        border: 2px solid var(--blue-100);
+        border: 2px solid var(--primary-blue);
 
-        color: var(--blue-100);
+        color: var(--primary-blue);
     }
 
     &_outlinePrimary.actionButton_sm {
@@ -50,7 +50,7 @@
     }
 
     &:disabled.Button_primary {
-        background-color: var(--gray-20);
+        background-color: var(--user-interface-gray-20);
     }
 
     &:disabled.Button_outlinePrimary {

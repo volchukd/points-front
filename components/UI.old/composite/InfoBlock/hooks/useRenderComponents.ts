@@ -1,6 +1,6 @@
-import { Textarea, Button, Text } from '../components';
-// import Input from '../components/Input';
 import { InfoTypesEnum } from '../InfoBlock.types';
+import { Textarea, Button, Text } from '../components';
+import { Input } from '../components/Input';
 
 export const useRenderComponents = (
   type: keyof typeof InfoTypesEnum,

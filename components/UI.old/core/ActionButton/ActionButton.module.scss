@@ -33,13 +33,13 @@
 }
 
 .primary {
-    background-color: var(--blue-100);
+    background-color: var(--primary-blue);
 }
 
 .outlinePrimary {
-    border: 2px solid var(--blue-100);
+    border: 2px solid var(--primary-blue);
 
-    color: var(--blue-100);
+    color: var(--primary-blue);
 
     &.sm {
         padding: 9px 16px;
@@ -63,13 +63,11 @@
     font-weight: 400;
 }
 
-.actionButton {
-    &:disabled.primary {
-        background-color: var(--gray-20);
-    }
+.actionButton:disabled.primary {
+    background-color: var(--user-interface-gray-20);
+}
 
-    &:disabled.outlinePrimary {
-        opacity: 0.8;
-        filter: grayscale(0.8);
-    }
+.actionButton:disabled.outlinePrimary {
+    opacity: 0.8;
+    filter: grayscale(0.8);
 }

@@ -1,33 +1,70 @@
-export enum InfoTypesEnum {
+import React from 'react';
+
+import { subTaskStates } from '@/components/UI/atoms/SubtaskState/Assets';
+
+export enum EInfoTypesEnum {
   TEXT = 'TEXT',
   INPUT = 'INPUT',
   TEXTAREA = 'TEXTAREA',
   PHOTOUPLOAD = 'PHOTOUPLOAD',
 }
 
-export interface IRresponseInfo {
+export interface IResponseInfo {
   id: number;
-  type: keyof typeof InfoTypesEnum;
+  type: keyof typeof EInfoTypesEnum;
   value: Record<string, string>;
 }
 
-export interface Task {
+export interface ITask {
   id: string;
   description: string;
   done?: boolean;
 }
 
-export interface Subquest {
+export interface ISubquest {
   id: string;
   description: string;
-  tasks?: Task[];
+  tasks?: ITask[];
   progress?: number;
   done?: boolean;
 }
 
-export interface SubquestGroup {
+export interface ISubquestGroup {
   id: string;
   title: string;
-  subquests: Subquest[];
+  subquests: ISubquest[];
   done?: boolean;
 }
+
+export type TInputOnChangeEvent = React.ChangeEvent<HTMLInputElement>;
+
+export type TSubTaskStates = keyof typeof subTaskStates;
+
+export type TStatusIconStatus =
+  | 'available'
+  | 'notAvailable'
+  | 'finished'
+  | 'inProcess'
+  | 'rejected'
+  | 'inProcessWithSpecificDate';
+
+export type Color =
+  | 'inherit'
+  | 'white'
+  | 'black'
+  | 'gray90'
+  | 'gray70'
+  | 'gray30'
+  | 'gray20'
+  | 'blue'
+  | 'blue30'
+  | 'darkBlue'
+  | 'darkBlue60'
+  | 'darkBlue40'
+  | 'spaceBlue'
+  | 'lightBlue'
+  | 'red'
+  | 'pink'
+  | 'purple'
+  | 'orange'
+  | 'primaryGradient';

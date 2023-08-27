@@ -1,4 +1,5 @@
 import Image from 'next/image';
+
 // import { useNavigate } from 'react-router-dom';
 import { Tag } from '../Tag';
 

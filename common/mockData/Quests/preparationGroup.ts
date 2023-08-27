@@ -1,6 +1,6 @@
-import { SubquestGroup } from '../../types';
+import { ISubquestGroup } from '../../types';
 
-export const preparation: SubquestGroup = {
+export const preparation: ISubquestGroup = {
   id: 'a78fds9',
   title: 'Подготовка',
   subquests: [

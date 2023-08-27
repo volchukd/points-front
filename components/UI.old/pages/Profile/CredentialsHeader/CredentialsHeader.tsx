@@ -1,8 +1,8 @@
 import React from 'react';
 
-import classes from './CredentialsHeader.module.scss';
-
 import Foto from '../foto.svg';
+
+import classes from './CredentialsHeader.module.scss';
 
 export function CredentialsHeader() {
   return (

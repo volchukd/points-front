@@ -1,0 +1,1 @@
+export { InputChecbox } from './InputCheckbox';

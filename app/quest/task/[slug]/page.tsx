@@ -1,11 +1,11 @@
 import { TaskPage } from '@/components/UI.old/pages/Quest';
 
-interface Props {
+interface IProps {
   params: {
     slug: string;
   };
 }
 
-export default function SubQuest({ params }: Props) {
+export default function SubQuest({ params }: IProps) {
   return <TaskPage id={params.slug} />;
 }

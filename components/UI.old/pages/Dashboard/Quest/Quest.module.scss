@@ -10,33 +10,33 @@
     background-color: var(--white-005);
 
     font-family: RaleWay, serif;
+}
 
-    &__header {
-        margin-bottom: 10px;
+.quest__header {
+    margin-bottom: 10px;
 
-        font-size: 20px;
-        font-weight: 700;
-        letter-spacing: 1px;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.quest__headerItem {
+    &_dark {
+        color: var(--txt-color);
     }
 
-    &__headerItem {
-        &_dark {
-            color: var(--txt-color);
-        }
-
-        &_blue {
-            color: var(--blue-100);
-        }
+    &_blue {
+        color: var(--primary-blue);
     }
+}
 
-    &__description {
-        display: -webkit-box;
-        margin-bottom: 30px;
-        overflow: hidden;
+.quest__description {
+    display: -webkit-box;
+    margin-bottom: 30px;
+    overflow: hidden;
 
-        font-size: 18px;
-        line-height: 120%;
-        -webkit-line-clamp: 6;
-        -webkit-box-orient: vertical;
-    }
+    font-size: 18px;
+    line-height: 120%;
+    -webkit-line-clamp: 6;
+    -webkit-box-orient: vertical;
 }

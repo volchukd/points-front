@@ -1,0 +1,15 @@
+.subtaskState {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 63px;
+    height: 62px;
+
+    border-radius: 16px;
+
+    background-color: var(--background-space-blue);
+}
+
+.subtaskState_blue {
+    background-color: var(--primary-blue);
+}
