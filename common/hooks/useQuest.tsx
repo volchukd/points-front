@@ -3,6 +3,12 @@ import { useState } from 'react';
 import { quest } from '../mockData/Quests';
 
 export function useQuest() {
+  if (!localStorage) {
+    return {
+      questData: [],
+      saveCompletedTask: () => {},
+    };
+  }
   // пройтись по мокам и расставлять true или false из
   // локалсторадж(вытаскивать данные и проходиться по ним)
 

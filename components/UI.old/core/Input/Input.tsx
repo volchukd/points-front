@@ -30,7 +30,9 @@ export function Input({
   return (
     <textarea
       name={name}
-      className={cn(classes.input, { [classes.input__singleline]: !multiline })}
+      className={cn(classes.input, {
+        [classes.input__singleline]: !multiline,
+      })}
       placeholder={placeholder}
       value={value}
       onChange={onChange}

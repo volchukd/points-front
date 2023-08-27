@@ -48,7 +48,7 @@ export function Dashboard() {
         <Slider elements={stories} />
       </div>
       <div className={classes.dashboard__quest}>
-        {countryId ? (
+        {/* {countryId ? (
           <Quest
             title={countryName ?? defaultQuestData.title}
             content={countryId && <CurrentSubquests />}
@@ -59,7 +59,7 @@ export function Dashboard() {
             description={defaultQuestData.description}
             action={defaultQuestData.action}
           />
-        )}
+        )} */}
       </div>
       <div className={classes.dashboard__actual}>
         <Actual data={mediaCardsCountries} />
@@ -75,7 +75,7 @@ function CurrentSubquests() {
   const router = useRouter();
   const { questData } = useQuest();
 
-  const group = questData.find((item) => !item.done);
+  const group = questData.find((item) => !item?.done);
   const subquests = group?.subquests.slice(0, 2);
 
   const subquestsCards = subquests?.map((subquest) => {

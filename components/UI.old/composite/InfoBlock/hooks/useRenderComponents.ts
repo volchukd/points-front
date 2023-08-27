@@ -9,17 +9,17 @@ export const useRenderComponents = (
   const typeComparison = {
     [InfoTypesEnum.TEXT]: Text,
     [InfoTypesEnum.TEXTAREA]: Textarea,
-    [InfoTypesEnum.INPUT]: Input,
+    // [InfoTypesEnum.INPUT]: Input,
     [InfoTypesEnum.BUTTON]: Button,
-    [InfoTypesEnum.PHOTOUPLOAD]: Input.FileUpload,
+    // [InfoTypesEnum.PHOTOUPLOAD]: Input.FileUpload,
   };
 
   const getValue = {
     [InfoTypesEnum.TEXT]: { value: value?.html },
     [InfoTypesEnum.TEXTAREA]: { value },
-    [InfoTypesEnum.INPUT]: { ...value },
+    // [InfoTypesEnum.INPUT]: { ...value },
     [InfoTypesEnum.BUTTON]: { value },
-    [InfoTypesEnum.PHOTOUPLOAD]: { value },
+    // [InfoTypesEnum.PHOTOUPLOAD]: { value },
   };
 
   return {
