@@ -31,6 +31,7 @@
     "radash": "^10.8.1",
     "react": "18.2.0",
     "react-dom": "18.2.0",
+    "react-hook-form": "^7.45.4",
     "sass": "^1.62.1",
     "typescript": "^5.1.3"
   },

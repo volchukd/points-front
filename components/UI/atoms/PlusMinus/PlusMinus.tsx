@@ -34,6 +34,7 @@ export function PlusMinus({
   return (
     <div className={classes.counter}>
       <button
+        type="button"
         className={classes.counter__button}
         onClick={dec}
         disabled={min ? value <= min : false}
@@ -56,6 +57,7 @@ export function PlusMinus({
       </div>
 
       <button
+        type="button"
         className={classes.counter__button}
         onClick={inc}
         disabled={max ? value >= max : false}
