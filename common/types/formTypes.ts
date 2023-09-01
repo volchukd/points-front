@@ -16,15 +16,50 @@ export enum EFieldType {
   textarea = 'textarea',
 }
 
+export type TEFieldTypeKey = keyof typeof EFieldType;
+
+interface IDefaultFormFieldParams {
+  id: string;
+  label: string;
+  name: string;
+  checked?: boolean;
+  min?: number;
+  max?: number;
+  stringValue?: string;
+  numberValue?: number;
+}
+
+export interface ICounterParams extends IDefaultFormFieldParams {
+  min?: number;
+  max?: number;
+  value?: number;
+}
+
+export interface IInputParams extends IDefaultFormFieldParams {
+  value?: string;
+}
+
+export interface IRadioParams extends IDefaultFormFieldParams {
+  value?: boolean;
+}
+
+export interface ICheckboxParams {
+  value?: string;
+}
+
+// TODO: ?добавить параметры конкретного варианта ответа
+
 export interface IFormField {
+  id: string;
   label: string;
   name: string;
   type: EFieldType;
+  params: IDefaultFormFieldParams;
 
   required?: boolean;
   disabled?: boolean;
   notification?: string;
-  childrenFields?: IFormField[],
+  childrenFields?: IFormField[];
 }
 
 export interface IFormQuestion {
@@ -32,28 +67,4 @@ export interface IFormQuestion {
   title: string;
 
   answers: IFormField[];
-}
-
-interface DefaultFormFieldParams {
-  id: string;
-  label: string;
-  name: string;
-}
-
-export interface ICounterParams extends DefaultFormFieldParams {
-  min?: number;
-  max?: number;
-  value?: number;
-}
-
-export interface IInputParams extends DefaultFormFieldParams {
-  value?: string;
-}
-
-export interface IRadioParams extends DefaultFormFieldParams {
-  value?: boolean;
-}
-
-export interface ICheckboxParams {
-  value?: string;
 }
