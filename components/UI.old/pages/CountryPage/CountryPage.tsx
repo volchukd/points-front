@@ -72,8 +72,8 @@ export function CountryPage({ slug }: Props) {
           variant={ActionButtonVariants.primary}
           className={classes.country__btn}
           onClick={() => {
-            if (slug && localStorage) {
-              localStorage.setItem('countryName', slug);
+            if (slug) {
+              // localStorage.setItem('countryName', slug);
               router.push('/quest');
             }
           }}

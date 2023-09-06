@@ -12,7 +12,9 @@ interface StoriesProps {
 export function Stories({ img, isActive }: StoriesProps) {
   return (
     <div
-      className={cn(classes.stories, { [classes.stories__viewed]: !isActive })}
+      className={cn(classes.stories, {
+        [classes.stories__viewed]: !isActive,
+      })}
     >
       <div className={classes.stories__item}>
         <Image src={img} alt="Stories" width={88} height={88} />

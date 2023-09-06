@@ -55,6 +55,6 @@ export function CredentialsPage() {
 }
 
 function clearStorage() {
-  localStorage.clear();
+  // localStorage.clear();
   alert('localStorage очищен');
 }

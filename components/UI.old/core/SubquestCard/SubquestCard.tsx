@@ -1,5 +1,4 @@
 import cn from 'classnames';
-import React from 'react';
 
 import Lamp from './lamp.svg';
 import Lock from './lock.svg';

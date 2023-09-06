@@ -1,9 +1,9 @@
 import cn from 'classnames';
-import React from 'react';
 
 import Arrow from './arrow.svg';
 
 import classes from './Header.module.scss';
+import React from 'react';
 
 interface Props {
   text: string | React.ReactNode;

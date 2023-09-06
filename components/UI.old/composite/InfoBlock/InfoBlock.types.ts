@@ -1,8 +1,8 @@
 export enum InfoTypesEnum {
   TEXT = 'TEXT',
-  INPUT = 'INPUT',
+  // INPUT = 'INPUT',
   TEXTAREA = 'TEXTAREA',
-  PHOTOUPLOAD = 'PHOTOUPLOAD',
+  // PHOTOUPLOAD = 'PHOTOUPLOAD',
   BUTTON = 'BUTTON',
 }
 
