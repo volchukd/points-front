@@ -1,10 +1,10 @@
 import { Meta, StoryObj } from '@storybook/react';
 
-import { FormQuestion } from '@/components/UI/organisms/FormQuestion/FormQuestion';
-import { formQuestionObj } from '@/components/UI/organisms/FormQuestion/config';
+import { FormQuestion } from '@/components/UI/organisms/FormQuestionNoNested/FormQuestion';
+import { formQuestionObj } from '@/components/UI/organisms/FormQuestionNoNested/config';
 
 const meta: Meta<typeof FormQuestion> = {
-  title: 'Organisms/FormQuestion',
+  title: 'Organisms/FormQuestionNoNested',
   component: FormQuestion,
 };
 

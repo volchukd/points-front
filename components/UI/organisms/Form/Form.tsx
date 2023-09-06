@@ -16,6 +16,8 @@ function getField(
 ) {
   const Component = fieldsByType[options.type];
 
+  // eslint-disable-next-line @typescript-eslint/ban-ts-comment
+  // @ts-ignore
   return <Component key={options.id} options={options} controls={controls} />;
 }
 
