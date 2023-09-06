@@ -21,7 +21,6 @@ export function Textarea({ name, value, multiline, disabled, required, onChange,
       textareaRef.current.style.height = '0px';
       const { scrollHeight } = textareaRef.current;
       textareaRef.current.style.height = `${scrollHeight}px`;
-      console.log(scrollHeight)
     }
   });
 
@@ -40,6 +39,7 @@ export function Textarea({ name, value, multiline, disabled, required, onChange,
         onBlur={onBlur}
         disabled={disabled}
         required={required}
+        maxLength={1000}
         onKeyDown={(e) => {
           if (e.key === 'Enter' && !multiline) e.preventDefault();
         }}
