@@ -49,7 +49,7 @@ export interface ICheckboxParams {
 
 // TODO: ?добавить параметры конкретного варианта ответа
 
-export interface IFormField {
+export interface IFormFieldNested {
   id: string;
   label: string;
   name: string;
@@ -59,12 +59,12 @@ export interface IFormField {
   required?: boolean;
   disabled?: boolean;
   notification?: string;
-  childrenFields?: IFormField[];
+  childrenFields?: IFormFieldNested[];
 }
 
-export interface IFormQuestion {
+export interface IFormQuestionNested {
   id: string;
   title: string;
 
-  answers: IFormField[];
+  answers: IFormFieldNested[];
 }

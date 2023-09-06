@@ -1,7 +1,7 @@
 import { Meta, StoryObj } from '@storybook/react';
 
 import { FormQuestion } from '@/components/UI/organisms/FormQuestionNoNested/FormQuestion';
-import { formQuestionObj } from '@/components/UI/organisms/FormQuestionNoNested/config';
+import { nestedFormQuestionObj } from '@/components/UI/organisms/FormQuestionNoNested/config';
 
 const meta: Meta<typeof FormQuestion> = {
   title: 'Organisms/FormQuestionNoNested',
@@ -14,6 +14,6 @@ type Story = StoryObj<typeof FormQuestion>;
 
 export const Default: Story = {
   args: {
-    formQuestion: formQuestionObj,
+    formQuestion: nestedFormQuestionObj,
   },
 };

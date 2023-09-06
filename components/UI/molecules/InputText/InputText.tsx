@@ -2,6 +2,8 @@ import React, { useState } from 'react';
 
 import cx from 'clsx';
 
+import { TInputOnChangeEvent } from '@/common/types';
+
 import { InputField } from '../../atoms/InputField';
 import { InputLabel } from '../../atoms/InputLabel';
 import { Notification } from '../../atoms/Notification';
@@ -16,6 +18,7 @@ interface IProps {
   hasError: boolean;
   disabled: boolean;
   placeholder?: string;
+  onChange?: (e: TInputOnChangeEvent) => void;
 }
 
 export function InputText({
@@ -26,6 +29,7 @@ export function InputText({
   errorMessage,
   hasError,
   disabled,
+  onChange,
 }: IProps) {
   const [value, setValue] = useState('');
 
@@ -49,6 +53,9 @@ export function InputText({
           type={type}
           onChange={(e) => {
             setValue(e.target.value);
+            if (onChange) {
+              onChange(e);
+            }
           }}
         />
 

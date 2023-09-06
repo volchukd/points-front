@@ -1,6 +1,6 @@
 import { useController, UseControllerProps } from 'react-hook-form';
 
-import { IFormField, EFieldType } from '@/common/types/formTypesNoNested';
+import { IFormFieldNested, EFieldType } from '@/common/types/formTypes';
 import { PlusMinus } from '@/components/UI/atoms/PlusMinus';
 import { RadioButton } from '@/components/UI/atoms/RadioButton';
 // import { InputPassword } from '@/components/UI/molecules/InputPassword';
@@ -19,7 +19,7 @@ import { InputText } from '@/components/UI/molecules/InputText';
 // };
 
 export function FormField(
-  formField: IFormField,
+  formField: IFormFieldNested,
   controls: Omit<UseControllerProps, 'name'>,
 ) {
   const { id, name, label, params, type } = formField;
@@ -41,6 +41,7 @@ export function FormField(
           errorMessage=""
           hasError={false}
           disabled={false}
+          onChange={field.onChange}
         />
       );
 
@@ -60,6 +61,7 @@ export function FormField(
           name={name}
           value={(field.value ?? 0) as number}
           onChange={field.onChange}
+          min={params.min}
         />
       );
 

@@ -1,14 +1,12 @@
-import { EFieldType, IFormQuestion } from '@/common/types/formTypesNoNested';
+import { IFormQuestionNested, EFieldType } from '@/common/types/formTypes';
 
-export const formQuestionObj: IFormQuestion = {
+export const nestedFormQuestionObj: IFormQuestionNested = {
   id: 'exampleForm',
   title: 'C кем вы переезжаете?',
 
   answers: [
     {
       id: 'parent1',
-      parentId: null,
-      childrenIds: ['children1'],
       label: 'alone',
       name: 'alone',
       type: EFieldType.radio,
@@ -20,27 +18,53 @@ export const formQuestionObj: IFormQuestion = {
         name: 'name',
         checked: false,
       },
-    },
-    {
-      id: 'children1',
-      parentId: 'parent1',
-      childrenIds: [],
-      label: 'family',
-      name: 'family',
-      type: EFieldType.counter,
-      params: {
-        id: '4894',
-        label: 'label',
-        name: 'name',
-        numberValue: 0,
-        min: 0,
-        max: 200,
-      },
+      childrenFields: [
+        {
+          id: 'children',
+          label: 'Дети',
+          name: 'children',
+          type: EFieldType.counter,
+          params: {
+            id: '48uwqoi94',
+            label: 'label',
+            name: 'name',
+            numberValue: 0,
+            min: 0,
+            max: 200,
+          },
+        },
+        {
+          id: 'parents',
+          label: 'Родители',
+          name: 'parents',
+          type: EFieldType.counter,
+          params: {
+            id: '443i923894',
+            label: 'label',
+            name: 'parents',
+            numberValue: 0,
+            min: 0,
+            max: 200,
+          },
+        },
+        {
+          id: 'friends',
+          label: 'Друзья',
+          name: 'friends',
+          type: EFieldType.counter,
+          params: {
+            id: '9230129',
+            label: 'label',
+            name: 'friends',
+            numberValue: 0,
+            min: 0,
+            max: 200,
+          },
+        },
+      ],
     },
     {
       id: 'parent2',
-      parentId: null,
-      childrenIds: [],
       label: 'alone',
       name: 'alone',
       type: EFieldType.radio,
@@ -55,10 +79,8 @@ export const formQuestionObj: IFormQuestion = {
     },
     {
       id: '2',
-      parentId: null,
-      childrenIds: [],
       label: 'family',
-      name: 'family',
+      name: 'familyInput',
       type: EFieldType.inputText,
       params: {
         id: 'id324342',
