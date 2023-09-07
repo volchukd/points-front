@@ -20,9 +20,9 @@ export function FieldBackground({
       <label className={cx(classes.fieldBackground__main, fieldClassName)}>
         {field}
       </label>
-      {details && (
+      {details && details.length ? (
         <div className={classes.fieldBackground__details}>{details}</div>
-      )}
+      ) : null}
     </div>
   );
 }

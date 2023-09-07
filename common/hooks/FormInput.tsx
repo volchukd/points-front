@@ -1,25 +1,12 @@
 import { useController, UseControllerProps } from 'react-hook-form';
 
-import { IFormFieldNested, EFieldType } from '@/common/types/formTypes';
+import { IFormField, EFieldType } from '@/common/types/formTypes';
 import { PlusMinus } from '@/components/UI/atoms/PlusMinus';
 import { RadioButton } from '@/components/UI/atoms/RadioButton';
-// import { InputPassword } from '@/components/UI/molecules/InputPassword';
 import { InputText } from '@/components/UI/molecules/InputText';
-// import { Radio } from '@/components/UI.old/core/Radio';
 
-// const formFields = {
-//   inputText: InputText,
-//   inputPassword: InputPassword,
-//   inputDate: InputText,
-//   inputPhone: InputText,
-//   radio: Radio,
-//   checkbox: InputText,
-//   counter: InputText,
-//   textarea: InputText,
-// };
-
-export function FormField(
-  formField: IFormFieldNested,
+export function FormInput(
+  formField: IFormField,
   controls: Omit<UseControllerProps, 'name'>,
 ) {
   const { id, name, label, params, type } = formField;

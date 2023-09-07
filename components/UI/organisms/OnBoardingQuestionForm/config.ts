@@ -1,19 +1,33 @@
-import { IFormQuestionNested, EFieldType } from '@/common/types/formTypes';
+import { IFormQuestion, EFieldType } from '@/common/types/formTypes';
 
-export const nestedFormQuestionObj: IFormQuestionNested = {
+export const nestedFormQuestionObj: IFormQuestion = {
   id: 'exampleForm',
   title: 'C кем вы переезжаете?',
 
   answers: [
     {
+      id: 'parent2',
+      label: 'Один',
+      name: 'withWho',
+      type: EFieldType.radio,
+
+      params: {
+        id: '2asfkjjdlksjf3',
+        stringValue: 'alone',
+        label: 'label',
+        name: 'name',
+        checked: false,
+      },
+    },
+    {
       id: 'parent1',
-      label: 'alone',
-      name: 'alone',
+      label: 'С близкими и/или знакомыми',
+      name: 'withWho',
       type: EFieldType.radio,
 
       params: {
         id: '23',
-        stringValue: 'selected',
+        stringValue: 'family and friends',
         label: 'label',
         name: 'name',
         checked: false,
@@ -64,29 +78,31 @@ export const nestedFormQuestionObj: IFormQuestionNested = {
       ],
     },
     {
-      id: 'parent2',
-      label: 'alone',
-      name: 'alone',
+      id: 'parent2213',
+      label: 'С коммерческой компанией (владелец)',
+      name: 'withWho',
       type: EFieldType.radio,
 
       params: {
-        id: '23',
-        stringValue: 'selected1',
+        id: '2dssdf3',
+        stringValue: 'company',
         label: 'label',
         name: 'name',
         checked: false,
       },
     },
     {
-      id: '2',
-      label: 'family',
-      name: 'familyInput',
-      type: EFieldType.inputText,
+      id: 'par213ent2',
+      label: 'У меня другой случай',
+      name: 'withWho',
+      type: EFieldType.radio,
+
       params: {
-        id: 'id324342',
+        id: '21233',
+        stringValue: 'other',
         label: 'label',
         name: 'name',
-        stringValue: 'someText',
+        checked: false,
       },
     },
   ],
