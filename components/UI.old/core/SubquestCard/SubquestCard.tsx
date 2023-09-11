@@ -1,10 +1,9 @@
-import React from 'react';
-
-import classNames from 'classnames';
-import classes from './SubquestCard.module.scss';
+import cn from 'classnames';
 
 import Lamp from './lamp.svg';
 import Lock from './lock.svg';
+
+import classes from './SubquestCard.module.scss';
 
 interface Props {
   description: string;
@@ -27,7 +26,7 @@ export function SubquestCard({
     if (progress > 0) {
       return (
         <div
-          className={classNames(
+          className={cn(
             classes.subquestCard__state,
             classes.subquestCard__state_progress,
           )}
@@ -54,7 +53,7 @@ export function SubquestCard({
     >
       {renderContent()}
       <div
-        className={classNames(
+        className={cn(
           classes.subquestCard__description,
           isBlock ? classes.subquestCard__description_block : '',
         )}

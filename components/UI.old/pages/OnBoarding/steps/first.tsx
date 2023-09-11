@@ -1,7 +1,7 @@
-import { Radio } from '@/components/UI.old/core/Radio';
 import { Confirm } from '@/components/UI.old/composite/Confirm';
-import { Counter } from '@/components/UI.old/core/Counter';
 import { ValidationInput } from '@/components/UI.old/composite/ValidationInput';
+import { Counter } from '@/components/UI.old/core/Counter';
+import { Radio } from '@/components/UI.old/core/Radio';
 
 import classes from './style.module.scss';
 

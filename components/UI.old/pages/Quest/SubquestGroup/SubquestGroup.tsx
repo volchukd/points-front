@@ -1,7 +1,7 @@
-import React from 'react';
 import { useRouter } from 'next/navigation';
+import React from 'react';
 
-import { Subquest } from '@/common/types';
+import { ISubquest } from '@/common/types';
 
 import { SubquestCard } from '../../../core/SubquestCard/SubquestCard';
 
@@ -9,7 +9,7 @@ import classes from './SubquestGroup.module.scss';
 
 interface Props {
   title: string;
-  subquests: Subquest[];
+  subquests: ISubquest[];
   isBlock: boolean;
 }
 

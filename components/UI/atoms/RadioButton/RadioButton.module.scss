@@ -1,0 +1,35 @@
+.radio {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+
+    width: fit-content;
+}
+
+.input {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 28px;
+    height: 28px;
+    margin: 0;
+
+    border-radius: 50%;
+    outline: none;
+
+    background-color: var(--primary-space-blue);
+    appearance: none;
+}
+
+.input:checked::after {
+    content: '';
+
+    display: block;
+    width: 65%;
+    height: 65%;
+
+    border-radius: 50%;
+
+    background: var(--primary-blue);
+}

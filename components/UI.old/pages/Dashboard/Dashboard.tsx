@@ -1,8 +1,9 @@
 'use client';
 
-import React, { useState } from 'react';
 import { useRouter } from 'next/navigation';
+import React, { useState } from 'react';
 
+import { useQuest } from '@/common/hooks/useQuest';
 import {
   mediaCardsCountries,
   storiesData,
@@ -10,14 +11,14 @@ import {
   countriesData,
 } from '@/common/mockData';
 
-import { useQuest } from '@/common/hooks/useQuest';
 import { Slider } from '../../core/Slider';
-import { Stories } from './Stories/Stories';
-import { Actual } from './Actual';
-import { Services } from './Services';
-import { Quest } from './Quest/Quest';
-import { TaskCard } from '../../core/TaskCard/TaskCard';
 import { SubquestCard } from '../../core/SubquestCard/SubquestCard';
+import { TaskCard } from '../../core/TaskCard/TaskCard';
+
+import { Actual } from './Actual';
+import { Quest } from './Quest/Quest';
+import { Services } from './Services';
+import { Stories } from './Stories/Stories';
 
 import classes from './Dashboard.module.scss';
 
@@ -35,10 +36,10 @@ export function Dashboard() {
     action: () => router.push('/onboarding'),
   };
 
-  // const [countryId] = useState(() => localStorage.getItem('countryId'));
-  // const countryName = countriesData.find(
-  //   (item) => item.id === countryId,
-  // )?.title;
+  const [countryId] = useState(() => localStorage?.getItem('countryId'));
+  const countryName = countriesData.find(
+    (item) => item.id === countryId,
+  )?.title;
 
   return (
     <div className={classes.dashboard}>
@@ -63,7 +64,7 @@ export function Dashboard() {
       <div className={classes.dashboard__actual}>
         <Actual data={mediaCardsCountries} />
       </div>
-      <div className={classes.dashboard__services}>
+      <div>
         <Services data={servicesData} />
       </div>
     </div>
@@ -81,7 +82,7 @@ function CurrentSubquests() {
     const firstUncompletedTask = subquest.tasks?.find((task) => !task.done);
 
     return (
-      <div key={subquest.id} className={classes.dashboard__subquest}>
+      <div key={subquest.id}>
         <SubquestCard
           description={subquest.description}
           count={subquest.tasks?.length ?? 0}
@@ -99,7 +100,5 @@ function CurrentSubquests() {
     );
   });
 
-  return (
-    <div className={classes.dashboard__currentSubquests}>{subquestsCards}</div>
-  );
+  return <div>{subquestsCards}</div>;
 }

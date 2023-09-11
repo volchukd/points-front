@@ -31,6 +31,13 @@ module.exports = {
     // Настройка плагина, который устанавливает порядок, задал, обязательные отступы между логическими блоками
     "order/properties-order": [
         sortOrderSmacss({ emptyLineBefore: "always" })
-    ]
+    ],
+
+    // Типо autoprefixer сам всё фиксит, нихуя он не фиксит
+    "property-no-vendor-prefix": [true, {
+        "ignoreProperties": [
+            "background-clip"
+        ]
+    }]
   }
 }

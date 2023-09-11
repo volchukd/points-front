@@ -1,10 +1,10 @@
-import React from 'react';
 import classNames from 'classnames';
+import React from 'react';
+
+import IconMinus from './assets/minus.svg';
+import IconPlus from './assets/plus.svg';
 
 import classes from './Counter.module.scss';
-
-import IconPlus from './assets/plus.svg';
-import IconMinus from './assets/minus.svg';
 
 interface Props {
   value: number;

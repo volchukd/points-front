@@ -1,10 +1,10 @@
+import cn from 'classnames';
 import React from 'react';
-import classNames from 'classnames';
+
+import Checkbox from './checkbox.svg';
+import Lamp from './lamp.svg';
 
 import classes from './TaskCard.module.scss';
-
-import Lamp from './lamp.svg';
-import Checkbox from './checkbox.svg';
 
 interface Props {
   description: string;
@@ -16,7 +16,7 @@ export function TaskCard({ description, done, action }: Props) {
   return (
     <button
       type="button"
-      className={classNames(classes.taskCard, {
+      className={cn(classes.taskCard, {
         [classes.taskCard_active]: done,
       })}
       onClick={action}

@@ -1,9 +1,11 @@
 import React from 'react';
+
 import {
   ActionButton,
   ActionButtonVariants,
   ActionButtonSizes,
 } from '../../../core/ActionButton';
+
 import classes from './Quest.module.scss';
 
 interface Props {

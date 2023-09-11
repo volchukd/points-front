@@ -1,7 +1,7 @@
 import React from 'react';
 
-import { RenderComponent } from './components/RenderComponent';
 import { IRresponseInfo } from './InfoBlock.types';
+import { RenderComponent } from './components/RenderComponent';
 
 import classes from './InfoBlock.module.scss';
 

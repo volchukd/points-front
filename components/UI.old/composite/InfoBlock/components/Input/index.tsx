@@ -1,5 +1,5 @@
-import { InputProps } from './Input.types';
 import { FileUpload } from './FileUpload';
+import { InputProps } from './Input.types';
 
 import classes from './Input.module.scss';
 

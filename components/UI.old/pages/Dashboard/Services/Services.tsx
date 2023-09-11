@@ -1,6 +1,9 @@
 import React from 'react';
+
 import { Slider } from '@/components/UI.old/core/Slider';
+
 import { ServicesCard } from './ServicesCard/ServicesCard';
+
 import classes from './Services.module.scss';
 
 interface ServicesProps {

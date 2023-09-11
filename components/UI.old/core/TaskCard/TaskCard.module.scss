@@ -1,5 +1,4 @@
 .taskCard {
-    // -webkit-tap-highlight-color: transparent;
     display: flex;
     align-items: center;
 
@@ -11,90 +10,86 @@
 
     cursor: pointer;
     gap: 20px;
+}
 
-    &__iconWrapper {
-        padding: 9px;
+.taskCard__iconWrapper {
+    padding: 9px;
 
-        border-radius: 10px;
+    border-radius: 10px;
 
-        background-color: var(--white-005);
-        box-shadow: var(--shadow-down-s);
+    background-color: var(--white-005);
+    box-shadow: var(--shadow-down-s);
+}
+
+.taskCard__icon {
+    position: relative;
+    width: 30px;
+    height: 30px;
+
+    img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
     }
+}
 
-    &__icon {
+.taskCard__descriptionWrapper {
+    flex-grow: 1;
+    padding: 14.5px 20px;
+
+    border-radius: 10px;
+
+    background-color: var(--white-005);
+    box-shadow: var(--shadow-down-s);
+}
+
+.taskCard__description {
+    display: -webkit-box;
+    overflow: hidden;
+
+    color: var(--txt-color);
+    font-family: var(--font-main);
+
+    line-height: 19px;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+}
+
+.taskCard_active {
+    .taskCard__iconWrapper {
         position: relative;
-        width: 30px;
-        height: 30px;
+        z-index: 1;
 
-        img {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            object-fit: contain;
-        }
+        background-color: var(--primary-blue);
     }
 
-    &__descriptionWrapper {
-        flex-grow: 1;
-        padding: 14.5px 20px;
+    .taskCard__descriptionWrapper {
+        position: relative;
 
-        border-radius: 10px;
-
-        background-color: var(--white-005);
-        box-shadow: var(--shadow-down-s);
+        background-color: var(--primary-blue);
     }
 
-    &__description {
-        display: -webkit-box;
-        overflow: hidden;
+    .taskCard__descriptionWrapper::before {
+        content: '';
 
-        color: var(--txt-color);
-        font-family: var(--font-main);
+        position: absolute;
+        bottom: 64%;
+        left: -46px;
+        width: 4px;
+        height: 74%;
 
-        line-height: 19px;
-        -webkit-line-clamp: 2;
-        -webkit-box-orient: vertical;
+        background-color: var(--primary-blue);
     }
 
-    &_active {
-        .taskCard {
-            &__iconWrapper {
-                position: relative;
-                z-index: 1;
-
-                background-color: var(--blue-100);
-            }
-
-            &__descriptionWrapper {
-                position: relative;
-
-                background-color: var(--blue-100);
-
-                &::before {
-                    content: '';
-
-                    position: absolute;
-                    bottom: 64%;
-                    left: -46px;
-                    width: 4px;
-                    height: 74%;
-
-                    background-color: var(--blue-100);
-                }
-            }
-
-            &__description {
-                color: var(--white-005);
-                font-weight: 700;
-            }
-        }
-
-        &:first-of-type {
-            .taskCard__descriptionWrapper::before {
-                height: 120%;
-            }
-        }
+    .taskCard__description {
+        color: var(--white-005);
+        font-weight: 700;
     }
+}
+
+.taskCard_active:first-of-type .taskCard__descriptionWrapper::before {
+    height: 120%;
 }

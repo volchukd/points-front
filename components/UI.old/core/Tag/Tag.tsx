@@ -1,5 +1,4 @@
-import React from 'react';
-import classNames from 'classnames';
+import cn from 'classnames';
 
 import classes from './Tag.module.scss';
 
@@ -11,7 +10,7 @@ interface Props {
 export function Tag({ withBackground, text }: Props) {
   return (
     <div
-      className={classNames(classes.tag, {
+      className={cn(classes.tag, {
         [classes.tag_bold]: withBackground,
       })}
     >

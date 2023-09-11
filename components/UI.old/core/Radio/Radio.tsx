@@ -1,5 +1,6 @@
+import cn from 'classnames';
 import React from 'react';
-import classNames from 'classnames';
+
 import classes from './Radio.module.scss';
 
 interface Props<T extends string | boolean> {
@@ -34,10 +35,7 @@ export function Radio<T extends string | boolean>({
         checked={checked}
         onChange={() => onChange(value)}
       />
-      <label
-        className={classNames(classes.radio__label, className)}
-        htmlFor={id}
-      >
+      <label className={cn(classes.radio__label, className)} htmlFor={id}>
         {text}
       </label>
       {checked && children ? children : null}

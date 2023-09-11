@@ -1,7 +1,6 @@
-import React from 'react';
-import classNames from 'classnames';
-
+import cn from 'classnames';
 import Image from 'next/image';
+import React from 'react';
 
 import classes from './Stories.module.scss';
 
@@ -13,7 +12,7 @@ interface StoriesProps {
 export function Stories({ img, isActive }: StoriesProps) {
   return (
     <div
-      className={classNames(classes.stories, {
+      className={cn(classes.stories, {
         [classes.stories__viewed]: !isActive,
       })}
     >

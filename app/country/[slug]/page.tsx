@@ -1,11 +1,11 @@
 import { CountryPage } from '@/components/UI.old/pages/CountryPage';
 
-interface Props {
+interface IProps {
   params: {
     slug: string;
   };
 }
 
-export default function Country({ params }: Props) {
+export default function Country({ params }: IProps) {
   return <CountryPage slug={params.slug} />;
 }
