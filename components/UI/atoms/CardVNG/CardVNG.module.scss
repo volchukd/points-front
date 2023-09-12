@@ -1,0 +1,43 @@
+.card {
+    display: flex;
+    box-sizing: border-box;
+    flex-direction: column;
+    width: 340px;
+    padding: 16px;
+
+    border-radius: 16px;
+
+    background: var(--background-white);
+
+    font-family: var(--font-main);
+    gap: 12px;
+
+    &__wrapper {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+    }
+
+    &__information {
+        width: 130px;
+        padding: 12px;
+
+        border-radius: 16px;
+
+        background: var(--background-space-blue);
+
+        text-align: center;
+    }
+
+    &__requirements {
+        box-sizing: border-box;
+        width: 100%;
+        padding: 12px 24px;
+
+        border-radius: 16px;
+
+        background: var(--background-space-blue);
+
+        text-align: center;
+    }
+}
