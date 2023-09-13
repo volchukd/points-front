@@ -1,10 +1,13 @@
 import React, { Fragment } from 'react';
 
-// import classes from './FormQuestion.module.scss';
 import { FormProvider, useForm } from 'react-hook-form';
 
-import { useGetFormField } from '@/common/hooks/Form/useGetFormField';
 import { IFormQuestion } from '@/common/types/formTypes';
+import { Button } from '@/components/UI/atoms/Button';
+import { Text } from '@/components/UI/atoms/Text';
+import { OnBoardingFormField } from '@/components/UI/molecules/OnBoardingFormField';
+
+import classes from './OnBoardingQuestionForm.module.scss';
 
 interface IProps {
   formQuestion: IFormQuestion;
@@ -19,19 +22,24 @@ export function OnBoardingQuestionForm({ formQuestion }: IProps) {
 
   const formFields = formQuestion.answers.map((formField) => {
     // eslint-disable-next-line react-hooks/rules-of-hooks
-    const formComponent = useGetFormField(false, formField, { control });
+    const formComponent = OnBoardingFormField(false, formField, { control });
     return <Fragment key={formField.id}>{formComponent}</Fragment>;
   });
 
   return (
     <FormProvider {...useFormMethods}>
-      {/* eslint-disable-next-line @typescript-eslint/no-misused-promises */}
-      <form onSubmit={handleSubmit((data) => console.log(data))}>
-        {formQuestion.title}
+      <form
+        // eslint-disable-next-line @typescript-eslint/no-misused-promises
+        onSubmit={handleSubmit((data) => console.log(data))}
+        className={classes.form}
+      >
+        <Text as="h2" variant="h2">
+          {formQuestion.title}
+        </Text>
 
-        {formFields}
+        <div className={classes.form__fields}>{formFields}</div>
 
-        <input type="submit" />
+        <Button text="Далее" type="submit" />
       </form>
     </FormProvider>
   );

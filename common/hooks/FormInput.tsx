@@ -1,8 +1,10 @@
 import { useController, UseControllerProps } from 'react-hook-form';
 
 import { IFormField, EFieldType } from '@/common/types/formTypes';
+import { InputChecbox } from '@/components/UI/atoms/InputCheckbox';
 import { PlusMinus } from '@/components/UI/atoms/PlusMinus';
 import { RadioButton } from '@/components/UI/atoms/RadioButton';
+import { Textarea } from '@/components/UI/atoms/Textarea/Textarea';
 import { InputText } from '@/components/UI/molecules/InputText';
 
 export function FormInput(
@@ -49,6 +51,27 @@ export function FormInput(
           value={(field.value ?? 0) as number}
           onChange={field.onChange}
           min={params.min}
+        />
+      );
+
+    case EFieldType.checkbox:
+      return (
+        <InputChecbox
+          name={name}
+          value={params.stringValue}
+          checked={params.stringValue === field.value ?? false}
+          onChange={field.onChange}
+        />
+      );
+
+    case EFieldType.textarea:
+      return (
+        <Textarea
+          name={name}
+          multiline
+          isTransparent
+          value={(field.value ?? '') as string}
+          onChange={field.onChange}
         />
       );
 

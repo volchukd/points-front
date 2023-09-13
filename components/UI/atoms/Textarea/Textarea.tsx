@@ -5,12 +5,14 @@ import cn from 'classnames';
 import classes from './Textarea.module.scss';
 
 interface IProps {
-  name?: string;
   value: string;
+  onChange: (value: string) => void;
+
+  name?: string;
   multiline?: boolean;
   disabled?: boolean;
   required?: boolean;
-  onChange: (value: string) => void;
+  isTransparent?: boolean;
   onBlur?: (event: React.FocusEvent<HTMLTextAreaElement>) => void;
 }
 
@@ -20,6 +22,7 @@ export function Textarea({
   multiline,
   disabled,
   required,
+  isTransparent,
   onChange,
   onBlur,
 }: IProps) {
@@ -37,23 +40,22 @@ export function Textarea({
   };
 
   return (
-    <div>
-      <textarea
-        name={name}
-        className={cn(classes.textarea, {
-          [classes.textarea__singleline]: !multiline,
-        })}
-        value={value}
-        onChange={handleChange}
-        ref={textareaRef}
-        onBlur={onBlur}
-        disabled={disabled}
-        required={required}
-        maxLength={1000}
-        onKeyDown={(e) => {
-          if (e.key === 'Enter' && !multiline) e.preventDefault();
-        }}
-      />
-    </div>
+    <textarea
+      name={name}
+      className={cn(classes.textarea, {
+        [classes.textarea__singleline]: !multiline,
+        [classes.textarea_transparent]: isTransparent,
+      })}
+      value={value}
+      onChange={handleChange}
+      ref={textareaRef}
+      onBlur={onBlur}
+      disabled={disabled}
+      required={required}
+      maxLength={1000}
+      onKeyDown={(e) => {
+        if (e.key === 'Enter' && !multiline) e.preventDefault();
+      }}
+    />
   );
 }

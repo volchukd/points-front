@@ -34,6 +34,18 @@ export const nestedFormQuestionObj: IFormQuestion = {
       },
       childrenFields: [
         {
+          id: 'partner',
+          label: 'Супруг(а)',
+          name: 'partner',
+          type: EFieldType.checkbox,
+          params: {
+            id: 'dsjfkjsdlkf',
+            label: '',
+            name: 'partner',
+            stringValue: 'withPartner',
+          },
+        },
+        {
           id: 'children',
           label: 'Дети',
           name: 'children',
@@ -104,6 +116,21 @@ export const nestedFormQuestionObj: IFormQuestion = {
         name: 'name',
         checked: false,
       },
+
+      childrenFields: [
+        {
+          id: 'kdjskfjlskjfdkl',
+          label: '',
+          name: 'anotherNotation',
+          type: EFieldType.textarea,
+          params: {
+            id: 'dmjsflksjd',
+            label: 'Описание вашего случая',
+            name: 'textarea',
+            stringValue: '',
+          },
+        },
+      ],
     },
   ],
 };

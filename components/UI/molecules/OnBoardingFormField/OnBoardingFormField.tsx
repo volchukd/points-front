@@ -1,4 +1,4 @@
-import React, { Fragment } from 'react';
+import React from 'react';
 
 import { useController, UseControllerProps } from 'react-hook-form';
 
@@ -7,38 +7,43 @@ import { IFormField } from '@/common/types/formTypes';
 import { FieldBackground } from '@/components/UI/atoms/FieldBackground';
 import { Text } from '@/components/UI/atoms/Text';
 
-export function useGetFormField(
+import classes from './OnBoardingFormField.module.scss';
+
+export function OnBoardingFormField(
   isSubfield: boolean,
   formField: IFormField,
   controls: Omit<UseControllerProps, 'name'>,
 ) {
+  const { name, label, childrenFields, params } = formField;
+
   const { field } = useController({
-    name: formField.name,
+    name,
     control: controls.control,
   });
+
   const formFieldComponent = FormInput(formField, controls);
   const newField = (
     <>
       {formFieldComponent}
-      <Text>{formField.label}</Text>
+      <Text>{label}</Text>
     </>
   );
 
   const details =
-    formField.childrenFields && formField.childrenFields.length
-      ? formField.childrenFields.map((childrenField) => (
-          <Fragment key={childrenField.params.id}>
-            {/* eslint-disable-next-line react-hooks/rules-of-hooks */}
-            {useGetFormField(true, childrenField, controls)}
-          </Fragment>
+    childrenFields && childrenFields.length
+      ? childrenFields.map((childrenField) => (
+          <div key={childrenField.params.id}>
+            {OnBoardingFormField(true, childrenField, controls)}
+          </div>
         ))
       : [];
 
   return (
     <FieldBackground
       field={newField}
-      details={field.value === formField.params.stringValue ? details : []}
+      details={field.value === params.stringValue ? details : []}
       variant={isSubfield ? 'subfield' : 'field'}
+      fieldClassName={isSubfield ? classes.field__subField : classes.field}
     />
   );
 }
