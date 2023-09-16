@@ -46,9 +46,6 @@ export function ProgressPoints({ steps, maxStep }: IProps) {
       <div className={classes.progress__step}>
         <div
           className={classes.progress__substeps}
-          // className={cx(classes.progress__substeps, {
-          //   [classes.progress__point_end]: item.progress === item.count,
-          // })}
           style={{
             width: `${oneStepWidth}px`,
           }}
