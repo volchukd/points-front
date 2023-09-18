@@ -1,7 +1,5 @@
 import React from 'react';
 
-import cx from 'clsx';
-
 import { TStatusIconStatus } from '@/common/types';
 import { Icon32Px } from '@/components/UI/atoms/Icon32Px';
 import { StatusIcon } from '@/components/UI/atoms/StatusIcon';
@@ -12,7 +10,7 @@ import classes from './Task.module.scss';
 interface IProps {
   title: string;
   status: TStatusIconStatus;
-  buttonOnClick: () => void;
+  onClick: () => void;
   specificDateInfo?: string;
   specificDate?: string;
 }
@@ -22,17 +20,18 @@ export function Task({
   specificDateInfo,
   specificDate,
   status,
-  buttonOnClick,
+  onClick,
 }: IProps) {
   const isTaskNotAvailable = status === 'notAvailable';
   const hasSpecificDate = status === 'inProcessWithSpecificDate';
   const hasSpecificDateOrInfo = specificDate || specificDateInfo;
 
   return (
-    <div
-      className={cx(classes.task, {
-        [classes.task_notAvailable]: isTaskNotAvailable,
-      })}
+    <button
+      className={classes.task}
+      type="button"
+      onClick={onClick}
+      disabled={isTaskNotAvailable}
     >
       <div className={classes.task__content}>
         <div className={classes.task__info}>
@@ -43,13 +42,9 @@ export function Task({
           </Text>
         </div>
 
-        <button
-          type="button"
-          className={classes.task__button}
-          onClick={() => buttonOnClick()}
-        >
+        <div className={classes.task__icon}>
           <Icon32Px name="arrowForward" color="blue" />
-        </button>
+        </div>
       </div>
 
       {hasSpecificDate && hasSpecificDateOrInfo && (
@@ -63,6 +58,6 @@ export function Task({
           </Text>
         </div>
       )}
-    </div>
+    </button>
   );
 }
