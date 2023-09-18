@@ -11,9 +11,13 @@ import classes from './OnBoardingQuestionForm.module.scss';
 
 interface IProps {
   formQuestion: IFormQuestion;
+  formAdditionalHandleSubmit?: () => void;
 }
 
-export function OnBoardingQuestionForm({ formQuestion }: IProps) {
+export function OnBoardingQuestionForm({
+  formQuestion,
+  formAdditionalHandleSubmit,
+}: IProps) {
   const useFormMethods = useForm<any>({
     defaultValues: formQuestion.answers,
   });
@@ -26,11 +30,18 @@ export function OnBoardingQuestionForm({ formQuestion }: IProps) {
     return <Fragment key={formField.id}>{formComponent}</Fragment>;
   });
 
+  const formHandleSubmit = (data: any) => {
+    console.log(data);
+    if (formAdditionalHandleSubmit) {
+      formAdditionalHandleSubmit();
+    }
+  };
+
   return (
     <FormProvider {...useFormMethods}>
       <form
         // eslint-disable-next-line @typescript-eslint/no-misused-promises
-        onSubmit={handleSubmit((data) => console.log(data))}
+        onSubmit={handleSubmit((data) => formHandleSubmit(data))}
         className={classes.form}
       >
         <Text as="h2" variant="h2">

@@ -1,0 +1,15 @@
+.layout {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    width: 100%;
+}
+
+.layout__content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    padding: 0 16px;
+}

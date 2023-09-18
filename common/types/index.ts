@@ -36,6 +36,18 @@ export interface ISubquestGroup {
   done?: boolean;
 }
 
+export interface ICountryCardInfo {
+  rent: number;
+  country: string;
+  weather: string;
+  food: number;
+  img?: string;
+}
+
+export interface IOnboardingSteps {
+  step: number;
+}
+
 export type TInputOnChangeEvent = React.ChangeEvent<HTMLInputElement>;
 
 export type TSubTaskStates = keyof typeof subTaskStates;

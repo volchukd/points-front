@@ -1,5 +1,15 @@
-import { OnBoarding } from '@/components/UI.old/pages/OnBoarding';
+'use client';
 
-export default function Boarding() {
-  return <OnBoarding />;
+import Link from 'next/link';
+
+import { countriesInfo, EOnBoardingNavLinks } from '@/app/onboarding/config';
+import { ChooseCountry } from '@/components/UI/organisms/OnBoarding/ChooseCountry';
+
+export default function Page() {
+  return (
+    <>
+      <ChooseCountry countriesInfo={countriesInfo} />
+      <Link href={EOnBoardingNavLinks.questions} />
+    </>
+  );
 }
