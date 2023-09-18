@@ -1,7 +1,5 @@
 import React from 'react';
 
-import { subTaskStates } from '@/components/UI/atoms/SubtaskState/Assets';
-
 export enum EInfoTypesEnum {
   TEXT = 'TEXT',
   INPUT = 'INPUT',
@@ -37,8 +35,6 @@ export interface ISubquestGroup {
 }
 
 export type TInputOnChangeEvent = React.ChangeEvent<HTMLInputElement>;
-
-export type TSubTaskStates = keyof typeof subTaskStates;
 
 export type TStatusIconStatus =
   | 'available'

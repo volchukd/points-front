@@ -13,14 +13,17 @@ type Story = StoryObj<typeof ProgressPoints>;
 
 export const Default: Story = {
   args: {
-    titleObg: [
-      { title: 'Подготовка документов к переезду' },
-      { title: 'Подготовка питомца к переезду' },
-      { title: 'Подача на внж ' },
-      { title: 'После переезда' },
-      { title: 'После переезда' },
+    steps: [
+      {
+        title: 'Подготовка питомца к переезду',
+        count: 5,
+        progress: 3,
+      },
+      { title: 'Подготовка питомца к переезду', count: 5, progress: 5 },
+      { title: 'Подача на внж ', count: 5, progress: 2 },
+      { title: 'После переезда', count: 5, progress: 3 },
+      { title: 'После переезда', count: 5, progress: 5 },
     ],
     maxStep: 5,
-    currentStep: 3,
   },
 };

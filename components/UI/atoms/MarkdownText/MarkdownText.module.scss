@@ -1,0 +1,35 @@
+@mixin text($fs, $lh, $fw) {
+    font-size: $fs;
+    font-weight: $fw;
+    line-height: $lh;
+}
+
+.markdown {
+    &__paragraph {
+        @include text(16px, 24px, 400);
+    }
+
+    &__headingOne {
+        @include text(28px, 32px, 700);
+    }
+
+    &__headingTwo {
+        @include text(24px, 28px, 700);
+    }
+
+    &__headingTree {
+        @include text(20px, 24px, 600);
+    }
+
+    &__list {
+        @include text(16px, 20px, 500);
+    }
+
+    &__listUl {
+        @include text(16px, 24px, 400);
+    }
+
+    &__listOl {
+        @include text(16px, 24px, 400);
+    }
+}
