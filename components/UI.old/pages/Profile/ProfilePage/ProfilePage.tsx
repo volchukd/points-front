@@ -2,8 +2,8 @@
 
 import { useRouter } from 'next/navigation';
 
-import { achievementData } from '@/common/mockData/Profile/Achievement';
-import { documentData } from '@/common/mockData/Profile/Documents';
+import { achievementData } from '@/common/mockData.old/Profile/Achievement';
+import { documentData } from '@/common/mockData.old/Profile/Documents';
 import {
   ActionButton,
   ActionButtonVariants,

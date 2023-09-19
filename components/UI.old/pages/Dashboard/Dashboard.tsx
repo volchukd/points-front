@@ -3,13 +3,12 @@
 import { useRouter } from 'next/navigation';
 import React, { useState } from 'react';
 
-import { useQuest } from '@/common/hooks/useQuest';
 import {
   mediaCardsCountries,
   storiesData,
   servicesData,
   countriesData,
-} from '@/common/mockData';
+} from '@/common/mockData.old';
 
 import { Slider } from '../../core/Slider';
 import { SubquestCard } from '../../core/SubquestCard/SubquestCard';
@@ -73,32 +72,31 @@ export function Dashboard() {
 
 function CurrentSubquests() {
   const router = useRouter();
-  const { questData } = useQuest();
 
-  const group = questData.find((item) => !item?.done);
-  const subquests = group?.subquests.slice(0, 2);
+  // const group = questData.find((item) => !item?.done);
+  // const subquests = group?.subquests.slice(0, 2);
 
-  const subquestsCards = subquests?.map((subquest) => {
-    const firstUncompletedTask = subquest.tasks?.find((task) => !task.done);
+  // const subquestsCards = subquests?.map((subquest) => {
+  //   const firstUncompletedTask = subquest.tasks?.find((task) => !task.done);
 
-    return (
-      <div key={subquest.id}>
-        <SubquestCard
-          description={subquest.description}
-          count={subquest.tasks?.length ?? 0}
-          progress={subquest.progress ?? 0}
-          action={() => router.push(`/subquest/${subquest.id}`)}
-        />
-        {!firstUncompletedTask ? null : (
-          <TaskCard
-            description={firstUncompletedTask.description}
-            done={false}
-            action={() => router.push(`/task/${firstUncompletedTask.id}`)}
-          />
-        )}
-      </div>
-    );
-  });
+  //   return (
+  //     <div key={subquest.id}>
+  //       <SubquestCard
+  //         description={subquest.description}
+  //         count={subquest.tasks?.length ?? 0}
+  //         progress={subquest.progress ?? 0}
+  //         action={() => router.push(`/subquest/${subquest.id}`)}
+  //       />
+  //       {!firstUncompletedTask ? null : (
+  //         <TaskCard
+  //           description={firstUncompletedTask.description}
+  //           done={false}
+  //           action={() => router.push(`/task/${firstUncompletedTask.id}`)}
+  //         />
+  //       )}
+  //     </div>
+  //   );
+  // });
 
-  return <div>{subquestsCards}</div>;
+  return <div>{/* {subquestsCards} */}</div>;
 }

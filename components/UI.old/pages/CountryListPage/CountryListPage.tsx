@@ -1,4 +1,4 @@
-import { countryCards } from '@/common/mockData';
+import { countryCards } from '@/common/mockData.old';
 
 import { CountryCard } from '../../section/CountryCard';
 

@@ -1,7 +1,7 @@
 'use client';
 
 // import { useRouter } from 'next/navigation';
-import { mediaCards } from '@/common/mockData';
+import { mediaCards } from '@/common/mockData.old';
 
 import { Tag } from '../../core/Tag';
 // import { Footer } from '../Footer';

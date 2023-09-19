@@ -1,5 +1,6 @@
 .mainLayout {
+    position: relative;
     box-sizing: border-box;
     min-height: 100dvh;
-    padding: 0 var(--spacing-lg) 56px;
+    padding: 84px var(--spacing-lg) 0;
 }

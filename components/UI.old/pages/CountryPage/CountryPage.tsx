@@ -4,7 +4,7 @@ import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import React, { useState, useEffect } from 'react';
 
-import { countriesData } from '@/common/mockData';
+import { countriesData } from '@/common/mockData.old';
 
 import { Header } from '../../composite/Header';
 import {

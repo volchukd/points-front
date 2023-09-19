@@ -1,0 +1,13 @@
+.questWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.subquestsWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    margin-top: 16px;
+}
