@@ -10,7 +10,7 @@ import classes from './Task.module.scss';
 interface IProps {
   title: string;
   status: TStatusIconStatus;
-  onClick: () => void;
+  onClick?: () => void;
   specificDateInfo?: string;
   specificDate?: string;
 }

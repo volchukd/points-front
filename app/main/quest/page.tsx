@@ -42,7 +42,7 @@ export default function Quests() {
                   key={subquest.id}
                   title={subquest.title}
                   state={<SubquestState type="unavailable" />}
-                  onClick={() => console.log('click', subquest.title)}
+                  onClick={() => router.push(`/main/subquest/${subquest.id}`)}
                 />
               ))}
             </div>
