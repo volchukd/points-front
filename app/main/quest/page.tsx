@@ -4,7 +4,7 @@
 
 import { useRouter } from 'next/navigation';
 
-import { quests, subquests } from '@/common/mockData/quest';
+import { quests, subquests, tasksProgress } from '@/common/mockData/quest';
 import { SubquestState } from '@/components/UI/atoms/SubquestState';
 import { Text } from '@/components/UI/atoms/Text';
 import { Subquest } from '@/components/UI/molecules/Subquest';
@@ -41,7 +41,13 @@ export default function Quests() {
                 <Subquest
                   key={subquest.id}
                   title={subquest.title}
-                  state={<SubquestState type="unavailable" />}
+                  state={
+                    <SubquestState
+                      type={subquest.id === '1' ? 'actual' : 'unavailable'}
+                      amountOfDoneTasks={subquest.progress}
+                      amountOfTasksToDo={subquest.count}
+                    />
+                  }
                   onClick={() => router.push(`/main/subquest/${subquest.id}`)}
                 />
               ))}
@@ -54,5 +60,17 @@ export default function Quests() {
 }
 
 function getSubquests(ids: Set<string>) {
-  return subquests.filter((subquest) => ids.has(subquest.id));
+  return subquests
+    .filter((subquest) => ids.has(subquest.id))
+    .map((subquest) => ({
+      ...subquest,
+      progress: tasksProgress.reduce(
+        (acc, task) =>
+          subquest.tasks.has(task.taskId) && task.status === 'finished'
+            ? acc + 1
+            : acc,
+        0,
+      ),
+      count: subquest.tasks.size,
+    }));
 }

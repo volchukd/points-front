@@ -8,8 +8,8 @@ import classes from './SubquestState.module.scss';
 
 interface IProps {
   type: keyof typeof SubquestStates;
-  amountOfDoneTasks?: string;
-  amountOfTasksToDo?: string;
+  amountOfDoneTasks?: number | string;
+  amountOfTasksToDo?: number | string;
 }
 
 export function SubquestState({
