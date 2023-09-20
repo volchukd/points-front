@@ -24,6 +24,5 @@ export const Default: Story = {
       { title: 'После переезда', count: 5, progress: 3 },
       { title: 'После переезда', count: 5, progress: 5 },
     ],
-    maxStep: 5,
   },
 };
