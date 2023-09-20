@@ -1,10 +1,12 @@
 .topNavBarLayout {
     display: flex;
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
     align-items: center;
     height: 32px;
-
-    margin-bottom: calc(-1 * var(--radius-md));
-    padding: 0 48px 0 16px;
+    padding: 12px 48px 16px 16px;
 
     border-radius: 0 0 var(--radius-md) var(--radius-md);
 
