@@ -12,11 +12,10 @@ interface IProps {
     count: number;
     progress?: number;
   }[];
-  maxStep: number;
 }
 
-export function ProgressPoints({ steps, maxStep }: IProps) {
-  const oneStepWidth = 760 / maxStep;
+export function ProgressPoints({ steps }: IProps) {
+  const oneStepWidth = 760 / (steps.length + 1);
 
   const subStep = (sub: number, progress: number, width: number) => {
     const subitem = [];
