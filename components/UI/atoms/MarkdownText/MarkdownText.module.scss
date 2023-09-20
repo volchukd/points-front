@@ -27,9 +27,49 @@
 
     &__listUl {
         @include text(16px, 24px, 400);
+        margin-left: 15px;
+
+        list-style-type: disc;
     }
 
     &__listOl {
         @include text(16px, 24px, 400);
+        margin-left: 15px;
+
+        list-style-type: decimal;
     }
+
+    &__em {
+        @include text(16px, 24px, 400);
+        font-style: italic;
+    }
+
+    &__strong {
+        @include text(16px, 24px, 700);
+    }
+}
+
+.markdown__select {
+    display: block;
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    padding: 5px;
+
+    border: none;
+    border-radius: 10px;
+    outline: none;
+
+    cursor: pointer;
+
+    @include text(16px, 24px, 400);
+}
+
+.markdown__select option {
+    padding: 0 5px;
+
+    border: none;
+
+    box-shadow: none;
 }

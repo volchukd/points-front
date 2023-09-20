@@ -1,5 +1,6 @@
 import React, { ReactNode } from 'react';
 
+import cx from 'clsx';
 import ReactMarkdown from 'react-markdown';
 import rehypeRaw from 'rehype-raw';
 import remarkGfm from 'remark-gfm';
@@ -31,6 +32,21 @@ function UnorderedList({ children }: { children: ReactNode }) {
 function OrderedList({ children }: { children: ReactNode }) {
   return <ol className={classes.markdown__listOl}>{children}</ol>;
 }
+function Emphasis({ children }: { children: ReactNode }) {
+  return <em className={classes.markdown__em}>{children}</em>;
+}
+function Strong({ children }: { children: ReactNode }) {
+  return <strong className={classes.markdown__strong}>{children}</strong>;
+}
+function Select({ children }: { children: ReactNode }) {
+  return (
+    <select
+      className={cx(classes.markdown__select, classes.markdown__select_open)}
+    >
+      {children}
+    </select>
+  );
+}
 
 export function MarkdownText({ markdown }: IProps) {
   return (
@@ -45,6 +61,9 @@ export function MarkdownText({ markdown }: IProps) {
         ul: UnorderedList,
         ol: OrderedList,
         li: ListItem,
+        em: Emphasis,
+        strong: Strong,
+        select: Select,
       }}
     >
       {markdown}
