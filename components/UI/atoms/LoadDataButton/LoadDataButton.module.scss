@@ -1,0 +1,21 @@
+.file__label {
+    display: inline-block;
+    position: relative;
+    padding: 18px 50px;
+    overflow: hidden;
+
+    border-radius: 5px;
+    border-radius: var(--radius-lg);
+
+    background-color: var(--primary-button-active);
+
+    color: var(--txt-white);
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+input[type='file'] {
+    display: none;
+}
