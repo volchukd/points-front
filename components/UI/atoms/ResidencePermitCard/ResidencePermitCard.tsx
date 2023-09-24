@@ -6,7 +6,7 @@ import classes from './ResidencePermitCard.module.scss';
 interface IProps {
   title: string;
   description: string;
-  cost: number;
+  cost: number | string;
   amountOfDays: string;
   requirements: string;
   details: string;

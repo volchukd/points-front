@@ -1,7 +1,24 @@
 import React from 'react';
 
-import classes from './ResidencePermit.module.scss';
+import { IResidencePermitCard } from '@/common/types/country';
+import { ResidencePermitCard } from '@/components/UI/atoms/ResidencePermitCard';
 
-export function ResidencePermit() {
-  return <div className={classes.residencePermit}>permit</div>;
+interface IProps {
+  residencePermitCard: IResidencePermitCard;
+}
+
+export function ResidencePermit({ residencePermitCard }: IProps) {
+  const { title, description, cost, amountOfDays, requirements } =
+    residencePermitCard;
+
+  return (
+    <ResidencePermitCard
+      title={title}
+      description={description}
+      cost={cost}
+      amountOfDays={amountOfDays}
+      requirements={requirements}
+      details="Подробнее о ВНЖ"
+    />
+  );
 }

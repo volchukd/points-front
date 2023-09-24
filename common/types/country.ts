@@ -1,6 +1,7 @@
 // Country Page
 
 export interface ICountry {
+  id: string;
   name: string;
   image: string;
   about: ICountryAbout;
