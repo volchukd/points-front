@@ -1,0 +1,13 @@
+.aboutCountryParameter {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+
+    padding: 12px;
+
+    border-radius: var(--radius-lg);
+
+    background-color: var(--background-white);
+}
