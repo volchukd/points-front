@@ -1,6 +1,7 @@
 .topNavBarLayout {
     display: flex;
-    position: absolute;
+    position: sticky;
+    z-index: 1;
     top: 0;
     right: 0;
     left: 0;
