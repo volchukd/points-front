@@ -35,6 +35,7 @@ export interface ISubquestGroup {
 }
 
 export interface ICountryCardInfo {
+  id: string;
   rent: number;
   country: string;
   weather: string;

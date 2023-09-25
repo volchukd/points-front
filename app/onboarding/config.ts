@@ -280,6 +280,7 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
 
 export const countriesInfo: ICountryCardInfo[] = [
   {
+    id: 'montenegro',
     country: 'Черногория',
     rent: 700,
     food: 600,
@@ -287,6 +288,7 @@ export const countriesInfo: ICountryCardInfo[] = [
     img: kazakhstan.src,
   },
   {
+    id: 'turkey',
     country: 'Турция',
     rent: 700,
     food: 600,
@@ -294,6 +296,7 @@ export const countriesInfo: ICountryCardInfo[] = [
     img: kazakhstan.src,
   },
   {
+    id: 'kazakhstan',
     country: 'Казахстан',
     rent: 700,
     food: 600,

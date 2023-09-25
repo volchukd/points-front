@@ -15,14 +15,15 @@ interface IProps {
 export function ChooseCountry({ countriesInfo }: IProps) {
   const router = useRouter();
 
-  const navigateToQuestions = () =>
-    router.replace('/onboarding/questions?step=0');
+  const navigateToQuestions = (countryId: string) =>
+    // router.replace('/onboarding/questions?step=0');
+    router.replace(`/onboarding/country?id=${countryId}`);
 
   const countriesList = countriesInfo.map((country) => (
     <CountryCard
       {...country}
-      key={country.country}
-      onClick={() => navigateToQuestions()}
+      key={country.id}
+      onClick={() => navigateToQuestions(country.id)}
     />
   ));
 

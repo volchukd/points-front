@@ -47,6 +47,7 @@ export function Dashboard() {
       <div className={classes.dashboard__stories}>
         <Slider elements={stories} />
       </div>
+      <button onClick={() => router.push('onboarding')}>onBoarding</button>
       <div className={classes.dashboard__quest}>
         {/* {countryId ? (
           <Quest
