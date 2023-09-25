@@ -1,0 +1,59 @@
+.progress {
+    display: flex;
+    justify-content: start;
+    width: 760px;
+
+    &__step {
+        display: flex;
+        position: relative;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    &__substeps {
+        display: flex;
+    }
+
+    &__point {
+        height: 16px;
+
+        background: var(--background-white);
+    }
+
+    &__title {
+        padding-right: 20px;
+    }
+}
+
+.progress__point_end {
+    position: absolute;
+    top: -7px;
+    right: -3px;
+    width: 32px;
+    height: 32px;
+    overflow: hidden;
+
+    border-radius: 16px;
+
+    text-align: center;
+}
+
+.progress__point_active {
+    background: var(--primary-blue);
+}
+
+.progress__point_passive {
+    background: var(--background-white);
+}
+
+.progress > .progress__step:first-child .progress__substeps {
+    overflow: hidden;
+
+    border-radius: 16px 0 0 16px;
+}
+
+.progress > .progress__step:last-child .progress__substeps {
+    overflow: hidden;
+
+    border-radius: 0 16px 16px 0;
+}

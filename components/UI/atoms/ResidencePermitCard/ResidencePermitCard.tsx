@@ -1,23 +1,23 @@
 import { Button } from '../Button';
 import { Text } from '../Text';
 
-import classes from './CardVNG.module.scss';
+import classes from './ResidencePermitCard.module.scss';
 
 interface IProps {
   title: string;
   description: string;
-  cost: number;
-  col: string;
+  cost: number | string;
+  amountOfDays: string;
   requirements: string;
   details: string;
   onClick?: () => void;
 }
 
-export function CardVNG({
+export function ResidencePermitCard({
   title,
   description,
   cost,
-  col,
+  amountOfDays,
   requirements,
   details,
   onClick,
@@ -31,7 +31,7 @@ export function CardVNG({
           <Text variant="h4">{`От ${cost} $`}</Text>
         </div>
         <div className={classes.card__information}>
-          <Text variant="h4">{col}</Text>
+          <Text variant="h4">{amountOfDays}</Text>
         </div>
       </div>
       <div className={classes.card__requirements}>
