@@ -1,4 +1,4 @@
-import { Text } from '../Text';
+import { Text } from '../../atoms/Text';
 
 import classes from './CountryCard.module.scss';
 

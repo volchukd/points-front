@@ -3,7 +3,7 @@ import { StoryObj, Meta } from '@storybook/react';
 import { NotificationCard } from './NotificationCard';
 
 const meta: Meta<typeof NotificationCard> = {
-  title: 'Atoms/NotificationCard',
+  title: 'Molecules/Data display/NotificationCard',
   component: NotificationCard,
 };
 

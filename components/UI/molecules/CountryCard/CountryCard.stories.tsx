@@ -4,7 +4,7 @@ import { CountryCard } from './CountryCard';
 import imgD from './img.jpg';
 
 const meta: Meta<typeof CountryCard> = {
-  title: 'Atoms/Data display/CountryCard',
+  title: 'Molecules/Data display/CountryCard',
   component: CountryCard,
 };
 
