@@ -10,7 +10,7 @@ interface IProps {
   onChange: (selectedOption: string) => void;
 }
 
-export function SegmentedСontrols({
+export function SegmentedControls({
   option1Text,
   option2Text,
   onChange,
