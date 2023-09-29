@@ -1,9 +1,10 @@
 import { StoryObj, Meta } from '@storybook/react';
 
-import { ResidencePermitInfo } from '@/components/UI/molecules/ResidencePermitInfo/ResidencePermitInfo';
+import { ResidencePermitInfo } from '@/components/UI/organisms/ResidencePermitInfo';
+import { residencePermitInfo } from '@/components/UI/organisms/ResidencePermitInfo/config';
 
 const meta: Meta<typeof ResidencePermitInfo> = {
-  title: 'Molecules/ResidencePermitInfo',
+  title: 'organisms/ResidencePermitInfo',
   component: ResidencePermitInfo,
 };
 
@@ -13,7 +14,6 @@ type Story = StoryObj<typeof ResidencePermitInfo>;
 
 export const Default: Story = {
   args: {
-    description: 'Удаленный доход от $1200',
-    hasIcon: false,
+    residencePermit: residencePermitInfo[0],
   },
 };
