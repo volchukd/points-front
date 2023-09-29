@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 
 import { Switch } from '../../atoms/Switch/Switch';
 
-import classes from './SegmentedСontrols.module.scss';
+import classes from './SegmentedControls.module.scss';
 
 interface IProps {
   option1Text: string;
