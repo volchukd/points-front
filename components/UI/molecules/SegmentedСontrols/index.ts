@@ -1,0 +1,1 @@
+export { SegmentedСontrols } from './SegmentedСontrols';
