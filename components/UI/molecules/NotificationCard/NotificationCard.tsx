@@ -1,9 +1,9 @@
 import cx from 'clsx';
 
-import { StatusIcon } from '../StatusIcon';
-import { Text } from '../Text';
+import { StatusIcon } from '../../atoms/StatusIcon';
+import { Text } from '../../atoms/Text';
 
-import type { Status } from '../StatusIcon/types';
+import type { Status } from '../../atoms/StatusIcon/types';
 
 import classes from './NotificationCard.module.scss';
 

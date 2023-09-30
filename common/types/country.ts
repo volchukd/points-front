@@ -10,7 +10,9 @@ export interface ICountry {
 
 // Residence permit detailed
 
-export interface IResidencePermitDetails {
+export interface IResidencePermitInfo {
+  id: string;
+  title: string;
   description: string;
   params: IResidencePermitParam[];
 }

@@ -2,12 +2,12 @@ import React from 'react';
 
 import { StoryObj, Meta } from '@storybook/react';
 
-import { Button } from '../Button';
+import { Button } from '../../atoms/Button';
 
 import { ContainerCard } from './ContainerCard';
 
 const meta: Meta<typeof ContainerCard> = {
-  title: 'Atoms/Data display/ContainerCard',
+  title: 'Molecules/Data display/ContainerCard',
   component: ContainerCard,
 };
 

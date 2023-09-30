@@ -1,6 +1,6 @@
 import cx from 'clsx';
 
-import { Text } from '../Text/Text';
+import { Text } from '../../atoms/Text/Text';
 
 import classes from './ContainerCard.module.scss';
 
