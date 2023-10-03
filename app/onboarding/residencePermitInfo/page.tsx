@@ -10,9 +10,9 @@ export default function Page() {
 
   const residencePermitId = searchParams.get('residence');
 
-  const currentResidencePermit = residencePermitInfo.find(
-    (permit) => permit.id === residencePermitId,
-  );
+  const currentResidencePermit =
+    residencePermitInfo.find((permit) => permit.id === residencePermitId) ??
+    residencePermitInfo[0];
 
   return <ResidencePermitInfo residencePermit={currentResidencePermit} />;
 }
