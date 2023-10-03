@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
 
+import { useRouter } from 'next/navigation';
+
 import { ICountry } from '@/common/types/country';
 import { SegmentedControls } from '@/components/UI/molecules/SegmentedControls';
 import { About } from '@/components/UI/organisms/Country/About';
@@ -25,12 +27,24 @@ export function Country({ id }: IProps) {
 }
 
 function CountryBlock(country: ICountry) {
-  const { image, name, residencePermits, about } = country;
-
   const [isAboutInfoVisible, setIsAboutInfoVisible] = useState(false);
 
+  const { id, image, name, residencePermits, about } = country;
+  const router = useRouter();
+
+  const residencePermitHandleClick = (residencePermitId: string) => {
+    router.push(
+      `/onboarding/residencePermitInfo?country=${id}&&residence=${residencePermitId}`,
+    );
+  };
+
   const residencePermitsList = residencePermits.map((residencePermit) => (
-    <ResidencePermit residencePermitCard={residencePermit} />
+    <ResidencePermit
+      residencePermitCard={residencePermit}
+      residencePermitHandleCLick={() =>
+        residencePermitHandleClick(residencePermit.id)
+      }
+    />
   ));
 
   return (

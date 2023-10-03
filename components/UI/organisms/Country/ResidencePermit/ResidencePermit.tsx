@@ -5,9 +5,13 @@ import { ResidencePermitCard } from '@/components/UI/atoms/ResidencePermitCard';
 
 interface IProps {
   residencePermitCard: IResidencePermitCard;
+  residencePermitHandleCLick: () => void;
 }
 
-export function ResidencePermit({ residencePermitCard }: IProps) {
+export function ResidencePermit({
+  residencePermitCard,
+  residencePermitHandleCLick,
+}: IProps) {
   const { title, description, cost, amountOfDays, requirements } =
     residencePermitCard;
 
@@ -19,6 +23,7 @@ export function ResidencePermit({ residencePermitCard }: IProps) {
       amountOfDays={amountOfDays}
       requirements={requirements}
       details="Подробнее о ВНЖ"
+      onClick={residencePermitHandleCLick}
     />
   );
 }

@@ -1,4 +1,5 @@
 import { ICountryCardInfo } from '@/common/types';
+import { IResidencePermitInfo } from '@/common/types/country';
 import { IFormQuestion, EFieldType } from '@/common/types/formTypes';
 import kazakhstan from '@/public/images/media/kazakhstan.png';
 
@@ -302,5 +303,96 @@ export const countriesInfo: ICountryCardInfo[] = [
     food: 600,
     weather: '+7/+27',
     img: kazakhstan.src,
+  },
+];
+
+export const residencePermitInfo: IResidencePermitInfo[] = [
+  {
+    id: 'digital',
+    title: 'Для цифровых качевников',
+    description: 'Для тех, кто планирует открывать бизнес в новой стране',
+    params: [
+      {
+        description: 'От $1400',
+      },
+      {
+        description: '1 - 2 мес',
+      },
+      {
+        description: 'Удаленный доход от $1200',
+      },
+      {
+        description: 'полный пакет документов',
+        icon: '💼',
+      },
+      {
+        description: 'все инстанции',
+        icon: '🏢',
+      },
+      {
+        description: 'откроем фирму',
+        icon: '📝',
+      },
+      {
+        description: 'откроем счет в банке',
+        icon: '💸',
+      },
+      {
+        description: 'подадим документы на ВНЖ',
+        icon: '🏡',
+      },
+      {
+        description: 'свяжем с проверенным бухгалтером',
+        icon: '🧑‍💼',
+      },
+      {
+        description: 'будем с вами рядом, если возникнут вопросы',
+        icon: '📱',
+      },
+    ],
+  },
+  {
+    id: 'doo',
+    title: 'Для тех, кто хочет открыть компанию',
+    description: 'Для тех, кто планирует открывать бизнес в новой стране',
+    params: [
+      {
+        description: 'От $1400',
+      },
+      {
+        description: '1 - 2 мес',
+      },
+      {
+        description: 'Удаленный доход от $1200',
+      },
+      {
+        description: 'полный пакет документов',
+        icon: '💼',
+      },
+      {
+        description: 'все инстанции',
+        icon: '🏢',
+      },
+      {
+        description: 'откроем фирму',
+        icon: '📝',
+      },
+      {
+        description: 'откроем счет в банке',
+        icon: '💸',
+      },
+      {
+        description: 'подадим документы на ВНЖ',
+        icon: '🏡',
+      },
+      {
+        description: 'свяжем с проверенным бухгалтером',
+        icon: '🧑‍💼',
+      },
+      {
+        description: 'будем с вами рядом, если возникнут вопросы',
+        icon: '📱',
+      },
+    ],
   },
 ];

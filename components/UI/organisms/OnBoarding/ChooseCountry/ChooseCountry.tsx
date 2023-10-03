@@ -16,8 +16,7 @@ export function ChooseCountry({ countriesInfo }: IProps) {
   const router = useRouter();
 
   const navigateToQuestions = (countryId: string) =>
-    // router.replace('/onboarding/questions?step=0');
-    router.push(`/onboarding/country?id=${countryId}`);
+    router.push(`/onboarding/country?country=${countryId}`);
 
   const countriesList = countriesInfo.map((country) => (
     <CountryCard
