@@ -3,8 +3,8 @@ import React from 'react';
 import { useRouter } from 'next/navigation';
 
 import { ICountryCardInfo } from '@/common/types';
-import { CountryCard } from '@/components/UI/atoms/CountryCard/CountryCard';
 import { Text } from '@/components/UI/atoms/Text';
+import { CountryCard } from '@/components/UI/molecules/CountryCard';
 
 import classes from './ChooseCountry.module.scss';
 
@@ -17,7 +17,7 @@ export function ChooseCountry({ countriesInfo }: IProps) {
 
   const navigateToQuestions = (countryId: string) =>
     // router.replace('/onboarding/questions?step=0');
-    router.replace(`/onboarding/country?id=${countryId}`);
+    router.push(`/onboarding/country?id=${countryId}`);
 
   const countriesList = countriesInfo.map((country) => (
     <CountryCard

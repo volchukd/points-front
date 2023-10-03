@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 
 import { ICountry } from '@/common/types/country';
-import { Button } from '@/components/UI/atoms/Button';
+import { SegmentedControls } from '@/components/UI/molecules/SegmentedControls';
 import { About } from '@/components/UI/organisms/Country/About';
 import { ResidencePermit } from '@/components/UI/organisms/Country/ResidencePermit';
 import { countries } from '@/components/UI/organisms/Country/config';
@@ -37,9 +37,10 @@ function CountryBlock(country: ICountry) {
     <>
       <img className={classes.country__image} src={image} alt={name} />
 
-      <Button
-        text="Переключить"
-        onClick={() => setIsAboutInfoVisible(!isAboutInfoVisible)}
+      <SegmentedControls
+        option1Text="Виды ВНЖ"
+        option2Text="О Стране"
+        onChange={() => setIsAboutInfoVisible(!isAboutInfoVisible)}
       />
 
       <div className={classes.country__content}>
