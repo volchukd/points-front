@@ -10,7 +10,13 @@
     background: var(--background-white);
 
     font-family: var(--font-main);
-    gap: 12px;
+    gap: 8px;
+
+    &__container {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
 
     &__wrapper {
         display: flex;
