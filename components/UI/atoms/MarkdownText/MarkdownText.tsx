@@ -1,6 +1,5 @@
 import React, { ReactNode } from 'react';
 
-import cx from 'clsx';
 import ReactMarkdown from 'react-markdown';
 import rehypeRaw from 'rehype-raw';
 import remarkGfm from 'remark-gfm';
@@ -39,13 +38,7 @@ function Strong({ children }: { children: ReactNode }) {
   return <strong className={classes.markdown__strong}>{children}</strong>;
 }
 function Select({ children }: { children: ReactNode }) {
-  return (
-    <select
-      className={cx(classes.markdown__select, classes.markdown__select_open)}
-    >
-      {children}
-    </select>
-  );
+  return <select className={classes.markdown__select}>{children}</select>;
 }
 
 export function MarkdownText({ markdown }: IProps) {

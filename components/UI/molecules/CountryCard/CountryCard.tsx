@@ -22,7 +22,6 @@ export function CountryCard({
   return (
     <button className={classes.card} onClick={onClick}>
       <Text variant="h3">{country}</Text>
-
       <div className={classes.card__wrapper}>
         <div className={classes.card__img}>
           <img src={img} alt="country" />

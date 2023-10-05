@@ -17,3 +17,15 @@
 .topNavBarLayout > *:last-child {
     margin: 0 auto;
 }
+
+@media (width >= 700px) {
+    .topNavBarLayout {
+        justify-content: start;
+
+        background-color: transparent;
+    }
+
+    .topNavBarLayout > *:last-child {
+        margin: 0;
+    }
+}
