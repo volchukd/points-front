@@ -29,10 +29,10 @@ export function ChooseCountry({ countriesInfo }: IProps) {
   return (
     <div className={classes.chooseCountry}>
       <Text as="h2" variant="h2">
-        Выберете страну
+        Давай начнем с выбора страны
       </Text>
 
-      {countriesList}
+      <div className={classes.chooseCountry__list}>{countriesList}</div>
     </div>
   );
 }

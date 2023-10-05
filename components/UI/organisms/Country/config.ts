@@ -53,6 +53,14 @@ export const countries: ICountry[] = [
         amountOfDays: '1 - 3 дня',
         requirements: 'Простые требования к документам',
       },
+      {
+        id: 'digital',
+        title: 'ВНЖ для цифровых кочевников',
+        description: 'Для тех, кто планирует открывать бизнес в новой стране',
+        cost: '300',
+        amountOfDays: '1 - 3 дня',
+        requirements: 'Простые требования к документам',
+      },
     ],
   },
 ];

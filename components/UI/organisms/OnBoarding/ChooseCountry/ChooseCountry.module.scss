@@ -6,3 +6,23 @@
 
     width: 100%;
 }
+
+.chooseCountry__list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+
+    width: 100%;
+}
+
+@media (width >= 700px) {
+    .chooseCountry {
+        gap: 32px;
+    }
+
+    .chooseCountry__list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}

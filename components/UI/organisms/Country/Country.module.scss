@@ -16,3 +16,33 @@
     flex-direction: column;
     gap: 16px;
 }
+
+.country__controls {
+    width: 100%;
+}
+
+@media (width >= 700px) {
+    .country {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 32px;
+    }
+
+    .country__image_none {
+        display: none;
+    }
+
+    .country__controls {
+        width: 460px;
+    }
+
+    .country__content {
+        display: grid;
+        grid-template-columns: repeat(3, auto);
+    }
+
+    .country__content_about {
+        width: 100%;
+    }
+}

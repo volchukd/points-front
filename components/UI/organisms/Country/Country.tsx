@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 
+import clsx from 'clsx';
 import { useRouter } from 'next/navigation';
 
 import { ICountry } from '@/common/types/country';
@@ -49,15 +50,27 @@ function CountryBlock(country: ICountry) {
 
   return (
     <>
-      <img className={classes.country__image} src={image} alt={name} />
-
-      <SegmentedControls
-        option1Text="Виды ВНЖ"
-        option2Text="О Стране"
-        onChange={() => setIsAboutInfoVisible(!isAboutInfoVisible)}
+      <img
+        className={clsx(classes.country__image, {
+          [classes.country__image_none]: !isAboutInfoVisible,
+        })}
+        src={image}
+        alt={name}
       />
 
-      <div className={classes.country__content}>
+      <div className={classes.country__controls}>
+        <SegmentedControls
+          option1Text="Виды ВНЖ"
+          option2Text="О Стране"
+          onChange={() => setIsAboutInfoVisible(!isAboutInfoVisible)}
+        />
+      </div>
+
+      <div
+        className={clsx(classes.country__content, {
+          [classes.country__content_about]: isAboutInfoVisible,
+        })}
+      >
         {isAboutInfoVisible ? (
           <About aboutCountry={about} />
         ) : (
