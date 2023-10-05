@@ -1,5 +1,5 @@
-import { Button } from '../Button';
-import { Text } from '../Text';
+import { Button } from '../../atoms/Button';
+import { Text } from '../../atoms/Text';
 
 import classes from './ResidencePermitCard.module.scss';
 
