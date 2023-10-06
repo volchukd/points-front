@@ -1,8 +1,7 @@
 import React from 'react';
 
 import { IResidencePermitCard } from '@/common/types/country';
-
-import { ResidencePermitCard } from '../../../molecules/ResidencePermitCard';
+import { ResidencePermitCard } from '@/components/UI/molecules/ResidencePermitCard';
 
 interface IProps {
   residencePermitCard: IResidencePermitCard;
