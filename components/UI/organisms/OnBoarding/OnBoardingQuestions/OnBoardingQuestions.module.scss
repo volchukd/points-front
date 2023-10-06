@@ -1,0 +1,12 @@
+.onBoardingQuestions {
+    width: 100%;
+    height: 100%;
+}
+
+@media (width >= 700px) {
+    .onBoardingQuestions {
+        width: 541px;
+
+        margin: 0 auto;
+    }
+}

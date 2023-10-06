@@ -1,0 +1,12 @@
+.field {
+    display: flex;
+    gap: 12px;
+
+    justify-content: flex-start;
+}
+
+.field__subField {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+}

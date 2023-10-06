@@ -28,7 +28,7 @@ export function ChooseCountry({ countriesInfo }: IProps) {
 
   return (
     <div className={classes.chooseCountry}>
-      <Text as="h2" variant="h2">
+      <Text as="h2" variant="h2" className={classes.chooseCountry__title}>
         Давай начнем с выбора страны
       </Text>
 

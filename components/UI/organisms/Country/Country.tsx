@@ -4,6 +4,7 @@ import clsx from 'clsx';
 import { useRouter } from 'next/navigation';
 
 import { ICountry } from '@/common/types/country';
+import { Text } from '@/components/UI/atoms/Text';
 import { SegmentedControls } from '@/components/UI/molecules/SegmentedControls';
 import { About } from '@/components/UI/organisms/Country/About';
 import { ResidencePermit } from '@/components/UI/organisms/Country/ResidencePermit';
@@ -41,6 +42,7 @@ function CountryBlock(country: ICountry) {
 
   const residencePermitsList = residencePermits.map((residencePermit) => (
     <ResidencePermit
+      key={residencePermit.id}
       residencePermitCard={residencePermit}
       residencePermitHandleCLick={() =>
         residencePermitHandleClick(residencePermit.id)
@@ -51,12 +53,14 @@ function CountryBlock(country: ICountry) {
   return (
     <>
       <img
-        className={clsx(classes.country__image, {
-          [classes.country__image_none]: !isAboutInfoVisible,
-        })}
+        className={clsx(classes.country__image, classes.country__image_none)}
         src={image}
         alt={name}
       />
+
+      <Text as="h2" variant="h2" className={classes.country__title}>
+        {name}
+      </Text>
 
       <div className={classes.country__controls}>
         <SegmentedControls
@@ -72,7 +76,7 @@ function CountryBlock(country: ICountry) {
         })}
       >
         {isAboutInfoVisible ? (
-          <About aboutCountry={about} />
+          <About image={image} countryName={name} aboutCountry={about} />
         ) : (
           residencePermitsList
         )}

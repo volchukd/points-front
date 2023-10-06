@@ -4,6 +4,13 @@
     gap: 24px;
 
     width: 100%;
+    height: calc(100vh - 16px);
+
+    padding-bottom: 16px;
+}
+
+.layout__progress {
+    padding: 0 16px;
 }
 
 .layout__content {
@@ -11,5 +18,24 @@
     flex-direction: column;
     gap: 24px;
 
+    height: 100%;
+
     padding: 0 16px;
+}
+
+@media (width >= 700px) {
+    .layout {
+        gap: 0;
+    }
+
+    .layout__progress {
+        width: 729px;
+        margin: 0 auto;
+
+        padding: 96px 0 0;
+    }
+
+    .layout__content {
+        padding: 64px 0 16px;
+    }
 }

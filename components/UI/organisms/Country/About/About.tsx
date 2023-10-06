@@ -7,12 +7,15 @@ import { AboutCountryParameter } from '@/components/UI/molecules/AboutCountryPar
 import classes from './About.module.scss';
 
 interface IProps {
+  image: string;
+  countryName: string;
   aboutCountry: ICountryAbout;
 }
 
-export function About({ aboutCountry }: IProps) {
+export function About({ image, countryName, aboutCountry }: IProps) {
   const parametersList = aboutCountry.parameters.map((aboutParameter) => (
     <AboutCountryParameter
+      key={aboutParameter.title}
       title={aboutParameter.title}
       parameter={aboutParameter.parameter}
     />
@@ -20,7 +23,17 @@ export function About({ aboutCountry }: IProps) {
 
   return (
     <div className={classes.about}>
-      <Text variant="large">{aboutCountry.description}</Text>
+      <div className={classes.about__content}>
+        <Text variant="large">{aboutCountry.description}</Text>
+
+        <img
+          className={classes.about__image}
+          width={372}
+          height={352}
+          src={image}
+          alt={countryName}
+        />
+      </div>
 
       <div className={classes.about__parameters}>{parametersList}</div>
     </div>

@@ -44,13 +44,17 @@ export function OnBoardingQuestionForm({
         onSubmit={handleSubmit((data) => formHandleSubmit(data))}
         className={classes.form}
       >
-        <Text as="h2" variant="h2">
-          {formQuestion.title}
-        </Text>
+        <div className={classes.form__content}>
+          <Text as="h2" variant="h2">
+            {formQuestion.title}
+          </Text>
 
-        <div className={classes.form__fields}>{formFields}</div>
+          <div className={classes.form__fields}>{formFields}</div>
+        </div>
 
-        <Button text="Далее" type="submit" />
+        <div className={classes.form__button}>
+          <Button text="Далее" type="submit" />
+        </div>
       </form>
     </FormProvider>
   );

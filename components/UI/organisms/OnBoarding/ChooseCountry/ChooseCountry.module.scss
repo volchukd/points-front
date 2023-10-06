@@ -16,9 +16,16 @@
     width: 100%;
 }
 
+.chooseCountry__title {
+    text-align: center;
+}
+
 @media (width >= 700px) {
     .chooseCountry {
+        max-width: 784px;
         gap: 32px;
+
+        margin: 0 auto;
     }
 
     .chooseCountry__list {

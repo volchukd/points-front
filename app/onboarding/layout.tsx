@@ -34,11 +34,11 @@ export default function OnBoardingLayout({ children }: IProps) {
     <div className={classes.layout}>
       <TopNavBar title="Переезд" onBack={() => onBack()} />
 
-      <div className={classes.layout__content}>
+      <div className={classes.layout__progress}>
         <ProgressBar progress={progress} transitionTime={0.25} />
-
-        {children}
       </div>
+
+      <div className={classes.layout__content}>{children}</div>
     </div>
   );
 }
