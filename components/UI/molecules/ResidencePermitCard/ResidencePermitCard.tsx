@@ -24,20 +24,26 @@ export function ResidencePermitCard({
 }: IProps) {
   return (
     <div className={classes.card}>
-      <Text variant="h3">{title}</Text>
-      <Text variant="large">{description}</Text>
-      <div className={classes.card__container}>
+      <div className={classes.card__main}>
+        <Text variant="h3">{title}</Text>
+        <Text variant="large">{description}</Text>
+      </div>
+
+      <div className={classes.card__parameters}>
         <div className={classes.card__wrapper}>
           <div className={classes.card__information}>
             <Text variant="h4">{`От ${cost} $`}</Text>
           </div>
+
           <div className={classes.card__information}>
             <Text variant="h4">{amountOfDays}</Text>
           </div>
         </div>
+
         <div className={classes.card__requirements}>
           <Text variant="h4">{requirements}</Text>
         </div>
+
         <Button text={details} variant="primary" onClick={onClick} />
       </div>
     </div>
