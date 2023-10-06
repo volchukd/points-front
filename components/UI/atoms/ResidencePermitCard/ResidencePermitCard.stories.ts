@@ -3,7 +3,7 @@ import { StoryObj, Meta } from '@storybook/react';
 import { ResidencePermitCard } from './ResidencePermitCard';
 
 const meta: Meta<typeof ResidencePermitCard> = {
-  title: 'Atoms/Data display/ResidencePermitCard',
+  title: 'Molecules/Data display/ResidencePermitCard',
   component: ResidencePermitCard,
 };
 
