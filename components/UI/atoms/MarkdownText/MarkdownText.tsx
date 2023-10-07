@@ -31,6 +31,15 @@ function UnorderedList({ children }: { children: ReactNode }) {
 function OrderedList({ children }: { children: ReactNode }) {
   return <ol className={classes.markdown__listOl}>{children}</ol>;
 }
+function Emphasis({ children }: { children: ReactNode }) {
+  return <em className={classes.markdown__em}>{children}</em>;
+}
+function Strong({ children }: { children: ReactNode }) {
+  return <strong className={classes.markdown__strong}>{children}</strong>;
+}
+function Select({ children }: { children: ReactNode }) {
+  return <select className={classes.markdown__select}>{children}</select>;
+}
 
 export function MarkdownText({ markdown }: IProps) {
   return (
@@ -45,6 +54,9 @@ export function MarkdownText({ markdown }: IProps) {
         ul: UnorderedList,
         ol: OrderedList,
         li: ListItem,
+        em: Emphasis,
+        strong: Strong,
+        select: Select,
       }}
     >
       {markdown}

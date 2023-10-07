@@ -2,21 +2,9 @@ import { StoryObj, Meta } from '@storybook/react';
 
 import { MarkdownText } from './MarkdownText';
 
-// const markdownText = `
-// # Заголовок 1
-// Это абзац текста.
-
-// ## Заголовок 2
-// - Элемент списка 1
-// - Элемент списка 2
-// - Элемент списка 3
-
-// ### Заголовок 3
-// 1. Элемент упорядоченного списка 1
-// 2. Элемент упорядоченного списка 2
-// 3. Элемент упорядоченного списка 3
-// `;
 const markdownText = `
+Обычный текст с **жирным** и _курсивом_.
+
 # Заголовок h1
 
 ## Заголовок h2
@@ -32,6 +20,12 @@ const markdownText = `
 - Пункт A
 - Пункт B
 - Пункт C
+
+<select>
+  <option value="1">Опция 1</option>
+  <option value="2">Опция 2</option>
+  <option value="3">Опция 3</option>
+</select>
 `;
 
 const meta: Meta<typeof MarkdownText> = {

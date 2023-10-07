@@ -1,0 +1,14 @@
+.switch {
+    width: 100%;
+    padding: 12px;
+
+    border-radius: 16px;
+
+    background: var(--background-white);
+
+    text-align: center;
+
+    &__selected {
+        background: var(--primary-blue);
+    }
+}

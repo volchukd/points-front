@@ -1,3 +1,5 @@
+import cx from 'clsx';
+
 import { Icon24Px } from '../Icon24Px';
 import { Text } from '../Text';
 
@@ -9,11 +11,20 @@ interface IProps {
   label: string;
   iconName: Icon24PxWithLabelName;
   color: Icon24PxWithLabelColor;
+  className?: string;
 }
 
-export function Icon24PxWithLabel({ iconName, label, color }: IProps) {
+export function Icon24PxWithLabel({
+  iconName,
+  label,
+  color,
+  className,
+}: IProps) {
+  const iconClassName = cx(classes.icon, {
+    [className as string]: !!className,
+  });
   return (
-    <div className={classes.icon}>
+    <div className={iconClassName}>
       <Icon24Px name={iconName} color={color} />
       <Text color={color} variant="menu">
         {label}

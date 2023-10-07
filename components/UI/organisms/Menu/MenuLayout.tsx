@@ -1,3 +1,7 @@
+import { useEffect, useState } from 'react';
+
+import Logo from './logo.png';
+
 import classes from './MenuLayout.module.scss';
 
 interface IProps {
@@ -5,8 +9,25 @@ interface IProps {
 }
 
 export function MenuLayout({ children }: IProps) {
+  const [isScreenWide, setIsScreenWide] = useState<boolean>(
+    window.innerWidth > 700,
+  );
+  useEffect(() => {
+    const updateIsScreenWide = () => {
+      setIsScreenWide(window.innerWidth > 700);
+    };
+
+    window.addEventListener('resize', updateIsScreenWide);
+
+    return () => {
+      window.removeEventListener('resize', updateIsScreenWide);
+    };
+  }, []);
   return (
     <nav className={classes.menuLayout}>
+      {isScreenWide && (
+        <img src={Logo.src} alt="logo" className={classes.menuLayout__img} />
+      )}
       <ul className={classes.menuLayout__list}>
         {children.map((child, i) => (
           <li key={i}>{child}</li> // eslint-disable-line
