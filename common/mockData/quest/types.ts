@@ -3,20 +3,9 @@
 export interface ITask {
   id: string;
   title: string;
+  type: 'text' | 'file';
   content: string; // тут типо markdown
 }
-
-export type ITaskProgress =
-  | {
-      taskId: string;
-      status: 'finished' | 'inProcess' | 'rejected';
-    }
-  | {
-      taskId: string;
-      status: 'inProcessWithSpecificDate';
-      specificDate: string;
-      specificDateInfo: string;
-    };
 
 export interface ISubquest {
   id: string;
@@ -35,3 +24,15 @@ export interface IQuest {
   title: string;
   subquestGroups: ISubquestGroup[];
 }
+
+export type ITaskProgress =
+  | {
+      taskId: string;
+      status: 'finished' | 'inProcess' | 'rejected';
+    }
+  | {
+      taskId: string;
+      status: 'inProcessWithSpecificDate';
+      specificDate: string;
+      specificDateInfo: string;
+    };
