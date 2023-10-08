@@ -6,7 +6,7 @@ import classes from './Subquest.module.scss';
 interface IProps {
   title: string;
   state: React.ReactNode;
-  onClick: () => void;
+  onClick?: () => void;
 }
 
 export function Subquest({ title, state, onClick }: IProps) {

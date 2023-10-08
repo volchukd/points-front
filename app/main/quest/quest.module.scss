@@ -1,0 +1,15 @@
+.questWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+
+    padding: 24px var(--spacing-lg) 80px;
+}
+
+.subquestsWrapper {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    margin-top: 16px;
+}

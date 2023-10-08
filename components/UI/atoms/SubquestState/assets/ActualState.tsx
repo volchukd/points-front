@@ -3,8 +3,8 @@ import React from 'react';
 import { Text } from '@/components/UI/atoms/Text/Text';
 
 interface IProps {
-  amountOfDoneTasks?: string;
-  amountOfTasksToDo?: string;
+  amountOfDoneTasks?: number | string;
+  amountOfTasksToDo?: number | string;
 }
 
 export function ActualState({

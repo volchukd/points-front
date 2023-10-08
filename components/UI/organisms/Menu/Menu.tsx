@@ -21,15 +21,25 @@ export function Menu() {
       {links.map((link) => (
         <Link key={link.label} href={link.href} style={textDecorationStyle}>
           <Icon24PxWithLabel
+            className={classes.menu}
             iconName={link.iconName}
             label={link.label}
-            color={
-              pathname?.startsWith(link.href) ? 'primaryGradient' : 'gray20'
-            }
-            className={classes.menu}
+            color={isActive(link.href, pathname) ? 'primaryGradient' : 'gray20'}
           />
         </Link>
       ))}
     </MenuLayout>
   );
+}
+
+function isActive(linkHref: string, currentHref: string) {
+  if (linkHref === '/main' && currentHref === '/main') {
+    return true;
+  }
+
+  if (linkHref !== '/main' && currentHref?.startsWith(linkHref)) {
+    return true;
+  }
+
+  return false;
 }

@@ -28,7 +28,7 @@ export function LoadDataButton({ label, onChange }: IProps) {
           type="file"
           ref={fileInputRef}
           onChange={handleInputChange}
-          className={classes.file__input}
+          className={classes.input}
           multiple
         />
         <Text variant="button" color="inherit">

@@ -26,7 +26,7 @@ export function SubquestCard({
     if (progress > 0) {
       return (
         <div
-          className={classNames(
+          className={cn(
             classes.subquestCard__state,
             classes.subquestCard__state_progress,
           )}

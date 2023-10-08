@@ -3,7 +3,7 @@ import {
   mediaCardsActual,
   mediaCardsmontenegro,
   mediaCardsAll,
-} from '@/common/mockData';
+} from '@/common/mockData.old';
 
 import { MediaBlock } from './MediaBlock';
 

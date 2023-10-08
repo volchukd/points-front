@@ -9,6 +9,8 @@
 
     background-color: var(--background-white);
 
+    text-align: start;
+
     cursor: pointer;
 }
 
@@ -19,6 +21,8 @@
 .task__content {
     display: flex;
     justify-content: space-between;
+    gap: 12px;
+
     width: 100%;
 }
 

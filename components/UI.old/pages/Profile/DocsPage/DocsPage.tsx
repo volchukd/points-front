@@ -3,8 +3,8 @@
 import { useRouter } from 'next/navigation';
 import React from 'react';
 
-import { addDocumentData } from '@/common/mockData/Profile/AddDocuments';
-import { documentData } from '@/common/mockData/Profile/Documents';
+import { addDocumentData } from '@/common/mockData.old/Profile/AddDocuments';
+import { documentData } from '@/common/mockData.old/Profile/Documents';
 import { Header } from '@/components/UI.old/composite/Header';
 import {
   ActionButton,
