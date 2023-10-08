@@ -1,0 +1,12 @@
+.residencePermitInfo {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+@media (width >= 700px) {
+    .residencePermitInfo {
+        width: 522px;
+        margin: 0 auto;
+    }
+}

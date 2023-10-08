@@ -1,6 +1,6 @@
 'use client';
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 
@@ -18,15 +18,9 @@ interface IProps {
 }
 
 export default function OnBoardingLayout({ children }: IProps) {
-  const pathname = usePathname();
   const router = useRouter();
-  const searchParams = useSearchParams();
 
-  const activeStep = +`${searchParams.get('step') ?? 0}`;
-
-  const progress = pathname.includes(EOnBoardingNavLinks.chooseCountry)
-    ? 0
-    : 100 / (nestedFormQuestionsArr.length / (activeStep + 1));
+  const { progress } = useGetProgress();
 
   const onBack = () => router.back();
 
@@ -41,4 +35,37 @@ export default function OnBoardingLayout({ children }: IProps) {
       <div className={classes.layout__content}>{children}</div>
     </div>
   );
+}
+
+function useGetProgress() {
+  const [progress, setProgress] = useState(0);
+
+  const searchParams = useSearchParams();
+
+  const pathname = usePathname();
+
+  useEffect(() => {
+    // questions length + country choose + residence permit choose
+    const baseProgressStep = 100 / (nestedFormQuestionsArr.length + 2);
+
+    const activeQuestionStep = +`${searchParams.get('step') ?? 0}`;
+
+    if (
+      pathname.includes(EOnBoardingNavLinks.chooseCountry) ||
+      pathname.includes(EOnBoardingNavLinks.chooseResidencePermit)
+    ) {
+      setProgress(baseProgressStep);
+    }
+
+    if (pathname.includes(EOnBoardingNavLinks.questions)) {
+      const questionsProgress =
+        baseProgressStep * 2 + baseProgressStep * activeQuestionStep;
+
+      setProgress(questionsProgress);
+    }
+  }, [pathname, searchParams]);
+
+  return {
+    progress,
+  };
 }
