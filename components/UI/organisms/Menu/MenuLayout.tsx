@@ -24,6 +24,7 @@ export function MenuLayout({ children }: IProps) {
       window.removeEventListener('resize', updateIsScreenWide);
     };
   }, []);
+
   return (
     <nav className={classes.menuLayout}>
       {isScreenWide && (
