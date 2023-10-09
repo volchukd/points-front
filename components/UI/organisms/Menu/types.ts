@@ -4,4 +4,5 @@ export interface ILinkData {
   label: string;
   iconName: Icon24PxWithLabelName;
   href: string;
+  paths: string[];
 }

@@ -16,6 +16,8 @@ export function Menu() {
     textDecoration: 'none',
   };
 
+  const activePath = getActive(pathname);
+
   return (
     <MenuLayout>
       {links.map((link) => (
@@ -24,7 +26,11 @@ export function Menu() {
             className={classes.menu}
             iconName={link.iconName}
             label={link.label}
-            color={isActive(link.href, pathname) ? 'primaryGradient' : 'gray20'}
+            color={
+              link.paths.find((path) => path === activePath)
+                ? 'primaryGradient'
+                : 'gray20'
+            }
           />
         </Link>
       ))}
@@ -32,14 +38,28 @@ export function Menu() {
   );
 }
 
-function isActive(linkHref: string, currentHref: string) {
-  if (linkHref === '/main' && currentHref === '/main') {
-    return true;
+function getActive(currentPath: string) {
+  const actives: string[] = [];
+
+  links.forEach((link) => {
+    link.paths.forEach((path) => {
+      if (currentPath.startsWith(path)) {
+        actives.push(path);
+      }
+    });
+  });
+
+  let mostSpecific = actives[0];
+  let { length } = mostSpecific;
+
+  for (let i = 1; i < actives.length; i += 1) {
+    const item = actives[i];
+
+    if (item.length > length) {
+      mostSpecific = item;
+      length = item.length;
+    }
   }
 
-  if (linkHref !== '/main' && currentHref?.startsWith(linkHref)) {
-    return true;
-  }
-
-  return false;
+  return mostSpecific;
 }

@@ -4,11 +4,14 @@ import { useState } from 'react';
 
 import { notFound, useRouter } from 'next/navigation';
 
-import { tasks } from '@/common/mockData/quest';
+import { useQuestProgress } from '@/common/hooks/useQuestProgress';
+import { tasks, subquests } from '@/common/mockData/quest';
+import { ITaskProgress } from '@/common/mockData/quest/types';
 import { Button } from '@/components/UI/atoms/Button';
 import { LoadDataButton } from '@/components/UI/atoms/LoadDataButton';
 import { MarkdownText } from '@/components/UI/atoms/MarkdownText';
 import { Text } from '@/components/UI/atoms/Text';
+import { NotificationCard } from '@/components/UI/molecules/NotificationCard';
 import { TopNavBar } from '@/components/UI/molecules/TopNavBar';
 
 import classes from './task.module.scss';
@@ -22,6 +25,8 @@ interface IProps {
 export default function TaskPage({ params: { taskId } }: IProps) {
   const router = useRouter();
 
+  const { progress, addProgressItem } = useQuestProgress();
+
   const [file, setFile] = useState<File>();
 
   const task = tasks.find(({ id }) => id === taskId);
@@ -30,18 +35,51 @@ export default function TaskPage({ params: { taskId } }: IProps) {
     notFound();
   }
 
+  const taskProgress = progress.find((item) => item.taskId === taskId);
+
+  const subquest = subquests.find((item) => item.tasks.has(task.id));
+
   const uploadFile = (selectedFiles: File[]) => {
     setFile(selectedFiles[0]);
   };
 
   const done = () => {
-    console.log('done');
+    if (!subquest) {
+      return;
+    }
+
+    if (taskProgress) {
+      router.push(`/main/subquest/${subquest.id}`);
+      return;
+    }
+
+    if (file) {
+      addProgressItem({
+        taskId: task.id,
+        status: 'inProcess',
+      });
+    } else {
+      addProgressItem({
+        taskId: task.id,
+        status: 'finished',
+      });
+    }
+
+    router.push(`/main/subquest/${subquest.id}`);
   };
 
   return (
     <div>
       <TopNavBar title={task.title} onBack={() => router.back()} />
       <div className={classes.wrapper}>
+        {taskProgress?.status === 'inProcess' && (
+          <NotificationCard
+            status="inProcess"
+            title="Документ находится на проверке"
+            description="Необходимо дождаться завершения процесса обработки"
+          />
+        )}
+
         <MarkdownText markdown={task.content} />
 
         {file !== undefined && (
@@ -50,15 +88,28 @@ export default function TaskPage({ params: { taskId } }: IProps) {
           </div>
         )}
 
-        {task.type === 'file' && !file ? (
-          <LoadDataButton
-            label="Добавить фото документа"
-            onChange={uploadFile}
-          />
-        ) : (
-          <Button text="Готово" onClick={done} />
+        {checkDone(
+          taskProgress,
+          task.type === 'file' &&
+            !file &&
+            taskProgress?.status !== 'inProcess' ? (
+            <LoadDataButton
+              label="Добавить фото документа"
+              onChange={uploadFile}
+            />
+          ) : (
+            <Button text="Готово" onClick={done} />
+          ),
         )}
       </div>
     </div>
   );
+}
+
+function checkDone(progress: ITaskProgress | undefined, node: React.ReactNode) {
+  if (progress?.status === 'finished') {
+    return null;
+  }
+
+  return node;
 }

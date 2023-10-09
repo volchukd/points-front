@@ -4,7 +4,9 @@
 
 import { useRouter } from 'next/navigation';
 
-import { quests, subquests, tasksProgress } from '@/common/mockData/quest';
+import { useQuestProgress } from '@/common/hooks/useQuestProgress';
+import { quests, subquests } from '@/common/mockData/quest';
+import type { ITaskProgress } from '@/common/mockData/quest/types';
 import { SubquestState } from '@/components/UI/atoms/SubquestState';
 import { Text } from '@/components/UI/atoms/Text';
 import { Subquest } from '@/components/UI/molecules/Subquest';
@@ -17,13 +19,15 @@ export default function Quests() {
 
   const quest = quests[0];
 
+  const { progress } = useQuestProgress();
+
   const data = {
     id: quest.id,
     title: quest.title,
     subquestGroups: quest.subquestGroups.map((subquestGroup) => ({
       id: subquestGroup.id,
       title: subquestGroup.title,
-      subquests: getSubquests(subquestGroup.subquests),
+      subquests: getSubquests(subquestGroup.subquests, progress),
     })),
   };
 
@@ -59,12 +63,12 @@ export default function Quests() {
   );
 }
 
-function getSubquests(ids: Set<string>) {
+function getSubquests(ids: Set<string>, progress: ITaskProgress[]) {
   return subquests
     .filter((subquest) => ids.has(subquest.id))
     .map((subquest) => ({
       ...subquest,
-      progress: tasksProgress.reduce(
+      progress: progress.reduce(
         (acc, task) =>
           subquest.tasks.has(task.taskId) && task.status === 'finished'
             ? acc + 1
