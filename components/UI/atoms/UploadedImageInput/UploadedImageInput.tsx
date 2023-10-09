@@ -3,33 +3,34 @@ import { useEffect, useState } from 'react';
 import classes from './UploadedImageInput.module.scss';
 
 interface IProps {
-  imageFile: File[];
-  onChange: (newImageFiles: File[]) => void;
+  imageFile: File | null;
+  onChange: (newImageFile: File | null) => void;
 }
 
 export function UploadedImageInput({ imageFile, onChange }: IProps) {
-  const [currentImage, setCurrentImage] = useState<File | null>(null);
+  const [objectUrl, setObjectUrl] = useState<string | null>(null);
 
-  const handleClick = (file: File) => {
-    onChange([file]);
-    setCurrentImage(file);
+  const handleClick = () => {
+    onChange(imageFile);
   };
 
-  useEffect(
-    () => () => {
-      if (currentImage) {
-        URL.revokeObjectURL(URL.createObjectURL(currentImage));
-      }
-    },
-    [currentImage],
-  );
-  return (
+  useEffect(() => {
+    if (imageFile) {
+      const url = URL.createObjectURL(imageFile);
+      setObjectUrl(url);
+
+      return () => {
+        URL.revokeObjectURL(url);
+      };
+    }
+    return () => {};
+  }, [imageFile]);
+
+  return objectUrl ? (
     <div className={classes.container}>
-      {imageFile.map((file, index) => (
-        <button key={file.name} onClick={() => handleClick(file)}>
-          <img src={URL.createObjectURL(file)} alt={`uploaded ${index}`} />
-        </button>
-      ))}
+      <button onClick={handleClick}>
+        <img src={objectUrl} alt="uploaded" />
+      </button>
     </div>
-  );
+  ) : null;
 }

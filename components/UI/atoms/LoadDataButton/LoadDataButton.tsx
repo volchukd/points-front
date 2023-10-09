@@ -6,7 +6,7 @@ import classes from './LoadDataButton.module.scss';
 
 type IProps = {
   label: string;
-  onChange: (selectedFiles: File[]) => void;
+  onChange: (selectedFiles: File[] | null) => void;
 };
 
 export function LoadDataButton({ label, onChange }: IProps) {
