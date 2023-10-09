@@ -1,0 +1,506 @@
+*   ff4c12a 2023-10-06 | fix(TopNavBarLayout): fix TopNavBarLayout styles (HEAD -> feat/MD-105-design-system, origin/feat/MD-105-design-system) [Kristina Manatskay]
+[31m|[m[32m\[m  
+[31m|[m * a16b2ea 2023-10-05 | fix(DesignKit): moved ResidencePermitCard to molecules [volchukd]
+[31m|[m * e8d77ba 2023-10-04 | fix(TopNavBarLayout): fix TopNavBarLayout styles [Kristina Manatskay]
+* [32m|[m 7b9488b 2023-10-06 | fix(TopNavBarLayout): fix TopNavBarLayout styles [Kristina Manatskay]
+[32m|[m[32m/[m  
+* d9e3fbc 2023-10-04 | fix(ResidencePermitCard): PD-59 fix card styles [Kristina Manatskay]
+*   d51eb46 2023-10-04 | Merge branch 'feat/MD-105-design-system' of https://github.com/POINTS-TEAM/points-frontend into feat/MD-105-design-system [Kristina Manatskay]
+[33m|[m[34m\[m  
+[33m|[m * cb0a28c 2023-10-04 | fix(CountryCard): PD-59 fix card styles [Kristina Manatskay]
+* [34m|[m de5c4ba 2023-10-04 | fix(CountryCard): PD-59 fix card styles [Kristina Manatskay]
+[34m|[m[34m/[m  
+* 7e713f7 2023-10-04 | fix(MarkdownText): PD-79 add padding [Kristina Manatskay]
+* 44994ed 2023-10-04 | fix: PD-67 review correction [Kristina Manatskay]
+* 0ac9fad 2023-10-04 | fix: PD-72 add logo for desktop menu [Kristina Manatskay]
+* 0028830 2023-09-29 | fieat(SegementedControls): fix name SegmentedControls [volchukd]
+* 942f0cb 2023-09-29 | fieat(SegementedControls): fix name SegmentedControls [volchukd]
+* 1779e12 2023-09-29 | fix: PD-99 fix style SegmentedСontrols [Kristina Manatskay]
+*   a9358e8 2023-09-29 | Merge branch 'feat/MD-105-design-system' of https://github.com/POINTS-TEAM/points-frontend into feat/MD-105-design-system [Kristina Manatskay]
+[35m|[m[36m\[m  
+[35m|[m * 5957707 2023-09-25 | feat(ResidencePermitInfo): PD-89 added ReisdencePermitInfo organism [volchukd]
+* [36m|[m a5e2924 2023-09-29 | feat: PD-99 add component SegmentedСontrols [Kristina Manatskay]
+[36m|[m[36m/[m  
+* f67ed61 2023-09-25 | fead: PD-100 add component Switch [Kristina Manatskay]
+* a02a91e 2023-09-25 | fix: move cards into molecules [Kristina Manatskay]
+*   4c88fd8 2023-09-25 | Merge branch 'feat/MD-105-design-system' of https://github.com/POINTS-TEAM/points-frontend into feat/MD-105-design-system [Kristina Manatskay]
+[1;31m|[m[1;32m\[m  
+[1;31m|[m * a1965ed 2023-09-25 | feat(uiKit): fix TopNavBarLayout position [volchukd]
+[1;31m|[m * fcc7fbe 2023-09-24 | feat(country): PD-81 added full country organism [volchukd]
+[1;31m|[m * 34ecc55 2023-09-24 | feat(Country): PD-81: added AboutCountryParameter [volchukd]
+[1;31m|[m * a0ce13f 2023-09-24 | feat(CountryOrganism): PD-81 added types and templates for Country Organism [volchukd]
+[1;31m|[m * 09304fc 2023-09-23 | feat(designKit): PD-80 added Residence permit info card [volchukd]
+[1;31m|[m * 63bd802 2023-09-22 | feat(types): added types for Quest [volchukd]
+* [1;32m|[m 9389284 2023-09-25 | fix: PD-72 adapt menu for pc [Kristina Manatskay]
+[1;32m|[m[1;32m/[m  
+*   4514a05 2023-09-21 | feat: add component LoadDataButton [Kristina Manatskay]
+[1;33m|[m[1;34m\[m  
+[1;33m|[m * 4462e0c 2023-09-20 | fix(ProgressPoints): PD-71 unset a property [Kristina Manatskay]
+* [1;34m|[m 54b066a 2023-09-21 | feat: add component LoadDataButton [Kristina Manatskay]
+* [1;34m|[m 4197fb8 2023-09-20 | fix(ProgressPoints): PD-71 unset a property [Kristina Manatskay]
+[1;34m|[m[1;34m/[m  
+*   5b9b7a3 2023-09-20 | Merge branch 'feat/MD-105-design-system' of https://github.com/POINTS-TEAM/points-frontend into feat/MD-105-design-system [Kristina Manatskay]
+[1;35m|[m[1;36m\[m  
+[1;35m|[m * dc43a71 2023-09-19 | refactor(TopNavBar): PD-83 update styles [Nikita]
+[1;35m|[m * 17d99cc 2023-09-18 | refactor(Quest): PD-82 rewrite Subquest and SubquestState [Nikita]
+[1;35m|[m * 1eadcd6 2023-09-18 | feat(Quest): PD-82 refactor Task [Nikita]
+* [1;36m|[m 64ca536 2023-09-20 | fix(ResidencePermitCard): PD-59 change CardVNG to ResidencePermitCard [Kristina Manatskay]
+* [1;36m|[m 87ff8dc 2023-09-20 | fix(MarkdownText): PD-79 add Emphasis, Strong, Select in MarkdownText [Kristina Manatskay]
+* [1;36m|[m 9afdd13 2023-09-20 | fix(ResidencePermitCard): PD-57 fix indents, change name in ResidencePermitCard [Kristina Manatskay]
+* [1;36m|[m e7125a2 2023-09-20 | fix(CountryCard): PD-57 fix indents in CountryCard [Kristina Manatskay]
+[1;36m|[m[1;36m/[m  
+* 601aacf 2023-09-16 | fead(MarkdownText): PD-79  added atoms MarkdownText [Kristina Manatskay]
+* bb8a9c9 2023-09-16 | fix(ProgressPoints): PD-71 delete unnecessary class [Kristina Manatskay]
+* 97eb817 2023-09-16 | fix(ProgressPoints): PD-71 add icon, fix component [Kristina Manatskay]
+* e65a428 2023-09-12 | fead(ProgressPoints): PD-71 added atoms ProgressPoints [Kristina Manatskay]
+* 111d95c 2023-09-10 | fead(NotificationCard): PD-65 added atoms NotificationCard [Kristina Manatskay]
+* 4e669c2 2023-09-10 | fead(CountryCard): PD-57 added atoms CountryCard [Kristina Manatskay]
+* 00b71e9 2023-09-10 | fead(CardVNG): PD-59 added atoms CardVNG [Kristina Manatskay]
+* 32d45f4 2023-09-06 | fix(Textarea): PD-48 fix layout of style properties [Kristina Manatskay]
+*   65ad5d0 2023-09-06 | Merge branch 'feat/MD-105-design-system' of https://github.com/POINTS-TEAM/points-frontend into feat/MD-105-design-system [Kristina Manatskay]
+[31m|[m[32m\[m  
+[31m|[m * 86b5bf0 2023-08-27 | Merge branch develop [Nikita]
+* [32m|[m 4117c45 2023-09-06 | fix(Textarea): PD-48 add character limit [Kristina Manatskay]
+* [32m|[m b3db01b 2023-09-06 | feat(Textarea): PD-48 added atoms textarea [Kristina Manatskay]
+[32m|[m[32m/[m  
+* f9fd0de 2023-08-02 | fix(RadioButton): change default storybook background [Nikita]
+* 375dd52 2023-08-02 | add points backgroud to storybook [Nikita]
+*   aa92efa 2023-08-02 | Merge branch 'feat/MD-105-design-system' of https://github.com/POINTS-TEAM/points-frontend into feat/MD-105-design-system [Nikita]
+[33m|[m[34m\[m  
+[33m|[m * 7dd8254 2023-07-27 | feat(subTask): PD-36 changed subtask styles to use in desktop [volchukd]
+[33m|[m * a3d4b1c 2023-07-25 | feat(Task): PD-38 added molecules task [volchukd]
+[33m|[m * 0451e74 2023-07-23 | feat(subtask): PD-21 added SubTask Component [volchukd]
+[33m|[m * a8806c9 2023-07-23 | feat(subtask): PD-21 added SubTaskState and fix button font in Text component [volchukd]
+* [34m|[m da7f418 2023-08-02 | update project name in package.json [Nikita]
+* [34m|[m 63d34ee 2023-08-02 | refactor storybook folders [Nikita]
+* [34m|[m 43a0722 2023-08-02 | feat(uikit): PD-54 add FieldBackground [Nikita]
+* [34m|[m cc5b269 2023-07-29 | refactor(Notification): add iconColor [Nikita]
+* [34m|[m 0ab39c7 2023-07-29 | refactor(InputLabel): use Text component [Nikita]
+* [34m|[m 5b56cb3 2023-07-29 | refactor(eslint): off label-has-associated-control [Nikita]
+* [34m|[m 56d2a86 2023-07-29 | feat(styles): update reset.css [Nikita]
+* [34m|[m edb3e29 2023-07-29 | feat(icons): add inherit color [Nikita]
+* [34m|[m 2c63d9a 2023-07-29 | refactor(Text): change default color to black [Nikita]
+* [34m|[m 73d4f2f 2023-07-29 | refactor(InputCheckbox): chane styles and logic [Nikita]
+* [34m|[m 43702e2 2023-07-29 | fix(RadioButton): add checked prop [Nikita]
+* [34m|[m c84ec8c 2023-07-29 | refactor(RadioButton): change styles and logic [Nikita]
+* [34m|[m 0eaacaf 2023-07-29 | refactor(PlusMinus): change styles and logic [Nikita]
+* [34m|[m a4d66b3 2023-07-23 | downgrade storybook version [Nikita]
+* [34m|[m 08a6834 2023-07-23 | feat(uikit): PD-53 add Slider [Nikita]
+* [34m|[m af08f66 2023-07-23 | feat(uikit): PD-18 add TopNavBar [Nikita]
+* [34m|[m b49c008 2023-07-23 | refactor Button and Text [Nikita]
+* [34m|[m ecb4e33 2023-07-22 | feat(Menu): PD-51 add menu [Nikita]
+* [34m|[m f8e000b 2023-07-22 | feat(Menu): PD-51 add Icon24PxWithLabel [Nikita]
+* [34m|[m d4ae012 2023-07-22 | feat(StatusIcon): add new status [Nikita]
+* [34m|[m 14e8609 2023-07-22 | update storybook [Nikita]
+* [34m|[m ba2747d 2023-07-22 | refactor(Text) [Nikita]
+[34m|[m[34m/[m  
+* dea0382 2023-07-11 | fix(uikit): rename ts to tsx file [Krima222]
+* 50ad234 2023-07-11 | fix(uikit): PD-44 fix storyBook [Krima222]
+* 763aabe 2023-07-11 | fix(uikit): PD-43 fix storyBook [Krima222]
+* de38732 2023-07-11 | fix(uikit): PD-11 fix storyBook [Krima222]
+* f075f01 2023-07-11 | fix(uikit): PD-45 fix storyBook [Krima222]
+* 594b6d8 2023-07-11 | fix(uikit): PD-49 fix storyBook [Krima222]
+* 1e059be 2023-07-11 | fix(uikit): PD-6 fix storyBook [Krima222]
+* b0525bb 2023-07-11 | fix(uikit): PD-45 add onClick event,change to input radio,add lable [Krima222]
+* 6a1880d 2023-07-11 | fix(uikit): PD-43 add onClick event [Krima222]
+* cce6d1f 2023-07-11 | fix(uikit): PD-43 add label, add icon for after el [Krima222]
+* dc9e0bc 2023-07-10 | fix(uikit): PD-49 add descriptions only if needed [Krima222]
+* cab43ac 2023-07-10 | fix(uikit): PD-44 add logic, remove PlusMinus component, add ready-made icons [Krima222]
+* a1c6441 2023-07-09 | fix(uikit): PD-6 fix color [Krima222]
+* 1b30c22 2023-07-09 | fix(uikit): PD-11 limit tags to text, add maxLines, fix colors, add font [Krima222]
+* 66e3f0a 2023-07-07 | feat(uikit): PD-43 add atom Checkbox [Krima222]
+* c6c432f 2023-07-07 | feat(uikit): PD-44 add atom PlusMinus, PlusMinusButton [Krima222]
+*   e524c03 2023-07-06 | Merge branch 'feat/MD-105-design-system' of https://github.com/POINTS-TEAM/points-frontend into feat/MD-105-design-system [Krima222]
+[35m|[m[36m\[m  
+[35m|[m * 1b602c6 2023-07-06 | feat(uikit): PD-24 add StoryCard [Nikita]
+[35m|[m * b71aca4 2023-07-06 | fix(storybook): add alias support to storybook [Nikita]
+[35m|[m * e9e5529 2023-07-06 | feat(uikit): PD-26 add UnviewedIndicator [Nikita]
+[35m|[m *   ed4fe9d 2023-07-06 | Merge branch 'feat/MD-105-design-system' of https://github.com/POINTS-TEAM/points-frontend into feat/MD-105-design-system [Nikita]
+[35m|[m [1;31m|[m[1;32m\[m  
+[35m|[m * [1;32m|[m c6d5c73 2023-07-06 | feat(uikit): PD-16 add ProgressBar [Nikita]
+* [1;32m|[m [1;32m|[m 10aacf1 2023-07-06 | fix(uikit): PD-6 change color props value [Krima222]
+* [1;32m|[m [1;32m|[m 154d4d8 2023-07-06 | fix(uikit): PD-49 change color props value [Krima222]
+* [1;32m|[m [1;32m|[m 39d2787 2023-07-06 | fix(uikit): correct file name, add unselect style [Krima222]
+* [1;32m|[m [1;32m|[m dff234d 2023-07-06 | fix(uikit): PD-11 make component more versatile [Krima222]
+* [1;32m|[m [1;32m|[m f68e699 2023-07-06 | feat(uikit): PD-49 add atom ContainerCard [Krima222]
+[1;32m|[m [1;32m|[m[1;32m/[m  
+[1;32m|[m[1;32m/[m[1;32m|[m   
+* [1;32m|[m 34d0d52 2023-07-06 | feat(uikit): add atom RadioButton [Krima222]
+* [1;32m|[m e629b60 2023-07-04 | feat(uikit): PD-6 add story file for Text component [Krima222]
+* [1;32m|[m 92d7731 2023-07-04 | fix(iukit): PD-6 add type=submit, disabled, fix clsx [Krima222]
+* [1;32m|[m aadc397 2023-07-04 | feat(uikit): Add story file for Text component [Krima222]
+* [1;32m|[m 734e64b 2023-07-04 | fix(iukit): PD-11 add dynamic component typing, fix clsx [Krima222]
+[1;32m|[m[1;32m/[m  
+* 60f9b85 2023-07-02 | refactor(App): fix import order errors and change classnames to clsx [Nikita]
+* e750397 2023-07-02 | refactor(eslint): change import order for react [Nikita]
+* f0911f1 2023-07-02 | feat(uikit): PD-50 add StatusIcon [Nikita]
+* 858014a 2023-07-02 | refactor(uikit): PD-9 refactor Icon32Px [Nikita]
+* 1080688 2023-07-02 | feat(uikit): PD-8 add Icon24Px [Nikita]
+* 1feb67a 2023-07-02 | fix(eslint): change lint command path and fix all [Nikita]
+* 89400c1 2023-07-02 | refactor(App): lint and fix project [Nikita]
+* 9737c8c 2023-07-02 | refactor(eslint): revise the config [Nikita]
+* c538d46 2023-07-02 | feat(styles): PD-4 add variables for spacings [Nikita]
+* 9d60fc7 2023-07-02 | feat(styles): PD-5 add variables for radiuses [Nikita]
+* 6a90769 2023-07-02 | feat(styles): PD-3 add new colors variables [Nikita]
+* 8211c29 2023-07-02 | feat(storybook): add type of config object [Nikita]
+* 8441339 2023-06-28 | feat(eslint): change scss module import order [Nikita]
+*   072f529 2023-06-26 | Merge branch 'feat/MD-105-design-system' of https://github.com/POINTS-TEAM/points-frontend into feat/MD-105-design-system [Krima222]
+[1;33m|[m[1;34m\[m  
+[1;33m|[m * acfe32c 2023-06-23 | feat(molucules): changed name folder Molecules -> molecules [volchukd]
+[1;33m|[m * a9f7b09 2023-06-23 | feat(error notification): MD-132 added notifications for text and password inputs [volchukd]
+[1;33m|[m * 482b049 2023-06-23 | feat(Notifications for inputs): MD-132: fix notification index file [volchukd]
+[1;33m|[m * 64227cd 2023-06-23 | feat(Notifications for inputs): MD-132: added notification atom [volchukd]
+[1;33m|[m * 1e05dd1 2023-06-23 | refactor atomic design folder names to default [volchukd]
+[1;33m|[m * 4f9c587 2023-06-23 | husky test [volchukd]
+[1;33m|[m * a2cb77f 2023-06-22 | fix(husky): add chmod to init command [Nikita]
+[1;33m|[m * 6f69677 2023-06-22 | update project after adding new dev tools [volchukd]
+[1;33m|[m *   1eae303 2023-06-22 | merge branch 'origin/develop' into 'origin/feat/MD-105-design-system' [volchukd]
+[1;33m|[m [1;35m|[m[1;36m\[m  
+[1;33m|[m [1;35m|[m *   0396218 2023-06-22 | merge 'origin/ feat/MD-124-new-tools' into 'origin/develop' [volchukd]
+[1;33m|[m [1;35m|[m [31m|[m[32m\[m  
+[1;33m|[m [1;35m|[m [31m|[m * fdfea8d 2023-06-22 | feat(husky): add init-husky [Nikita]
+[1;33m|[m [1;35m|[m [31m|[m *   5fd5b6a 2023-06-22 | Merge branch 'feat/MD-124-new-tools' of https://github.com/POINTS-TEAM/points-frontend into feat/MD-124-new-tools [Nikita]
+[1;33m|[m [1;35m|[m [31m|[m [33m|[m[34m\[m  
+[1;33m|[m [1;35m|[m [31m|[m [33m|[m * df68968 2023-06-22 | Update README.md [Nikita]
+[1;33m|[m [1;35m|[m [31m|[m * [34m|[m 7cc3e2b 2023-06-22 | fix(husky): add only staged files linting [Nikita]
+[1;33m|[m [1;35m|[m [31m|[m * [34m|[m 01acedd 2023-06-22 | feat(tools): add husky [Nikita]
+[1;33m|[m [1;35m|[m [31m|[m * [34m|[m 3070279 2023-06-22 | refactor(eslint): change ordering and refactor config [Nikita]
+[1;33m|[m [1;35m|[m [31m|[m [34m|[m[34m/[m  
+[1;33m|[m [1;35m|[m [31m|[m * 99bed88 2023-06-22 | refactor(App): lint and make prettier all files [Nikita]
+[1;33m|[m [1;35m|[m [31m|[m * f0d5ae8 2023-06-22 | feat(tools): add eslint-config-prettier [Nikita]
+[1;33m|[m [1;35m|[m [31m|[m * aab5fe9 2023-06-22 | refactor(storybook): lint and make prettier storybook styles [Nikita]
+[1;33m|[m [1;35m|[m [31m|[m * 10bd87e 2023-06-22 | refactor(styles): lint and make prettier global styles [Nikita]
+[1;33m|[m [1;35m|[m [31m|[m * d4dbe41 2023-06-21 | feat(tools): add prettier [Nikita]
+[1;33m|[m [1;35m|[m [31m|[m * e80648a 2023-06-21 | refactor(tools): remove deprecated stylelint rules [Nikita]
+[1;33m|[m [1;35m|[m [31m|[m * 9153c6a 2023-06-21 | feat(tools): change stylelint order plugin to smacss [Nikita]
+[1;33m|[m [1;35m|[m [31m|[m * 59f78b0 2023-06-21 | fix(tools): remove stylelint webpack plugin [Nikita]
+[1;33m|[m [1;35m|[m [31m|[m * d83699a 2023-06-21 | feat(tools): add stylelint [Nikita]
+[1;33m|[m [1;35m|[m [31m|[m * 306f15e 2023-06-20 | feat(tools): add typescript-plugin-css-modules [Nikita]
+[1;33m|[m [1;35m|[m [31m|[m[31m/[m  
+* [1;35m|[m [31m|[m 580267c 2023-06-26 | feat(ui): add atom Button [Krima222]
+* [1;35m|[m [31m|[m 1e37b3d 2023-06-26 | fix(ui): MD-105 make universal component, add style variant for title [Krima222]
+[1;35m|[m[1;35m/[m [31m/[m  
+* [31m|[m 8c2804b 2023-06-21 | feat(ui): MD-105 add atom Text [Krima222]
+* [31m|[m 97dc722 2023-06-21 | feat(inputPassword): MD-130 added password input [volchukd]
+* [31m|[m bd073ab 2023-06-21 | feat(Icons): MD-131 added icons 32px [volchukd]
+* [31m|[m 6e5e50d 2023-06-20 | feat(Input): MD-123 added composite inputText [volchukd]
+* [31m|[m baf37cf 2023-06-20 | feat(Input): MD-123 added atom inputLabel [volchukd]
+* [31m|[m c2f641e 2023-06-20 | feat(Input): MD-123 added atom inputField [volchukd]
+* [31m|[m 3978267 2023-06-20 | feat(TextInput): MD-123 add text input [volchukd]
+[31m|[m[31m/[m  
+*   28601e2 2023-06-18 | merge 'origin/ feat/MD-00' into 'origin/develop' [volchukd]
+[35m|[m[36m\[m  
+[35m|[m * df0febe 2023-06-18 | Update README.md [Nikita]
+[35m|[m *   c5addf3 2023-06-12 | Merge branch 'develop' into feat/MD-00 [Nikita]
+[35m|[m [1;31m|[m[35m\[m  
+[35m|[m [1;31m|[m[35m/[m  
+[35m|[m[35m/[m[1;31m|[m   
+* [1;31m|[m 21fa781 2023-05-27 | first commit (origin/master) [Kirill Krotenkov]
+ [1;31m/[m  
+* 35a2c32 2023-06-11 | feat(App): MD-104 bring project to viable state [Nikita]
+* fcba1d9 2023-06-07 | feat(App): MD-104 change font import to next/fonts [Nikita]
+* dea8986 2023-05-31 | feat(Storybook): MD-00 add supported stories [Kirill Krotenkov]
+* 1cd1105 2023-05-29 | feat: MD-00 migration in new  next.js [Kirill Krotenkov]
+* c1285a3 2023-05-27 | fix db url in Dockerfile added port [volchukd]
+*   cf5ff73 2023-05-27 | merge branch 'origin/templates' into 'origin/feature-MD-00_infoblocks' [volchukd]
+[1;33m|[m[1;34m\[m  
+[1;33m|[m * c7e7cb9 2023-05-02 | subquestTemplate [Malinolium]
+[1;33m|[m * 4b55b25 2023-05-02 | taskTemplate [Malinolium]
+[1;33m|[m * 33d4683 2023-04-23 | get & post publication fix [Malinolium]
+[1;33m|[m * 7555559 2023-04-21 | mr [Malinolium]
+[1;33m|[m * 7fa1e1c 2023-04-11 | pagination [Malinolium]
+[1;33m|[m * 17e8e04 2023-04-08 | publication handlers w/o pagination [Malinolium]
+[1;33m|[m * ce2b32b 2023-04-08 | fix [Malinolium]
+[1;33m|[m * 529fcfc 2023-04-05 | rubric handlers [Malinolium]
+[1;33m|[m * b1bf4f4 2023-04-05 | fix rubric [Malinolium]
+* [1;34m|[m bd00294 2023-05-25 | feat(README): MD-00 add rules for git [Kirill Krotenkov]
+* [1;34m|[m d1ad3ab 2023-04-25 | feature(InfoBlock): create infoblock and migration next.js [Kirill Krotenkov]
+* [1;34m|[m e0bd09e 2023-04-06 | add frontend env [ikostromkin@gmail.com]
+* [1;34m|[m 469d7f7 2023-04-05 | Demo with quest [ikostromkin@gmail.com]
+* [1;34m|[m   ee8d187 2023-04-05 | Merge branch 'feature-MD-68_quest' into demo [ikostromkin@gmail.com]
+[1;35m|[m[1;36m\[m [1;34m\[m  
+[1;35m|[m * [1;34m|[m 6a8e433 2023-04-05 | MD-75: add quest to Dashboard [Nikita]
+[1;35m|[m * [1;34m|[m b5853a0 2023-04-05 | add done prop to Quest and QuestGroup [Nikita]
+[1;35m|[m * [1;34m|[m 41a306c 2023-04-05 | add saving country from onBoarding to localStorage [Nikita]
+[1;35m|[m * [1;34m|[m e6ccb17 2023-04-05 | change folder structure [Nikita]
+[1;35m|[m * [1;34m|[m d509ce7 2023-04-05 | MD-79: use useQuest in components [Nikita]
+[1;35m|[m * [1;34m|[m dd720e2 2023-04-05 | add types [Nikita]
+[1;35m|[m * [1;34m|[m   07e9486 2023-04-05 | Merge branch 'feature-MD-68_quest' of https://gitlab.com/moverdev/mover into feature-MD-68_quest [Nikita]
+[1;35m|[m [31m|[m[32m\[m [1;34m\[m  
+[1;35m|[m * [32m|[m [1;34m|[m 3037a00 2023-04-04 | MD-77: add sorting subquests [Nikita]
+[1;35m|[m * [32m|[m [1;34m|[m fb0713a 2023-04-04 | MD-77: add next quest to Quest page [Nikita]
+* [32m|[m [32m|[m [1;34m|[m   9a17543 2023-04-05 | Merge branch 'demo_mock' into demo [ikostromkin@gmail.com]
+[32m|[m[34m\[m [32m\[m [32m\[m [1;34m\[m  
+[32m|[m [34m|[m[32m_[m[32m|[m[32m/[m [1;34m/[m  
+[32m|[m[32m/[m[34m|[m [32m|[m [1;34m|[m   
+[32m|[m * [32m|[m [1;34m|[m 398cf47 2023-03-03 | Demo fix [ikostromkin@gmail.com]
+* [34m|[m [32m|[m [1;34m|[m bd81949 2023-04-05 | MD-79: add hook saving subquest data to localstorage [Krima222]
+[32m|[m [34m|[m[32m/[m [1;34m/[m  
+[32m|[m[32m/[m[34m|[m [1;34m|[m   
+* [34m|[m [1;34m|[m 6738fb5 2023-03-31 | add navigation to quest [Nikita]
+* [34m|[m [1;34m|[m cf6fdd1 2023-03-31 | fix css [Krima222]
+* [34m|[m [1;34m|[m d2c541b 2023-03-31 | MD-73: add functionality to get id and draw desired subquest [Krima222]
+* [34m|[m [1;34m|[m a0aa2ee 2023-03-31 | MD-73: add router and mock data for subquest [Krima222]
+* [34m|[m [1;34m|[m afe083d 2023-03-31 | MD-73: add page with description of subquest [Krima222]
+* [34m|[m [1;34m|[m c186380 2023-03-30 | MD-71: add action to switch to subquest and change styles [Krima222]
+* [34m|[m [1;34m|[m 1f39387 2023-03-30 | add counting completed subquests [Nikita]
+* [34m|[m [1;34m|[m 000845e 2023-03-30 | MD-71: change condition and add count for QuestCard [Krima222]
+* [34m|[m [1;34m|[m   d7b4479 2023-03-29 | fix bug [Krima222]
+[35m|[m[36m\[m [34m\[m [1;34m\[m  
+[35m|[m * [34m|[m [1;34m|[m 3640fcf 2023-03-24 | MD-74: fix subquest chain style [Nikita]
+[35m|[m * [34m|[m [1;34m|[m c37c287 2023-03-24 | change notes in QuestCard [Nikita]
+[35m|[m * [34m|[m [1;34m|[m c81da72 2023-03-24 | change quests groups mock data names [Nikita]
+[35m|[m * [34m|[m [1;34m|[m d62c159 2023-03-24 | fix nav active state and fix ids in mockData [Nikita]
+[35m|[m * [34m|[m [1;34m|[m 8e0f7d5 2023-03-24 | MD-72: add SubquestCard [Nikita]
+[35m|[m * [34m|[m [1;34m|[m 99e4c57 2023-03-24 | MD-77: add individual Quest page [Nikita]
+[35m|[m * [34m|[m [1;34m|[m 0da6209 2023-03-24 | MD-70: add QuestGroup [Nikita]
+* [36m|[m [34m|[m [1;34m|[m 783c37d 2023-03-29 | MD-73: add blocked state for QuestPage [Krima222]
+[36m|[m[36m/[m [34m/[m [1;34m/[m  
+* [34m|[m [1;34m|[m fba1336 2023-03-14 | add mockData for QuestCard [Krima222]
+* [34m|[m [1;34m|[m 72f2fa7 2023-03-14 | MD-71: create a quest card [Krima222]
+* [34m|[m [1;34m|[m 2c3a5a9 2023-03-13 | MD-69: create page layout [Krima222]
+[1;34m|[m [34m|[m[1;34m/[m  
+[1;34m|[m[1;34m/[m[34m|[m   
+* [34m|[m ad25372 2023-03-03 | try to fix [ikostromkin@gmail.com]
+* [34m|[m 54e4a3c 2023-03-03 | fix n2 [Malinolium]
+* [34m|[m 7b0870d 2023-03-03 | try for fix [Malinolium]
+* [34m|[m 32fb5b2 2023-03-02 | Merge branch 'demo_mock' into 'master' [Илья Костромкин]
+[1;31m|[m[34m\[m[34m|[m 
+[1;31m|[m * a03df9f 2023-03-02 | Make demo [ikostromkin@gmail.com]
+[1;31m|[m[1;31m/[m  
+*   2ead3d9 2023-03-01 | Merge branch 'feature-MD-3_media' into 'master' [Илья Костромкин]
+[1;33m|[m[1;34m\[m  
+[1;33m|[m * 9f2127e 2023-02-27 | use mock data in small cards [Nikita]
+[1;33m|[m * f8fd363 2023-02-27 | add text cropping to ActualCard [Nikita]
+[1;33m|[m * 255a57c 2023-02-27 | add action to small media cards and refactor media [Nikita]
+[1;33m|[m[1;33m/[m  
+* b474bb7 2023-02-24 | add child routes Dasboard and Media to Main [Nikita]
+* dd72c88 2023-02-24 | fix color in tag [volchukd]
+* 268d3b6 2023-02-24 | fix media: add footer, slider for big info cards and changed color [volchukd]
+*   43dabdf 2023-02-24 | Merge branch 'feature-MD-3_media' into 'master' [volchukd]
+[1;35m|[m[1;36m\[m  
+[1;35m|[m *   4036661 2023-02-24 | Merge branch 'master' into 'feature-MD-3_media' [volchukd]
+[1;35m|[m [31m|[m[1;35m\[m  
+[1;35m|[m [31m|[m[1;35m/[m  
+[1;35m|[m[1;35m/[m[31m|[m   
+* [31m|[m 8ea7ea1 2023-02-24 | fix arm problems [ikostromkin@gmail.com]
+* [31m|[m   7e8d3db 2023-02-24 | Merge branch 'feature-MD-38_onboarding' into 'master' [Никита Соловьёв]
+[33m|[m[34m\[m [31m\[m  
+[33m|[m * [31m|[m 64d9d8d 2023-02-24 | add questions to OnBoarding and add state to OnBoarding [Nikita]
+[33m|[m * [31m|[m 71a38e7 2023-02-24 | MD-66: add second question for OnBoarding [Nikita]
+[33m|[m * [31m|[m d7cda8b 2023-02-24 | MD-65: add first question for OnBoarding [Nikita]
+[33m|[m * [31m|[m 8a346f3 2023-02-24 | change counter to controlled component [Nikita]
+[33m|[m * [31m|[m   5d5d96a 2023-02-24 | Merge branch 'feature-MD-38_onboarding' of https://gitlab.com/moverdev/mover into feature-MD-38_onboarding [Krima222]
+[33m|[m [35m|[m[36m\[m [31m\[m  
+[33m|[m [35m|[m * [31m\[m   f8f0836 2023-02-24 | Merge branch 'feature-MD-38_onboarding' of https://gitlab.com/moverdev/mover into feature-MD-38_onboarding [Nikita]
+[33m|[m [35m|[m [1;31m|[m[1;32m\[m [31m\[m  
+[33m|[m [35m|[m * [1;32m|[m [31m|[m e73655f 2023-02-24 | add transition to ProgressBar and change ProgressBar style [Nikita]
+[33m|[m [35m|[m * [1;32m|[m [31m|[m fda06f7 2023-02-24 | change placeholder style in input [Nikita]
+[33m|[m [35m|[m * [1;32m|[m [31m|[m   3c69442 2023-02-24 | Merge branch 'feature-MD-38_onboarding' of https://gitlab.com/moverdev/mover into feature-MD-38_onboarding [Nikita]
+[33m|[m [35m|[m [1;33m|[m[1;34m\[m [1;32m\[m [31m\[m  
+[33m|[m [35m|[m * [1;34m|[m [1;32m|[m [31m|[m 7bcbfc5 2023-02-24 | MD-55: add boolean value to Radio and remove subcomponents wrapper [Nikita]
+[33m|[m * [1;34m|[m [1;34m|[m [1;32m|[m [31m|[m 31cbd3c 2023-02-24 | MD-59: connecting mock data and navigation to CountryPage [Krima222]
+[33m|[m * [1;34m|[m [1;34m|[m [1;32m|[m [31m|[m 080f9be 2023-02-24 | add route select-country [Krima222]
+[33m|[m * [1;34m|[m [1;34m|[m [1;32m|[m [31m|[m 26173c5 2023-02-24 | MD-45: add country selection component [Krima222]
+[33m|[m * [1;34m|[m [1;34m|[m [1;32m|[m [31m|[m 2e416b8 2023-02-24 | add countryEnglishName to mockData [Krima222]
+[33m|[m [1;32m|[m [1;34m|[m[1;32m_[m[1;34m|[m[1;32m/[m [31m/[m  
+[33m|[m [1;32m|[m[1;32m/[m[1;34m|[m [1;34m|[m [31m|[m   
+[33m|[m * [1;34m|[m [1;34m|[m [31m|[m f392ec8 2023-02-24 | remove the menu from App.tsx [Krima222]
+[33m|[m [1;34m|[m [1;34m|[m[1;34m/[m [31m/[m  
+[33m|[m [1;34m|[m[1;34m/[m[1;34m|[m [31m|[m   
+[33m|[m * [1;34m|[m [31m|[m feb1eab 2023-02-24 | MD-58: add onBlur to input and remove line breaks when pressing enter on single-line input [Krima222]
+[33m|[m * [1;34m|[m [31m|[m eb237ac 2023-02-24 | fix progressBar and remove eslit rule use before asign for functions [volchukd]
+[33m|[m * [1;34m|[m [31m|[m 28f77d1 2023-02-24 | add mockData for countryCards [volchukd]
+[33m|[m [1;34m|[m[1;34m/[m [31m/[m  
+[33m|[m * [31m|[m a9db8e8 2023-02-22 | MD-43: add className to ProgressBar [Nikita]
+[33m|[m * [31m|[m 3b84141 2023-02-22 | MD-43: add progress validation to ProgressBar [Nikita]
+[33m|[m * [31m|[m 7768420 2023-02-21 | MD-56: change elements to children [Nikita]
+[33m|[m * [31m|[m a855ddf 2023-02-16 | MD-39: create route to the OnBoarding [Krima222]
+[33m|[m * [31m|[m   3549545 2023-02-15 | Merge branch 'feature-MD-38_onboarding' of https://gitlab.com/moverdev/mover into feature-MD-38_onboarding [Krima222]
+[33m|[m [1;35m|[m[1;36m\[m [31m\[m  
+[33m|[m [1;35m|[m * [31m|[m ed48953 2023-02-14 | MD-60: add CountryPage [Nikita]
+[33m|[m * [1;36m|[m [31m|[m df1ff6d 2023-02-15 | MD-58: create a custom input with possibility validation [Krima222]
+[33m|[m [1;36m|[m[1;36m/[m [31m/[m  
+[33m|[m * [31m|[m   8ea1006 2023-02-14 | Merge branch 'feature-MD-38_onboarding' of https://gitlab.com/moverdev/mover into feature-MD-38_onboarding [Nikita]
+[33m|[m [31m|[m[32m\[m [31m\[m  
+[33m|[m [31m|[m * [31m\[m   2e35f41 2023-02-13 | Merge branch 'feature-MD-38_onboarding' of https://gitlab.com/moverdev/mover into feature-MD-38_onboarding [Krima222]
+[33m|[m [31m|[m [33m|[m[34m\[m [31m\[m  
+[33m|[m [31m|[m * [34m|[m [31m|[m f760000 2023-02-13 | MD-59:finish country card component [Krima222]
+[33m|[m * [34m|[m [34m|[m [31m|[m aa52893 2023-02-14 | MD-63: add ActionButton [Nikita]
+[33m|[m [34m|[m [34m|[m[34m/[m [31m/[m  
+[33m|[m [34m|[m[34m/[m[34m|[m [31m|[m   
+[33m|[m * [34m|[m [31m|[m d5ce6d2 2023-02-13 | MD-55: remove defaultProps from Radio [Nikita]
+[33m|[m * [34m|[m [31m|[m fc5424e 2023-02-13 | MD-43: change ProgressBar style [Nikita]
+[33m|[m [34m|[m[34m/[m [31m/[m  
+[33m|[m * [31m|[m 397da34 2023-02-13 | change fonts in OnBoarding [Nikita]
+[33m|[m * [31m|[m   1b3a84c 2023-02-13 | Merge branch 'master' into feature-MD-38_onboarding [Nikita]
+[33m|[m [35m|[m[36m\[m [31m\[m  
+[33m|[m * [36m|[m [31m|[m 001849d 2023-02-13 | add css variables for colors in OnBoarding [Nikita]
+[33m|[m * [36m|[m [31m|[m   a1ca33d 2023-02-12 | Merge branch 'feature-MD-38_onboarding' of https://gitlab.com/moverdev/mover into feature-MD-38_onboarding [Nikita]
+[33m|[m [1;31m|[m[1;32m\[m [36m\[m [31m\[m  
+[33m|[m [1;31m|[m * [36m|[m [31m|[m ff1f8a2 2023-02-12 | fix typos and add index [volchukd]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m 1885d7c 2023-02-08 | separate components ActualCard ServicesCard [Krima222]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m abb8be4 2023-02-08 | change classes to camelCase [Nikita]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m 5eade2f 2023-02-08 | change imgs in mock data to jpg and png [Nikita]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m 72aabe5 2023-01-22 | MD-49: use mock data in Service [Krima222]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m 2de9803 2023-01-22 | mock data for services [volchukd]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m 7ab52ec 2023-01-22 | MD-49: use moke data [Krima222]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m f4dd5d6 2023-01-22 | mock data [volchukd]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m 702577e 2023-01-10 | MD-29: refactor margins [Krima222]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m 8e49906 2022-12-13 | MD-17: fix the mistake with callback in Actual [Krima222]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m 193a9ed 2022-12-13 | MD-18: add Services [Krima222]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m f81c5a6 2022-12-13 | MD-17: add callback to actual [Krima222]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m 8de42c5 2023-02-12 | update feature-MD-38_onboarding [volchukd]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m 80c7c8f 2023-02-12 | update feature-MD-38_onboarding [volchukd]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m 55ec9ed 2022-12-08 | MD-14: add geolocation tracking to header [Nikita]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m 0bf56b0 2023-02-12 | update feature-MD-38_onboarding [volchukd]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m 5e37fdf 2022-12-09 | MD-29: remake slider to css [Krima222]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m de5aee4 2022-11-28 | MD-28: add css variables for colors [Nikita]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m 52201d8 2022-11-16 | MD-16: add Quest for dashboard [Nikita]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m 8d82034 2023-02-12 | update feature-MD-38_onboarding [volchukd]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m d959f1e 2022-11-24 | MD-28: add Slider [Krima222]
+[33m|[m [1;31m|[m * [36m|[m [31m|[m fec4d05 2022-11-12 | MD-28: add dashboard layout [Nikita]
+[33m|[m * [1;32m|[m [36m|[m [31m|[m   35c71bb 2023-02-12 | Merge branch 'master' into feature-MD-38_onboarding [Nikita]
+[33m|[m [1;32m|[m[1;34m\[m [1;32m\[m [36m\[m [31m\[m  
+[33m|[m [1;32m|[m [1;34m|[m[1;32m/[m [36m/[m [31m/[m  
+[33m|[m [1;32m|[m[1;32m/[m[1;34m|[m [36m|[m [31m|[m   
+[33m|[m * [1;34m|[m [36m|[m [31m|[m   40a976a 2023-02-12 | Merge branch 'feature-MD-38_onboarding' of https://gitlab.com/moverdev/mover into feature-MD-38_onboarding [Krima222]
+[33m|[m [1;35m|[m[1;36m\[m [1;34m\[m [36m\[m [31m\[m  
+[33m|[m [1;35m|[m * [1;34m|[m [36m|[m [31m|[m 55af384 2023-02-11 | add progress bar to OnBoarding [Nikita]
+[33m|[m [1;35m|[m * [1;34m|[m [36m|[m [31m|[m c9ee3bc 2023-02-11 | MD-61: change confirm Radio padding [Nikita]
+[33m|[m [1;35m|[m * [1;34m|[m [36m|[m [31m|[m 496a9f1 2023-02-11 | MD-62: separate Header [Nikita]
+[33m|[m [1;35m|[m * [1;34m|[m [36m|[m [31m|[m 5af7578 2023-02-11 | MD-56: add subquestion to Radio [Nikita]
+[33m|[m [1;35m|[m * [1;34m|[m [36m|[m [31m|[m cfb85d4 2023-02-11 | MD-61: add Confirm [Nikita]
+[33m|[m [1;35m|[m * [1;34m|[m [36m|[m [31m|[m   b293b26 2023-02-11 | Merge branch 'feature-MD-38_onboarding' of https://gitlab.com/moverdev/mover into feature-MD-38_onboarding [Nikita]
+[33m|[m [1;35m|[m [31m|[m[32m\[m [1;34m\[m [36m\[m [31m\[m  
+[33m|[m [1;35m|[m * [32m|[m [1;34m|[m [36m|[m [31m|[m d611908 2023-02-11 | MD-55: add Radio [Nikita]
+[33m|[m * [32m|[m [32m|[m [1;34m|[m [36m|[m [31m|[m 2e5f3a2 2023-02-12 | MD-59: part task country card [Krima222]
+[33m|[m [32m|[m [32m|[m[32m/[m [1;34m/[m [36m/[m [31m/[m  
+[33m|[m [32m|[m[32m/[m[32m|[m [1;34m|[m [36m|[m [31m|[m   
+[33m|[m * [32m|[m [1;34m|[m [36m|[m [31m|[m dcaf2dd 2023-02-10 | Merge branch 'feature-MD-38_onboarding' of https://gitlab.com/moverdev/mover into feature-MD-38_onboarding [Krima222]
+[33m|[m [33m|[m[32m\[m[32m|[m [1;34m|[m [36m|[m [31m|[m 
+[33m|[m [33m|[m * [1;34m|[m [36m|[m [31m|[m   5b86b3d 2023-02-09 | Merge branch 'feature-MD-38_onboarding' of https://gitlab.com/moverdev/mover into feature-MD-38_onboarding [Nikita]
+[33m|[m [33m|[m [35m|[m[36m\[m [1;34m\[m [36m\[m [31m\[m  
+[33m|[m [33m|[m * [36m|[m [1;34m|[m [36m|[m [31m|[m e233a89 2023-02-09 | MD-43: change ProgressBar style [Nikita]
+[33m|[m * [36m|[m [36m|[m [1;34m|[m [36m|[m [31m|[m 106da51 2023-02-10 | MD-59: part task country card [Krima222]
+[33m|[m [36m|[m [36m|[m[36m/[m [1;34m/[m [36m/[m [31m/[m  
+[33m|[m [36m|[m[36m/[m[36m|[m [1;34m|[m [36m|[m [31m|[m   
+[33m|[m * [36m|[m [1;34m|[m [36m|[m [31m|[m adabbea 2023-02-02 | Merge branch 'feature-MD-38_onboarding' of https://gitlab.com/moverdev/mover into feature-MD-38_onboarding [Krima222]
+[33m|[m [1;31m|[m[36m\[m[36m|[m [1;34m|[m [36m|[m [31m|[m 
+[33m|[m [1;31m|[m * [1;34m|[m [36m|[m [31m|[m   c21de73 2023-02-02 | Merge branch 'feature-MD-38_onboarding' of https://gitlab.com/moverdev/mover into feature-MD-38_onboarding [Nikita]
+[33m|[m [1;31m|[m [1;33m|[m[1;34m\[m [1;34m\[m [36m\[m [31m\[m  
+[33m|[m [1;31m|[m * [1;34m|[m [1;34m|[m [36m|[m [31m|[m 43d2ce4 2023-02-02 | MD-43: refactor ProgressBarProps type [Nikita]
+[33m|[m * [1;34m|[m [1;34m|[m [1;34m|[m [36m|[m [31m|[m 11ab633 2023-02-02 | MD-57: add Counter [Krima222]
+[33m|[m [1;34m|[m [1;34m|[m[1;34m/[m [1;34m/[m [36m/[m [31m/[m  
+[33m|[m [1;34m|[m[1;34m/[m[1;34m|[m [1;34m|[m [36m|[m [31m|[m   
+[33m|[m * [1;34m|[m [1;34m|[m [36m|[m [31m|[m a0f2ab1 2023-01-24 | Merge branch 'feature-MD-38_onboarding' of https://gitlab.com/moverdev/mover into feature-MD-38_onboarding [Krima222]
+[33m|[m [1;35m|[m[1;34m\[m[1;34m|[m [1;34m|[m [36m|[m [31m|[m 
+[33m|[m [1;35m|[m * [1;34m|[m [36m|[m [31m|[m   f43b160 2023-01-19 | Merge branch 'feature-MD-38_onboarding' of https://gitlab.com/moverdev/mover into feature-MD-38_onboarding [Nikita]
+[33m|[m [1;35m|[m [31m|[m[32m\[m [1;34m\[m [36m\[m [31m\[m  
+[33m|[m [1;35m|[m * [32m|[m [1;34m|[m [36m|[m [31m|[m a1ec776 2023-01-19 | MD-43: add ProgressBar [Nikita]
+[33m|[m * [32m|[m [32m|[m [1;34m|[m [36m|[m [31m|[m 689f9de 2023-01-24 | MD-38: create logic of transition on the quest [Krima222]
+[33m|[m [32m|[m [32m|[m[32m/[m [1;34m/[m [36m/[m [31m/[m  
+[33m|[m [32m|[m[32m/[m[32m|[m [1;34m|[m [36m|[m [31m|[m   
+[33m|[m * [32m|[m [1;34m|[m [36m|[m [31m|[m bf86c73 2023-01-14 | MD-40: rework layout for onbording [Krima222]
+[33m|[m [32m|[m[32m/[m [1;34m/[m [36m/[m [31m/[m  
+[33m|[m * [1;34m|[m [36m|[m [31m|[m 13167db 2023-01-10 | MD-40: create layout for onbording [Krima222]
+* [32m|[m [1;34m|[m [36m|[m [31m|[m   e5829b6 2023-02-24 | Merge branch 'infoblocks' into 'master' [Malinolium]
+[33m|[m[34m\[m [32m\[m [1;34m\[m [36m\[m [31m\[m  
+[33m|[m * [32m|[m [1;34m|[m [36m|[m [31m|[m df555b7 2023-02-24 | infoblocks and rubrics [Malinolium]
+[33m|[m[33m/[m [32m/[m [1;34m/[m [36m/[m [31m/[m  
+* [32m|[m [1;34m|[m [36m|[m [31m|[m   73364af 2023-02-24 | Merge branch 'prisma' into 'master' [Илья Костромкин]
+[36m|[m[36m\[m [32m\[m [1;34m\[m [36m\[m [31m\[m  
+[36m|[m [36m|[m[36m_[m[32m|[m[36m_[m[1;34m|[m[36m/[m [31m/[m  
+[36m|[m[36m/[m[36m|[m [32m|[m [1;34m|[m [31m|[m   
+[36m|[m * [32m|[m [1;34m|[m [31m|[m 0cc94d6 2023-02-24 | prisma handlers 2.0 [Malinolium]
+[36m|[m * [32m|[m [1;34m|[m [31m|[m 3effae9 2023-01-28 | Structuring [Malinolium]
+[36m|[m * [32m|[m [1;34m|[m [31m|[m 8079d70 2023-01-25 | StageTemplate, QuestTemplate, SubquestTemplate, TaskTemplate handlers [Malinolium]
+[36m|[m * [32m|[m [1;34m|[m [31m|[m 81777d8 2023-01-18 | Prisma-client [Malinolium]
+[36m|[m * [32m|[m [1;34m|[m [31m|[m b651b50 2022-12-25 | add prisma initial types [Malinolium]
+[36m|[m [36m|[m [32m|[m [1;34m|[m * aaa6a49 2023-02-24 | add media article page [volchukd]
+[36m|[m [36m|[m [32m|[m [1;34m|[m * c2fab40 2023-02-24 |  add content for MediaPage [volchukd]
+[36m|[m [36m|[m [32m|[m [1;34m|[m * 583fe46 2023-02-24 | add content for MediaPage [volchukd]
+[36m|[m [36m|[m [32m|[m [1;34m|[m * 2bdd724 2023-02-24 | MD-30: added bigInfoCards and Tags common components [volchukd]
+[36m|[m [36m|[m [32m|[m [1;34m|[m * af3c19c 2023-02-24 | MD-30: added layout for media page [volchukd]
+[36m|[m [36m|[m [32m|[m [1;34m|[m * 8ff1c6a 2023-02-24 | MD-30: add route and component for media page [volchukd]
+[36m|[m [36m|[m[36m_[m[32m|[m[36m_[m[1;34m|[m[36m/[m  
+[36m|[m[36m/[m[36m|[m [32m|[m [1;34m|[m   
+* [36m|[m [32m|[m [1;34m|[m 25c771b 2023-02-13 | change RaleWay font import [Nikita]
+[1;34m|[m [36m|[m[1;34m_[m[32m|[m[1;34m/[m  
+[1;34m|[m[1;34m/[m[36m|[m [32m|[m   
+* [36m|[m [32m|[m 36cc781 2023-02-12 | disable react/require-default-props [Nikita]
+* [36m|[m [32m|[m   9430650 2023-02-12 | merge release-22.01.2023-MD-8_dashboard into master [volchukd]
+[1;31m|[m[1;32m\[m [36m\[m [32m\[m  
+[1;31m|[m * [36m|[m [32m|[m 15ec615 2023-02-08 | separate components ActualCard ServicesCard [Krima222]
+[1;31m|[m * [36m|[m [32m|[m f044699 2023-02-08 | change classes to camelCase [Nikita]
+[1;31m|[m * [36m|[m [32m|[m 27c3f7e 2023-02-08 | change imgs in mock data to jpg and png [Nikita]
+[1;31m|[m * [36m|[m [32m|[m d843a57 2023-01-22 | MD-49: use mock data in Service [Krima222]
+[1;31m|[m * [36m|[m [32m|[m   e0c5e0b 2023-01-22 | Merge branch 'master' of https://gitlab.com/moverdev/mover into feature-MD-8_dashboard [Krima222]
+[1;31m|[m [1;33m|[m[1;31m\[m [36m\[m [32m\[m  
+[1;31m|[m [1;33m|[m[1;31m/[m [36m/[m [32m/[m  
+[1;31m|[m[1;31m/[m[1;33m|[m [36m|[m [32m|[m   
+* [1;33m|[m [36m|[m [32m|[m b98d532 2023-01-22 | mock data for services [volchukd]
+[1;34m|[m * [36m|[m [32m|[m 462d6e2 2023-01-22 | MD-49: use moke data [Krima222]
+[1;34m|[m * [36m|[m [32m|[m   b858c5b 2023-01-22 | Merge branch 'master' of https://gitlab.com/moverdev/mover into feature-MD-8_dashboard [Krima222]
+[1;34m|[m [1;35m|[m[1;34m\[m [36m\[m [32m\[m  
+[1;34m|[m [1;35m|[m[1;34m/[m [36m/[m [32m/[m  
+[1;34m|[m[1;34m/[m[1;35m|[m [36m|[m [32m|[m   
+* [1;35m|[m [36m|[m [32m|[m 4a2b7f7 2023-01-22 | mock data [volchukd]
+[32m|[m [1;35m|[m[32m_[m[36m|[m[32m/[m  
+[32m|[m[32m/[m[1;35m|[m [36m|[m   
+* [1;35m|[m [36m|[m d577f39 2022-12-20 | add editorconfig [Nikita]
+[36m|[m [1;35m|[m[36m/[m  
+[36m|[m[36m/[m[1;35m|[m   
+* [1;35m|[m   b6cd204 2022-11-28 | Merge branch 'master' of gitlab.com:moverdev/mover [Malinolium]
+[31m|[m[32m\[m [1;35m\[m  
+* [32m|[m [1;35m|[m b3cd997 2022-11-28 | add rubric and publication modules [Malinolium]
+* [32m|[m [1;35m|[m bcfd16e 2022-11-28 | add publication and rubric module [Malinolium]
+* [32m|[m [1;35m|[m 016c81b 2022-11-07 | add entity hands [Malinolium]
+[32m|[m [32m|[m * 6e59b16 2023-01-10 | MD-29: refactor margins [Krima222]
+[32m|[m [32m|[m * 536f9e9 2022-12-13 | MD-17: fix the mistake with callback in Actual [Krima222]
+[32m|[m [32m|[m * 0a0de29 2022-12-13 | MD-18: add Services [Krima222]
+[32m|[m [32m|[m * 99ef64d 2022-12-13 | MD-17: add callback to actual [Krima222]
+[32m|[m [32m|[m * f593135 2022-12-09 | MD-17: add Actual [Krima222]
+[32m|[m [32m|[m *   e42c7b0 2022-12-09 | Merge branch 'feature-MD-8_dashboard' of https://gitlab.com/moverdev/mover into feature-MD-8_dashboard [Krima222]
+[32m|[m [32m|[m [33m|[m[34m\[m  
+[32m|[m [32m|[m [33m|[m * 541b0a1 2022-12-08 | MD-16: add text cropping via css [Nikita]
+[32m|[m [32m|[m [33m|[m * fc6802d 2022-12-08 | MD-14: add geolocation tracking to header [Nikita]
+[32m|[m [32m|[m * [34m|[m 1811aa8 2022-12-09 | MD-15: add Stories [Krima222]
+[32m|[m [32m|[m * [34m|[m 8160d2a 2022-12-09 | MD-29: remake slider to css [Krima222]
+[32m|[m [32m|[m [34m|[m[34m/[m  
+[32m|[m [32m|[m * 232a75c 2022-11-28 | MD-28: add css variables for colors [Nikita]
+[32m|[m [32m|[m *   3abc23b 2022-11-24 | Merge branch 'feature-MD-8_dashboard' of https://gitlab.com/moverdev/mover into feature-MD-8_dashboard [Krima222]
+[32m|[m [32m|[m [35m|[m[36m\[m  
+[32m|[m [32m|[m [35m|[m * 5f464ae 2022-11-16 | MD-16: add Quest for dashboard [Nikita]
+[32m|[m [32m|[m [35m|[m * ae79b0c 2022-11-15 | MD-14: add Header [Nikita]
+[32m|[m [32m|[m * [36m|[m 38401d4 2022-11-24 | MD-28: add Slider [Krima222]
+[32m|[m [32m|[m [36m|[m[36m/[m  
+[32m|[m [32m|[m * 980a68a 2022-11-12 | MD-28: add dashboard layout [Nikita]
+[32m|[m [32m|[m[32m/[m  
+[32m|[m *   1059a7e 2022-11-12 | Merge branch 'master' of gitlab.com:mayak4/mayak [Невский]
+[32m|[m [1;31m|[m[1;32m\[m  
+[32m|[m [1;31m|[m *   6c39e6d 2022-11-11 | Merge branch 'release-10.11.2022-MD-7_footer' into 'master' [volchukd]
+[32m|[m [1;31m|[m [1;33m|[m[1;34m\[m  
+[32m|[m [1;31m|[m [1;33m|[m * fd15d62 2022-11-10 | MD-7: remove local reset css from Menu [Nikita]
+[32m|[m [1;31m|[m [1;33m|[m *   7a24078 2022-11-10 | Merge branch 'master' into feature-MD-7_footer [Nikita]
+[32m|[m [1;31m|[m [1;33m|[m [1;35m|[m[1;33m\[m  
+[32m|[m [1;31m|[m [1;33m|[m [1;35m|[m[1;33m/[m  
+[32m|[m [1;31m|[m [1;33m|[m[1;33m/[m[1;35m|[m   
+[32m|[m [1;31m|[m * [1;35m|[m 688398f 2022-11-09 | add reset css [volchukd]
+[32m|[m [1;31m|[m [1;36m|[m * 1952b4b 2022-11-10 | MD-27: fonts added [volchukd]
+[32m|[m [1;31m|[m [1;36m|[m * 5ef52da 2022-11-09 | MD-7: add classNames lib and specify classes [Nikita]
+[32m|[m [1;31m|[m [1;36m|[m * 42a472c 2022-11-09 | MD-7: add MenuButton active state [Nikita]
+[32m|[m [1;31m|[m [1;36m|[m * de8518b 2022-11-09 | MD-7: remove default imports and add index.ts [Nikita]
+[32m|[m [1;31m|[m [1;36m|[m * 884f6a8 2022-11-09 | add Menu and MenuButton [Nikita]
+[32m|[m [1;31m|[m [1;36m|[m * f8bed66 2022-11-09 | add Footer [Nikita]
+[32m|[m [1;31m|[m [1;36m|[m[1;36m/[m  
+[32m|[m [1;31m|[m * 0216801 2022-11-08 | project setup [volchukd]
+[32m|[m [1;31m|[m[32m/[m  
+[32m|[m[32m/[m[1;31m|[m   
+[32m|[m * ff82195 2022-11-12 | add typeorm config [Невский]
+[32m|[m[32m/[m  
+* 1102da6 2022-10-31 | add info block module and write module [Невский]
+* 8714c34 2022-10-31 | add read module [Невский]
+* 05a01bb 2022-10-19 | setup boilerplate [Невский]
+* ea1bfdf 2022-10-19 | initial commit [Невский]
+* c3f0672 2022-10-18 | Initial commit [Александр Невский]
