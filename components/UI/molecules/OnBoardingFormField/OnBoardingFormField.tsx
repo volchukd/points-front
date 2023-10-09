@@ -14,11 +14,14 @@ export function OnBoardingFormField(
   formField: IFormField,
   controls: Omit<UseControllerProps, 'name'>,
 ) {
-  const { name, label, childrenFields, params } = formField;
+  const { name, label, childrenFields, params, required } = formField;
 
   const { field } = useController({
     name,
     control: controls.control,
+    rules: {
+      required,
+    },
   });
 
   const formFieldComponent = FormInput(formField, controls);

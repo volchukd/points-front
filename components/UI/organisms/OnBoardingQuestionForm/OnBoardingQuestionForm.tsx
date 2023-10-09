@@ -22,7 +22,7 @@ export function OnBoardingQuestionForm({
     defaultValues: formQuestion.answers,
   });
 
-  const { control, handleSubmit } = useFormMethods;
+  const { control, handleSubmit, formState } = useFormMethods;
 
   const formFields = formQuestion.answers.map((formField) => {
     // eslint-disable-next-line react-hooks/rules-of-hooks
@@ -53,7 +53,13 @@ export function OnBoardingQuestionForm({
         </div>
 
         <div className={classes.form__button}>
-          <Button text="Далее" type="submit" />
+          <Button
+            text="Далее"
+            type="submit"
+            disabled={
+              !formState.isDirty && !Object.keys(formState.errors).length
+            }
+          />
         </div>
       </form>
     </FormProvider>

@@ -21,6 +21,8 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
         name: 'withWho',
         type: EFieldType.radio,
 
+        required: true,
+
         params: {
           id: '2asfkjjdlksjf3',
           stringValue: 'alone',
@@ -34,6 +36,8 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
         label: 'С близкими и/или знакомыми',
         name: 'withWho',
         type: EFieldType.radio,
+
+        required: true,
 
         params: {
           id: '23',
@@ -105,6 +109,8 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
         name: 'withWho',
         type: EFieldType.radio,
 
+        required: true,
+
         params: {
           id: '2dssdf3',
           stringValue: 'company',
@@ -118,6 +124,8 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
         label: 'У меня другой случай',
         name: 'withWho',
         type: EFieldType.radio,
+
+        required: true,
 
         params: {
           id: '21233',
@@ -133,6 +141,8 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
             label: '',
             name: 'anotherNotation',
             type: EFieldType.textarea,
+
+            required: true,
             params: {
               id: 'dmjsflksjd',
               label: 'Описание вашего случая',
