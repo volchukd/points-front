@@ -1,12 +1,12 @@
 'use client';
 
-import { usePathname, useRouter, useSearchParams } from 'next/navigation';
+import { useRouter, useSearchParams } from 'next/navigation';
 
 import { nestedFormQuestionsArr } from '@/app/onboarding/config';
 import { OnBoardingQuestions } from '@/components/UI/organisms/OnBoarding/OnBoardingQuestions';
 
 export default function Page() {
-  const pathname = usePathname();
+  // const pathname = usePathname();
 
   const searchParams = useSearchParams();
 
@@ -15,12 +15,12 @@ export default function Page() {
   const activeStep = +`${searchParams.get('step') ?? '0'}`;
 
   const formAdditionalHandleSubmit = () => {
-    const newActiveStep =
-      nestedFormQuestionsArr.length - 1 === activeStep
-        ? activeStep
-        : activeStep + 1;
+    // const newActiveStep =
+    //   nestedFormQuestionsArr.length - 1 === activeStep
+    //     ? activeStep
+    //     : activeStep + 1;
 
-    router.push(`${pathname}?step=${newActiveStep}`);
+    router.push(`/registration`);
   };
 
   return (
