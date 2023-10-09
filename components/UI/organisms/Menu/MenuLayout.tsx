@@ -10,8 +10,9 @@ interface IProps {
 
 export function MenuLayout({ children }: IProps) {
   const [isScreenWide, setIsScreenWide] = useState<boolean>(
-    window.innerWidth > 700,
+    window?.innerWidth > 700,
   );
+
   useEffect(() => {
     const updateIsScreenWide = () => {
       setIsScreenWide(window.innerWidth > 700);

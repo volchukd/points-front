@@ -2,12 +2,8 @@
 
 import { useRouter } from 'next/navigation';
 
-import {
-  subquests,
-  quests,
-  tasks,
-  tasksProgress,
-} from '@/common/mockData/quest';
+import { useQuestProgress } from '@/common/hooks/useQuestProgress';
+import { subquests, quests, tasks } from '@/common/mockData/quest';
 import { SubquestState } from '@/components/UI/atoms/SubquestState';
 import { Subquest } from '@/components/UI/molecules/Subquest';
 import { Task } from '@/components/UI/molecules/Task';
@@ -22,6 +18,8 @@ export default function SubquestPage({
 }) {
   const router = useRouter();
 
+  const { progress } = useQuestProgress();
+
   const subquest = subquests.find((item) => item.id === subquestId);
 
   if (!subquest) {
@@ -35,9 +33,9 @@ export default function SubquestPage({
       .filter((task) => subquest.tasks.has(task.id))
       .map((task) => ({
         ...task,
-        status: tasksProgress.find((item) => item.taskId === task.id)?.status,
+        status: progress.find((item) => item.taskId === task.id)?.status,
       })),
-    progress: tasksProgress.reduce(
+    progress: progress.reduce(
       (acc, task) =>
         subquest.tasks.has(task.taskId) && task.status === 'finished'
           ? acc + 1
