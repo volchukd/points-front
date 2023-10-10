@@ -1,4 +1,4 @@
-import React, { Fragment } from 'react';
+import React from 'react';
 
 import { FormProvider, useForm } from 'react-hook-form';
 
@@ -18,20 +18,25 @@ export function OnBoardingQuestionForm({
   formQuestion,
   formAdditionalHandleSubmit,
 }: IProps) {
-  const useFormMethods = useForm<any>({
-    defaultValues: formQuestion.answers,
-  });
+  //! any используется, потому что форма собирается динамически и мы не можем знать какие инпуты придут с бека
 
-  const { control, handleSubmit, formState } = useFormMethods;
+  //* Подумать над динамическим созданием объекта для формы созданием
+  const useFormMethods = useForm();
 
-  const formFields = formQuestion.answers.map((formField) => {
-    // eslint-disable-next-line react-hooks/rules-of-hooks
-    const formComponent = OnBoardingFormField(false, formField, { control });
-    return <Fragment key={formField.id}>{formComponent}</Fragment>;
-  });
+  const { control, getValues, formState } = useFormMethods;
 
-  const formHandleSubmit = (data: any) => {
-    console.log(data);
+  const formFields = formQuestion.answers.map((formField) => (
+    <OnBoardingFormField
+      key={formField.id}
+      isSubfield={false}
+      formField={formField}
+      controls={{ control }}
+    />
+  ));
+
+  const formHandleSubmit = () => {
+    // console.log(formState.isValid);
+    console.log(getValues());
     if (formAdditionalHandleSubmit) {
       formAdditionalHandleSubmit();
     }
@@ -40,8 +45,11 @@ export function OnBoardingQuestionForm({
   return (
     <FormProvider {...useFormMethods}>
       <form
-        // eslint-disable-next-line @typescript-eslint/no-misused-promises
-        onSubmit={handleSubmit((data) => formHandleSubmit(data))}
+        onSubmit={(event) => {
+          event.preventDefault();
+
+          formHandleSubmit();
+        }}
         className={classes.form}
       >
         <div className={classes.form__content}>

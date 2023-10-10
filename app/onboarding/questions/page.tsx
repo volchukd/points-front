@@ -13,14 +13,17 @@ export default function Page() {
   const router = useRouter();
 
   const activeStep = +`${searchParams.get('step') ?? '0'}`;
-
   const formAdditionalHandleSubmit = () => {
-    const newActiveStep =
-      nestedFormQuestionsArr.length - 1 === activeStep
-        ? activeStep
-        : activeStep + 1;
+    if (activeStep === nestedFormQuestionsArr.length - 1) {
+      router.push('/register');
+    } else {
+      const newActiveStep =
+        nestedFormQuestionsArr.length - 1 === activeStep
+          ? activeStep
+          : activeStep + 1;
 
-    router.push(`${pathname}?step=${newActiveStep}`);
+      router.push(`${pathname}?step=${newActiveStep}`);
+    }
   };
 
   return (

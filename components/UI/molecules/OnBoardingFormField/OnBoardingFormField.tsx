@@ -9,11 +9,18 @@ import { Text } from '@/components/UI/atoms/Text';
 
 import classes from './OnBoardingFormField.module.scss';
 
-export function OnBoardingFormField(
-  isSubfield: boolean,
-  formField: IFormField,
-  controls: Omit<UseControllerProps, 'name'>,
-) {
+interface IProps {
+  isSubfield: boolean;
+  formField: IFormField;
+  controls: Omit<UseControllerProps, 'name'>;
+  // register: UseFormRegister<any>;
+}
+
+export function OnBoardingFormField({
+  isSubfield,
+  formField,
+  controls,
+}: IProps) {
   const { name, label, childrenFields, params, required } = formField;
 
   const { field } = useController({
@@ -36,7 +43,11 @@ export function OnBoardingFormField(
     childrenFields && childrenFields.length
       ? childrenFields.map((childrenField) => (
           <div key={childrenField.params.id}>
-            {OnBoardingFormField(true, childrenField, controls)}
+            {OnBoardingFormField({
+              isSubfield: true,
+              formField: childrenField,
+              controls,
+            })}
           </div>
         ))
       : [];

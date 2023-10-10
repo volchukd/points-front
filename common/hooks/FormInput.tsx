@@ -1,7 +1,7 @@
 import { useController, UseControllerProps } from 'react-hook-form';
 
 import { IFormField, EFieldType } from '@/common/types/formTypes';
-import { InputChecbox } from '@/components/UI/atoms/InputCheckbox';
+import { InputCheckbox } from '@/components/UI/atoms/InputCheckbox';
 import { PlusMinus } from '@/components/UI/atoms/PlusMinus';
 import { RadioButton } from '@/components/UI/atoms/RadioButton';
 import { Textarea } from '@/components/UI/atoms/Textarea/Textarea';
@@ -56,7 +56,7 @@ export function FormInput(
 
     case EFieldType.checkbox:
       return (
-        <InputChecbox
+        <InputCheckbox
           name={name}
           value={params.stringValue}
           checked={params.stringValue === field.value ?? false}

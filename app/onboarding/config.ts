@@ -11,12 +11,12 @@ export enum EOnBoardingNavLinks {
 
 export const nestedFormQuestionsArr: IFormQuestion[] = [
   {
-    id: 'exampleForm',
+    id: '0',
     title: 'C кем вы переезжаете?',
 
     answers: [
       {
-        id: 'parent2',
+        id: '1',
         label: 'Один',
         name: 'withWho',
         type: EFieldType.radio,
@@ -24,7 +24,7 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
         required: true,
 
         params: {
-          id: '2asfkjjdlksjf3',
+          id: '2',
           stringValue: 'alone',
           label: 'label',
           name: 'name',
@@ -32,7 +32,151 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
         },
       },
       {
-        id: 'parent1',
+        id: '3',
+        label: 'С близкими и/или знакомыми',
+        name: 'withWho',
+        type: EFieldType.radio,
+
+        required: true,
+
+        params: {
+          id: '4',
+          stringValue: 'family and friends',
+          label: 'label',
+          name: 'name',
+          checked: false,
+        },
+        childrenFields: [
+          {
+            id: '5',
+            label: 'Супруг(а)',
+            name: 'partner',
+            type: EFieldType.checkbox,
+            params: {
+              id: '7',
+              label: '',
+              name: 'partner',
+              stringValue: 'withPartner',
+            },
+          },
+          {
+            id: '6',
+            label: 'Дети',
+            name: 'children',
+            type: EFieldType.counter,
+            params: {
+              id: '8',
+              label: 'label',
+              name: 'name',
+              numberValue: 0,
+              min: 0,
+              max: 200,
+            },
+          },
+          {
+            id: '9',
+            label: 'Родители',
+            name: 'parents',
+            type: EFieldType.counter,
+            params: {
+              id: '10',
+              label: 'label',
+              name: 'parents',
+              numberValue: 0,
+              min: 0,
+              max: 200,
+            },
+          },
+          {
+            id: '11',
+            label: 'Друзья',
+            name: 'friends',
+            type: EFieldType.counter,
+            params: {
+              id: '12',
+              label: 'label',
+              name: 'friends',
+              numberValue: 0,
+              min: 0,
+              max: 200,
+            },
+          },
+        ],
+      },
+      {
+        id: '13',
+        label: 'С коммерческой компанией (владелец)',
+        name: 'withWho',
+        type: EFieldType.radio,
+
+        required: true,
+
+        params: {
+          id: '14',
+          stringValue: 'company',
+          label: 'label',
+          name: 'name',
+          checked: false,
+        },
+      },
+      {
+        id: '15',
+        label: 'У меня другой случай',
+        name: 'withWho',
+        type: EFieldType.radio,
+
+        required: true,
+
+        params: {
+          id: '16',
+          stringValue: 'other',
+          label: 'label',
+          name: 'name',
+          checked: false,
+        },
+
+        childrenFields: [
+          {
+            id: '17',
+            label: '',
+            name: 'anotherNotation',
+            type: EFieldType.textarea,
+
+            required: true,
+            params: {
+              id: '18',
+              label: 'Описание вашего случая',
+              name: 'textarea',
+              stringValue: '',
+            },
+          },
+        ],
+      },
+    ],
+  },
+  {
+    id: '19',
+    title: 'C кем вы переезжаете?',
+
+    answers: [
+      {
+        id: '20',
+        label: 'Один',
+        name: 'withWho',
+        type: EFieldType.radio,
+
+        required: true,
+
+        params: {
+          id: '21',
+          stringValue: 'alone',
+          label: 'label',
+          name: 'name',
+          checked: false,
+        },
+      },
+      {
+        id: '22',
         label: 'С близкими и/или знакомыми',
         name: 'withWho',
         type: EFieldType.radio,
@@ -48,24 +192,12 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
         },
         childrenFields: [
           {
-            id: 'partner',
-            label: 'Супруг(а)',
-            name: 'partner',
-            type: EFieldType.checkbox,
-            params: {
-              id: 'dsjfkjsdlkf',
-              label: '',
-              name: 'partner',
-              stringValue: 'withPartner',
-            },
-          },
-          {
-            id: 'children',
+            id: '24',
             label: 'Дети',
             name: 'children',
             type: EFieldType.counter,
             params: {
-              id: '48uwqoi94',
+              id: '25',
               label: 'label',
               name: 'name',
               numberValue: 0,
@@ -74,12 +206,12 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
             },
           },
           {
-            id: 'parents',
+            id: '26',
             label: 'Родители',
             name: 'parents',
             type: EFieldType.counter,
             params: {
-              id: '443i923894',
+              id: '27',
               label: 'label',
               name: 'parents',
               numberValue: 0,
@@ -88,12 +220,12 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
             },
           },
           {
-            id: 'friends',
+            id: '28',
             label: 'Друзья',
             name: 'friends',
             type: EFieldType.counter,
             params: {
-              id: '9230129',
+              id: '29',
               label: 'label',
               name: 'friends',
               numberValue: 0,
@@ -104,7 +236,7 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
         ],
       },
       {
-        id: 'parent2213',
+        id: '30',
         label: 'С коммерческой компанией (владелец)',
         name: 'withWho',
         type: EFieldType.radio,
@@ -112,7 +244,7 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
         required: true,
 
         params: {
-          id: '2dssdf3',
+          id: '31',
           stringValue: 'company',
           label: 'label',
           name: 'name',
@@ -120,7 +252,7 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
         },
       },
       {
-        id: 'par213ent2',
+        id: '32',
         label: 'У меня другой случай',
         name: 'withWho',
         type: EFieldType.radio,
@@ -128,7 +260,7 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
         required: true,
 
         params: {
-          id: '21233',
+          id: '33',
           stringValue: 'other',
           label: 'label',
           name: 'name',
@@ -137,20 +269,59 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
 
         childrenFields: [
           {
-            id: 'kdjskfjlskjfdkl',
+            id: '34',
             label: '',
             name: 'anotherNotation',
             type: EFieldType.textarea,
 
             required: true,
             params: {
-              id: 'dmjsflksjd',
+              id: '35',
               label: 'Описание вашего случая',
               name: 'textarea',
               stringValue: '',
             },
           },
         ],
+      },
+    ],
+  },
+  {
+    id: '36',
+    title: 'У вас есть собака?',
+
+    answers: [
+      {
+        id: '37',
+        label: 'Да',
+        name: 'hasDog',
+        type: EFieldType.radio,
+
+        required: true,
+
+        params: {
+          id: '38',
+          stringValue: 'hasDog',
+          label: '',
+          name: '',
+          checked: false,
+        },
+      },
+      {
+        id: '39',
+        label: 'Да',
+        name: 'hasDog',
+        type: EFieldType.radio,
+
+        required: true,
+
+        params: {
+          id: '40',
+          stringValue: 'hasNoDog',
+          label: '',
+          name: '',
+          checked: false,
+        },
       },
     ],
   },
