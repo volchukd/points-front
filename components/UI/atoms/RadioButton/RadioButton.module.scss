@@ -20,6 +20,8 @@
 
     background-color: var(--primary-space-blue);
     appearance: none;
+
+    cursor: pointer;
 }
 
 .input:checked::after {

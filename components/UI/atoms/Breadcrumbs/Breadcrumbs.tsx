@@ -34,7 +34,10 @@ export function Breadcrumbs(props: IProps) {
               &nbsp; / &nbsp;
             </Text>
           )}
-          <button onClick={() => handleBreadcrumbClick(index)}>
+          <button
+            className={classes.breadcrumbs__button}
+            onClick={() => handleBreadcrumbClick(index)}
+          >
             <Text
               variant="h4"
               color={index === activeIndex ? 'black' : 'gray30'}
