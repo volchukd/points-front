@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { CSSProperties, useEffect, useRef, useState } from 'react';
 
 import classes from './UploadedImageInput.module.scss';
 
@@ -9,9 +9,18 @@ interface IProps {
 
 export function UploadedImageInput({ imageFile, onChange }: IProps) {
   const [objectUrl, setObjectUrl] = useState<string | null>(null);
+  const fileInputRef = useRef<HTMLInputElement | null>(null);
 
   const handleClick = () => {
-    onChange(imageFile);
+    if (fileInputRef.current) {
+      fileInputRef.current.click();
+    }
+  };
+
+  const handleFileChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+    const selectedFile = event.target.files?.[0];
+    if (!selectedFile) return;
+    onChange(selectedFile);
   };
 
   useEffect(() => {
@@ -26,11 +35,26 @@ export function UploadedImageInput({ imageFile, onChange }: IProps) {
     return () => {};
   }, [imageFile]);
 
+  const fileInputStyles: CSSProperties = {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    opacity: 0,
+  };
+
   return objectUrl ? (
     <div className={classes.container}>
       <button onClick={handleClick}>
         <img src={objectUrl} alt="uploaded" />
       </button>
+      <input
+        type="file"
+        ref={fileInputRef}
+        className={classes.file__input}
+        accept="image/*"
+        onChange={handleFileChange}
+        style={fileInputStyles}
+      />
     </div>
   ) : null;
 }
