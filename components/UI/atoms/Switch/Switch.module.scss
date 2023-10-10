@@ -9,8 +9,8 @@
     text-align: center;
 
     cursor: pointer;
+}
 
-    &__selected {
-        background: var(--primary-blue);
-    }
+.switch__selected {
+    background: var(--primary-blue);
 }

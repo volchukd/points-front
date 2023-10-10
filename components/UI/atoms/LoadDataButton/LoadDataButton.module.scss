@@ -9,7 +9,7 @@
     border-radius: 5px;
     border-radius: var(--radius-lg);
 
-    background-color: var(--primary-button-active);
+    background-color: var(--primary-blue);
 
     color: var(--txt-white);
 
@@ -17,4 +17,10 @@
     text-align: center;
 
     cursor: pointer;
+
+    &:active {
+        background-color: var(--primary-button-active);
+
+        color: var(--primary-button-active-txt);
+    }
 }
