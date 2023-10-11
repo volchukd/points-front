@@ -1,13 +1,19 @@
 import { ICountryCardInfo } from '@/common/types';
 import { IResidencePermitInfo } from '@/common/types/country';
 import { IFormQuestion, EFieldType } from '@/common/types/formTypes';
+import { IOnboardingPage } from '@/common/types/onBoarding';
 import kazakhstan from '@/public/images/media/kazakhstan.png';
 
-export enum EOnBoardingNavLinks {
-  chooseCountry = 'country',
-  chooseResidencePermit = 'residence',
-  questions = 'questions',
-}
+export const pagesWithOrder: IOnboardingPage[] = [
+  {
+    order: 0,
+    link: 'onboarding',
+  },
+  {
+    order: 1,
+    link: 'onboarding/chooseCountry',
+  },
+];
 
 export const nestedFormQuestionsArr: IFormQuestion[] = [
   {
@@ -155,138 +161,6 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
     ],
   },
   {
-    id: '19',
-    title: 'C кем вы переезжаете?',
-
-    answers: [
-      {
-        id: '20',
-        label: 'Один',
-        name: 'withWho',
-        type: EFieldType.radio,
-
-        required: true,
-
-        params: {
-          id: '21',
-          stringValue: 'alone',
-          label: 'label',
-          name: 'name',
-          checked: false,
-        },
-      },
-      {
-        id: '22',
-        label: 'С близкими и/или знакомыми',
-        name: 'withWho',
-        type: EFieldType.radio,
-
-        required: true,
-
-        params: {
-          id: '23',
-          stringValue: 'family and friends',
-          label: 'label',
-          name: 'name',
-          checked: false,
-        },
-        childrenFields: [
-          {
-            id: '24',
-            label: 'Дети',
-            name: 'children',
-            type: EFieldType.counter,
-            params: {
-              id: '25',
-              label: 'label',
-              name: 'name',
-              numberValue: 0,
-              min: 0,
-              max: 200,
-            },
-          },
-          {
-            id: '26',
-            label: 'Родители',
-            name: 'parents',
-            type: EFieldType.counter,
-            params: {
-              id: '27',
-              label: 'label',
-              name: 'parents',
-              numberValue: 0,
-              min: 0,
-              max: 200,
-            },
-          },
-          {
-            id: '28',
-            label: 'Друзья',
-            name: 'friends',
-            type: EFieldType.counter,
-            params: {
-              id: '29',
-              label: 'label',
-              name: 'friends',
-              numberValue: 0,
-              min: 0,
-              max: 200,
-            },
-          },
-        ],
-      },
-      {
-        id: '30',
-        label: 'С коммерческой компанией (владелец)',
-        name: 'withWho',
-        type: EFieldType.radio,
-
-        required: true,
-
-        params: {
-          id: '31',
-          stringValue: 'company',
-          label: 'label',
-          name: 'name',
-          checked: false,
-        },
-      },
-      {
-        id: '32',
-        label: 'У меня другой случай',
-        name: 'withWho',
-        type: EFieldType.radio,
-
-        required: true,
-
-        params: {
-          id: '33',
-          stringValue: 'other',
-          label: 'label',
-          name: 'name',
-          checked: false,
-        },
-
-        childrenFields: [
-          {
-            id: '34',
-            label: '',
-            name: 'anotherNotation',
-            type: EFieldType.textarea,
-
-            required: true,
-            params: {
-              id: '35',
-              label: 'Описание вашего случая',
-              name: 'textarea',
-              stringValue: '',
-            },
-          },
-        ],
-      },
-    ],
-  },
-  {
     id: '36',
     title: 'У вас есть собака?',
 
@@ -309,7 +183,7 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
       },
       {
         id: '39',
-        label: 'Да',
+        label: 'Нет',
         name: 'hasDog',
         type: EFieldType.radio,
 
@@ -325,45 +199,6 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
       },
     ],
   },
-  // {
-  //   id: 'exampleForm',
-  //   title: 'У вас есть родственники в Черногории ?',
-  //
-  //   answers: [
-  //     {
-  //       id: 'hasRelatives',
-  //       label: 'Да',
-  //       name: 'relatives',
-  //       type: EFieldType.radio,
-  //
-  //       params: {
-  //         id: 'dnasfjasdnkjf',
-  //         stringValue: 'hasRelatives',
-  //         label: '',
-  //         name: '',
-  //         checked: false,
-  //       },
-  //
-  //       childrenFields: [],
-  //     },
-  //     {
-  //       id: 'hasNoRelatives',
-  //       label: 'Нет',
-  //       name: 'relatives',
-  //       type: EFieldType.radio,
-  //
-  //       params: {
-  //         id: 'lgdpkgokdfm',
-  //         stringValue: 'hasNoRelatives',
-  //         label: '',
-  //         name: '',
-  //         checked: false,
-  //       },
-  //
-  //       childrenFields: [],
-  //     },
-  //     ]
-  // },
 ];
 
 export const countriesInfo: ICountryCardInfo[] = [

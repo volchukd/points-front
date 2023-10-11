@@ -1,15 +1,16 @@
 'use client';
 
-import Link from 'next/link';
+import { redirect } from 'next/navigation';
 
-import { countriesInfo, EOnBoardingNavLinks } from '@/app/onboarding/config';
-import { ChooseCountry } from '@/components/UI/organisms/OnBoarding/ChooseCountry';
+import { pagesWithOrder } from '@/app/onboarding/config';
+import { useNavigateOnboarding } from '@/common/hooks/useNavigateOnboarding';
 
 export default function Page() {
-  return (
-    <>
-      <ChooseCountry countriesInfo={countriesInfo} />
-      <Link href={EOnBoardingNavLinks.questions} />
-    </>
-  );
+  const { nextPageLink, currentPageLink } = useNavigateOnboarding({
+    pagesWithOrder,
+  });
+
+  console.log(currentPageLink, nextPageLink);
+
+  return redirect(nextPageLink);
 }

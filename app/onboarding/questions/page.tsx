@@ -15,7 +15,7 @@ export default function Page() {
   const activeStep = +`${searchParams.get('step') ?? '0'}`;
   const formAdditionalHandleSubmit = () => {
     if (activeStep === nestedFormQuestionsArr.length - 1) {
-      router.push('/register');
+      // router.push('/register');
     } else {
       const newActiveStep =
         nestedFormQuestionsArr.length - 1 === activeStep

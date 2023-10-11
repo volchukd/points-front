@@ -4,10 +4,8 @@ import React, { useEffect, useState } from 'react';
 
 import { usePathname, useRouter, useSearchParams } from 'next/navigation';
 
-import {
-  EOnBoardingNavLinks,
-  nestedFormQuestionsArr,
-} from '@/app/onboarding/config';
+import { nestedFormQuestionsArr } from '@/app/onboarding/config';
+import { EOnBoardingNavLinks } from '@/common/types/onBoarding';
 import { ProgressBar } from '@/components/UI/atoms/ProgressBar';
 import { TopNavBar } from '@/components/UI/molecules/TopNavBar';
 
