@@ -164,6 +164,7 @@ export const nestedFormQuestionsArr: IFormQuestion[] = [
             name: 'anotherNotation',
             type: EFieldType.textarea,
 
+            minLength: 1,
             required: true,
             params: {
               id: '18',

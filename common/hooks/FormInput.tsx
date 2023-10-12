@@ -11,13 +11,20 @@ export function FormInput(
   formField: IFormField,
   controls: Omit<UseControllerProps, 'name'>,
 ) {
-  const { id, name, label, params, type } = formField;
+  const { id, name, label, params, type, minLength, required } = formField;
 
   const { control } = controls;
 
   const { field } = useController({
     name,
     control,
+    rules: {
+      minLength: {
+        value: minLength ?? 0,
+        message: `Минимальная длинна ${minLength ?? 0}`,
+      },
+      required,
+    },
   });
 
   switch (type) {
@@ -70,6 +77,7 @@ export function FormInput(
           name={name}
           multiline
           isTransparent
+          required={required}
           value={(field.value ?? '') as string}
           onChange={field.onChange}
         />

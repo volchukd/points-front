@@ -18,12 +18,13 @@ export function OnBoardingQuestionForm({
   formQuestion,
   formAdditionalHandleSubmit,
 }: IProps) {
-  //! any используется, потому что форма собирается динамически и мы не можем знать какие инпуты придут с бека
-
-  //* Подумать над динамическим созданием объекта для формы созданием
   const useFormMethods = useForm();
 
-  const { control, getValues, formState } = useFormMethods;
+  const {
+    control,
+    getValues,
+    formState: { errors, isDirty },
+  } = useFormMethods;
 
   const formFields = formQuestion.answers.map((formField) => (
     <OnBoardingFormField
@@ -35,7 +36,6 @@ export function OnBoardingQuestionForm({
   ));
 
   const formHandleSubmit = () => {
-    // console.log(formState.isValid);
     console.log(getValues());
     if (formAdditionalHandleSubmit) {
       formAdditionalHandleSubmit();
@@ -64,9 +64,7 @@ export function OnBoardingQuestionForm({
           <Button
             text="Далее"
             type="submit"
-            disabled={
-              !formState.isDirty && !Object.keys(formState.errors).length
-            }
+            disabled={!isDirty || !!Object.keys(errors).length}
           />
         </div>
       </form>

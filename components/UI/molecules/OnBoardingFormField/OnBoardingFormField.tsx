@@ -5,6 +5,7 @@ import { useController, UseControllerProps } from 'react-hook-form';
 import { FormInput } from '@/common/hooks/FormInput';
 import { IFormField } from '@/common/types/formTypes';
 import { FieldBackground } from '@/components/UI/atoms/FieldBackground';
+import { Icon24Px } from '@/components/UI/atoms/Icon24Px';
 import { Text } from '@/components/UI/atoms/Text';
 
 import classes from './OnBoardingFormField.module.scss';
@@ -21,14 +22,14 @@ export function OnBoardingFormField({
   formField,
   controls,
 }: IProps) {
-  const { name, label, childrenFields, params, required } = formField;
+  const { name, label, childrenFields, params } = formField;
 
-  const { field } = useController({
+  const {
+    field,
+    fieldState: { error },
+  } = useController({
     name,
     control: controls.control,
-    rules: {
-      required,
-    },
   });
 
   const formFieldComponent = FormInput(formField, controls);
@@ -42,12 +43,22 @@ export function OnBoardingFormField({
   const details =
     childrenFields && childrenFields.length
       ? childrenFields.map((childrenField) => (
-          <div key={childrenField.params.id}>
-            {OnBoardingFormField({
-              isSubfield: true,
-              formField: childrenField,
-              controls,
-            })}
+          <div className={classes.field__details} key={childrenField.params.id}>
+            <OnBoardingFormField
+              isSubfield
+              formField={childrenField}
+              controls={controls}
+            />
+
+            {childrenField.required && (
+              <div className={classes.field__details_notification}>
+                <Icon24Px name="info" color="blue" />
+
+                <Text variant="small">
+                  {error ? error.message : 'Обязательно к заполнению'}
+                </Text>
+              </div>
+            )}
           </div>
         ))
       : [];
