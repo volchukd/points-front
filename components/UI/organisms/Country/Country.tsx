@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 
 import clsx from 'clsx';
-import { useRouter } from 'next/navigation';
 
 import { ICountry } from '@/common/types/country';
 import { Text } from '@/components/UI/atoms/Text';
@@ -14,31 +13,37 @@ import classes from './Country.module.scss';
 
 interface IProps {
   id: string;
+  residencePermitHandleClick: (residencePermitId: string) => void;
 }
 
-export function Country({ id }: IProps) {
+interface ICountryProps {
+  country: ICountry;
+  residencePermitHandleClick: (residencePermitId: string) => void;
+}
+
+export function Country({ id, residencePermitHandleClick }: IProps) {
   const currentCountry = countries.find((country) => country.id === id);
 
   const noCountryBlock = <>Нет страны</>;
 
   return (
     <div className={classes.country}>
-      {currentCountry ? <CountryBlock {...currentCountry} /> : noCountryBlock}
+      {currentCountry ? (
+        <CountryBlock
+          country={currentCountry}
+          residencePermitHandleClick={residencePermitHandleClick}
+        />
+      ) : (
+        noCountryBlock
+      )}
     </div>
   );
 }
 
-function CountryBlock(country: ICountry) {
+function CountryBlock({ country, residencePermitHandleClick }: ICountryProps) {
   const [isAboutInfoVisible, setIsAboutInfoVisible] = useState(false);
 
-  const { id, image, name, residencePermits, about } = country;
-  const router = useRouter();
-
-  const residencePermitHandleClick = (residencePermitId: string) => {
-    router.push(
-      `/onboarding/residencePermitInfo?country=${id}&&residence=${residencePermitId}`,
-    );
-  };
+  const { image, name, residencePermits, about } = country;
 
   const residencePermitsList = residencePermits.map((residencePermit) => (
     <ResidencePermit

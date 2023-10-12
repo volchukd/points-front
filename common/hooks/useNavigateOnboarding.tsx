@@ -11,9 +11,10 @@ interface INavigationInfo {
 
 interface IProps {
   pagesWithOrder: IOnboardingPage[];
+  slug?: string;
 }
 
-export function useNavigateOnboarding({ pagesWithOrder }: IProps) {
+export function useNavigateOnboarding({ pagesWithOrder, slug }: IProps) {
   const [navigationInfo, setNavigationInfo] = useState<INavigationInfo>({
     currentPageLink: '',
     nextPageLink: '',
@@ -21,9 +22,10 @@ export function useNavigateOnboarding({ pagesWithOrder }: IProps) {
 
   const pathName = usePathname();
 
-  const currentPage = pagesWithOrder.find((page) =>
-    pathName.includes(page.link),
-  );
+  const currentPage = pagesWithOrder.find((page) => {
+    const linkToMatch = slug ? `${page.link}/${slug}` : page.link;
+    return pathName.endsWith(linkToMatch);
+  });
 
   useEffect(() => {
     if (currentPage) {
@@ -32,7 +34,7 @@ export function useNavigateOnboarding({ pagesWithOrder }: IProps) {
       );
 
       setNavigationInfo({
-        currentPageLink: currentPage.link,
+        currentPageLink: pathName,
         nextPageLink: nextPage?.link ?? '/',
       });
     } else {

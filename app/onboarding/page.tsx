@@ -1,16 +1,9 @@
-'use client';
-
 import { redirect } from 'next/navigation';
 
-import { pagesWithOrder } from '@/app/onboarding/config';
-import { useNavigateOnboarding } from '@/common/hooks/useNavigateOnboarding';
+import { onBoardingPagesWithOrder } from '@/app/onboarding/config';
 
 export default function Page() {
-  const { nextPageLink, currentPageLink } = useNavigateOnboarding({
-    pagesWithOrder,
-  });
+  const firstPage = onBoardingPagesWithOrder.find((page) => page.order === 1);
 
-  console.log(currentPageLink, nextPageLink);
-
-  return redirect(nextPageLink);
+  return redirect(firstPage?.link ?? '/');
 }

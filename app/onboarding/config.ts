@@ -4,14 +4,30 @@ import { IFormQuestion, EFieldType } from '@/common/types/formTypes';
 import { IOnboardingPage } from '@/common/types/onBoarding';
 import kazakhstan from '@/public/images/media/kazakhstan.png';
 
-export const pagesWithOrder: IOnboardingPage[] = [
+export const onBoardingPagesWithOrder: IOnboardingPage[] = [
   {
     order: 0,
-    link: 'onboarding',
+    link: '/onboarding',
   },
   {
     order: 1,
-    link: 'onboarding/chooseCountry',
+    link: '/onboarding/chooseCountry',
+  },
+  {
+    order: 4,
+    link: '/onboarding/country',
+  },
+  {
+    order: 5,
+    link: '/onboarding/residencePermitInfo',
+  },
+  {
+    order: 3,
+    link: '/onboarding/question/0',
+  },
+  {
+    order: 2,
+    link: '/onboarding/question/36',
   },
 ];
 
