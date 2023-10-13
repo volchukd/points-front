@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 
 import { usePathname } from 'next/navigation';
 
-import { IOnboardingPage } from '@/common/types/onBoarding';
+import { IOnboardingPageWithOrder } from '@/common/types/onBoarding';
 
 interface INavigationInfo {
   currentPageLink: string;
@@ -10,7 +10,7 @@ interface INavigationInfo {
 }
 
 interface IProps {
-  pagesWithOrder: IOnboardingPage[];
+  pagesWithOrder: IOnboardingPageWithOrder[];
   slug?: string;
 }
 

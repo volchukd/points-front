@@ -1,10 +1,10 @@
 import { ICountryCardInfo } from '@/common/types';
 import { IResidencePermitInfo } from '@/common/types/country';
 import { IFormQuestion, EFieldType } from '@/common/types/formTypes';
-import { IOnboardingPage } from '@/common/types/onBoarding';
+import { IOnboardingPageWithOrder } from '@/common/types/onBoarding';
 import kazakhstan from '@/public/images/media/kazakhstan.png';
 
-export const onBoardingPagesWithOrder: IOnboardingPage[] = [
+export const onBoardingPagesWithOrder: IOnboardingPageWithOrder[] = [
   {
     order: 0,
     link: '/onboarding',

@@ -5,7 +5,7 @@ export enum EOnBoardingNavLinks {
   questions = 'questions',
 }
 
-export interface IOnboardingPage {
+export interface IOnboardingPageWithOrder {
   link: string;
   order: number;
 }
