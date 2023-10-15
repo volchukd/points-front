@@ -9,6 +9,7 @@
 
     @media (min-width: 768px) {
         margin: 0 auto;
+        padding-top: 88px;
         padding-right: 40px;
         padding-left: 231px;
     }
@@ -36,4 +37,20 @@
     display: flex;
     flex-direction: column;
     gap: 16px;
+}
+
+.breadcrumbs {
+    display: none;
+
+    & > button {
+        cursor: pointer;
+    }
+
+    @media (min-width: 768px) {
+        display: flex;
+        position: absolute;
+        top: 18px;
+        left: 240px;
+        gap: 4px;
+    }
 }

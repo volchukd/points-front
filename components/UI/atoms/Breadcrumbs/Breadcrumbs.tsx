@@ -6,7 +6,7 @@ import classes from './Breadcrumbs.module.scss';
 
 interface IBreadcrumb {
   text: string;
-  onClick: () => void;
+  onClick?: () => void;
 }
 
 interface IProps {
@@ -19,7 +19,7 @@ export function Breadcrumbs(props: IProps) {
 
   const handleBreadcrumbClick = (index: number) => {
     setActiveIndex(index);
-    breadcrumbs[index].onClick();
+    breadcrumbs[index].onClick?.();
   };
 
   return (

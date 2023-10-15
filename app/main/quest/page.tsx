@@ -8,6 +8,8 @@ import { useRouter } from 'next/navigation';
 import { useQuestProgress } from '@/common/hooks/useQuestProgress';
 import { quests, subquests, tasks } from '@/common/mockData/quest';
 import type { ITaskProgress } from '@/common/mockData/quest/types';
+import { Breadcrumbs } from '@/components/UI/atoms/Breadcrumbs';
+import { Icon32Px } from '@/components/UI/atoms/Icon32Px';
 import { SubquestState } from '@/components/UI/atoms/SubquestState';
 import { Text } from '@/components/UI/atoms/Text';
 import { Subquest } from '@/components/UI/molecules/Subquest';
@@ -39,6 +41,12 @@ export default function Quests() {
     <>
       <div className={classes.topNavBar}>
         <TopNavBar title={data.title} onBack={() => router.back()} />
+      </div>
+      <div className={classes.breadcrumbs}>
+        <button onClick={() => router.back()}>
+          <Icon32Px name="arrowBack" />
+        </button>
+        <Breadcrumbs breadcrumbs={[{ text: 'Квест: Переезд' }]} />
       </div>
       <div className={classes.questWrapper}>
         {data.subquestGroups.map((subquestGroup) => (
