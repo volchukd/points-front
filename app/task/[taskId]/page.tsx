@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 
+import { useMediaQuery } from '@mantine/hooks';
 import { notFound, useRouter } from 'next/navigation';
 
 import { useQuestProgress } from '@/common/hooks/useQuestProgress';
@@ -35,12 +36,16 @@ export default function TaskPage({ params: { taskId } }: IProps) {
     notFound();
   }
 
+  const isDesktop = useMediaQuery('(min-width: 768px)');
+
   const taskProgress = progress.find((item) => item.taskId === taskId);
 
   const subquest = subquests.find((item) => item.tasks.has(task.id));
 
-  const uploadFile = (selectedFiles: File[]) => {
-    setFile(selectedFiles[0]);
+  const uploadFile = (selectedFiles: File[] | null) => {
+    if (selectedFiles) {
+      setFile(selectedFiles[0]);
+    }
   };
 
   const done = () => {
@@ -49,7 +54,11 @@ export default function TaskPage({ params: { taskId } }: IProps) {
     }
 
     if (taskProgress) {
-      router.push(`/main/subquest/${subquest.id}`);
+      if (isDesktop) {
+        router.push('/main/quest/');
+      } else {
+        router.push(`/main/subquest/${subquest.id}`);
+      }
       return;
     }
 
@@ -96,9 +105,10 @@ export default function TaskPage({ params: { taskId } }: IProps) {
             <LoadDataButton
               label="Добавить фото документа"
               onChange={uploadFile}
+              className={classes.button}
             />
           ) : (
-            <Button text="Готово" onClick={done} />
+            <Button text="Готово" onClick={done} className={classes.button} />
           ),
         )}
       </div>

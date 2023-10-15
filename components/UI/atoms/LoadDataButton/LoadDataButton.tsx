@@ -1,5 +1,7 @@
 import { CSSProperties, ChangeEvent, useRef } from 'react';
 
+import cx from 'clsx';
+
 import { Text } from '../Text/Text';
 
 import classes from './LoadDataButton.module.scss';
@@ -7,9 +9,10 @@ import classes from './LoadDataButton.module.scss';
 type IProps = {
   label: string;
   onChange: (selectedFiles: File[] | null) => void;
+  className?: string;
 };
 
-export function LoadDataButton({ label, onChange }: IProps) {
+export function LoadDataButton({ label, onChange, className }: IProps) {
   const fileInputRef = useRef<HTMLInputElement | null>(null);
 
   const handleInputChange = (e: ChangeEvent<HTMLInputElement>) => {
@@ -39,7 +42,7 @@ export function LoadDataButton({ label, onChange }: IProps) {
 
   return (
     <div>
-      <label className={classes.file__label}>
+      <label className={cx(classes.file__label, className)}>
         <input
           type="file"
           ref={fileInputRef}
