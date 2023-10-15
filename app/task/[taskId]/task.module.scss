@@ -8,10 +8,37 @@
 
     margin: 0 auto;
     padding: 24px 16px;
+
+    @media (min-width: 768px) {
+        padding-top: 88px;
+    }
 }
 
 .button {
     width: fit-content;
     margin: 0 auto;
     padding-inline: 50px;
+}
+
+.topNavBar {
+    @media (min-width: 768px) {
+        display: none;
+    }
+}
+
+.breadcrumbs {
+    display: none;
+
+    & > button {
+        cursor: pointer;
+    }
+
+    @media (min-width: 768px) {
+        display: flex;
+        position: absolute;
+        top: 18px;
+        left: 240px;
+        align-items: center;
+        gap: 4px;
+    }
 }
