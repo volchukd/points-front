@@ -1,10 +1,10 @@
 import { StoryObj, Meta } from '@storybook/react';
 
-import { InputChecbox } from './InputCheckbox';
+import { InputCheckbox } from './InputCheckbox';
 
-const meta: Meta<typeof InputChecbox> = {
+const meta: Meta<typeof InputCheckbox> = {
   title: 'Atoms/Inputs/InputChecbox',
-  component: InputChecbox,
+  component: InputCheckbox,
   parameters: {
     docs: {
       description: {
@@ -23,6 +23,6 @@ const meta: Meta<typeof InputChecbox> = {
 
 export default meta;
 
-type Story = StoryObj<typeof InputChecbox>;
+type Story = StoryObj<typeof InputCheckbox>;
 
 export const Default: Story = {};

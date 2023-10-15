@@ -13,34 +13,34 @@
 
     &__headingOne {
         @include text(28px, 32px, 700);
-        padding-bottom: 16px;
+        padding-bottom: 8px;
     }
 
     &__headingTwo {
         @include text(24px, 28px, 700);
-        padding-bottom: 16px;
+        padding-bottom: 8px;
     }
 
     &__headingTree {
         @include text(20px, 24px, 600);
-        padding-bottom: 16px;
+        padding-bottom: 8px;
     }
 
     &__list {
         @include text(16px, 20px, 500);
-        padding-bottom: 16px;
+        padding-bottom: 8px;
     }
 
     &__listUl {
         @include text(16px, 24px, 400);
-        margin-left: 15px;
+        margin-left: 19px;
 
         list-style-type: disc;
     }
 
     &__listOl {
         @include text(16px, 24px, 400);
-        margin-left: 15px;
+        margin-left: 19px;
 
         list-style-type: decimal;
     }

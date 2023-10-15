@@ -1,4 +1,4 @@
-import { ChangeEvent, useRef } from 'react';
+import { CSSProperties, ChangeEvent, useRef } from 'react';
 
 import { Text } from '../Text/Text';
 
@@ -6,7 +6,7 @@ import classes from './LoadDataButton.module.scss';
 
 type IProps = {
   label: string;
-  onChange: (selectedFiles: File[]) => void;
+  onChange: (selectedFiles: File[] | null) => void;
 };
 
 export function LoadDataButton({ label, onChange }: IProps) {
@@ -14,11 +14,27 @@ export function LoadDataButton({ label, onChange }: IProps) {
 
   const handleInputChange = (e: ChangeEvent<HTMLInputElement>) => {
     if (!e.target.files) return;
-    const selectedFile = Array.from(e.target.files);
-    onChange(selectedFile);
+
+    const selectedFiles = Array.from(e.target.files).filter((file) => {
+      const fileName = file.name.toLowerCase();
+      return (
+        fileName.endsWith('.jpg') ||
+        fileName.endsWith('.png') ||
+        fileName.endsWith('.svg')
+      );
+    });
+
+    onChange(selectedFiles);
+
     if (fileInputRef.current) {
       fileInputRef.current.value = '';
     }
+  };
+  const fileInputStyles: CSSProperties = {
+    position: 'absolute',
+    top: 0,
+    left: 0,
+    opacity: 0,
   };
 
   return (
@@ -30,6 +46,8 @@ export function LoadDataButton({ label, onChange }: IProps) {
           onChange={handleInputChange}
           className={classes.input}
           multiple
+          accept=".jpg, .png, .svg"
+          style={fileInputStyles}
         />
         <Text variant="button" color="inherit">
           {label}
