@@ -3,7 +3,15 @@
     flex-direction: column;
     gap: 24px;
 
+    max-width: 1051px;
+
     padding: 24px var(--spacing-lg) 80px;
+
+    @media (min-width: 768px) {
+        margin: 0 auto;
+        padding-right: 40px;
+        padding-left: 231px;
+    }
 }
 
 .subquestsWrapper {
@@ -12,4 +20,20 @@
     gap: 8px;
 
     margin-top: 16px;
+
+    @media (min-width: 768px) {
+        gap: 32px;
+    }
+}
+
+.topNavBar {
+    @media (min-width: 768px) {
+        display: none;
+    }
+}
+
+.subquest {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
 }
