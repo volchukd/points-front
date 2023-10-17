@@ -1,18 +1,18 @@
 'use client';
 
-import { useSearchParams } from 'next/navigation';
-
-import { residencePermitInfo } from '@/app/onboarding/config';
-import { ResidencePermitInfo } from '@/components/UI/organisms/ResidencePermitInfo';
+import { redirect, usePathname } from 'next/navigation';
 
 export default function Page() {
-  const searchParams = useSearchParams();
+  const residencePermitId = localStorage.getItem('residencePermitId');
 
-  const residencePermitId = searchParams.get('residence');
+  const pathName = usePathname();
 
-  const currentResidencePermit =
-    residencePermitInfo.find((permit) => permit.id === residencePermitId) ??
-    residencePermitInfo[0];
+  const isLinkNotValid =
+    residencePermitId !== null && !pathName.endsWith(residencePermitId);
 
-  return <ResidencePermitInfo residencePermit={currentResidencePermit} />;
+  return isLinkNotValid ? (
+    redirect(`${pathName}/${residencePermitId}`)
+  ) : (
+    <div />
+  );
 }

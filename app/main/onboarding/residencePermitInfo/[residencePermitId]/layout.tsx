@@ -4,7 +4,7 @@ import React from 'react';
 
 import { useRouter, useSearchParams } from 'next/navigation';
 
-import { onBoardingPagesWithOrder } from '@/app/onboarding/config';
+import { onBoardingPagesWithOrder } from '@/app/main/onboarding/config';
 import { useNavigateOnboarding } from '@/common/hooks/useNavigateOnboarding';
 import { Button } from '@/components/UI/atoms/Button';
 

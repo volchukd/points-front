@@ -2,7 +2,7 @@
 
 import { useRouter } from 'next/navigation';
 
-import { onBoardingPagesWithOrder } from '@/app/onboarding/config';
+import { onBoardingPagesWithOrder } from '@/app/main/onboarding/config';
 import { useNavigateOnboarding } from '@/common/hooks/useNavigateOnboarding';
 import { Country } from '@/components/UI/organisms/Country';
 

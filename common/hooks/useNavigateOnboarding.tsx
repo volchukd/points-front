@@ -35,7 +35,7 @@ export function useNavigateOnboarding({ pagesWithOrder, slug }: IProps) {
 
       setNavigationInfo({
         currentPageLink: pathName,
-        nextPageLink: nextPage?.link ?? '/',
+        nextPageLink: nextPage?.link ?? '/main',
       });
     } else {
       setNavigationInfo({

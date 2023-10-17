@@ -1,6 +1,6 @@
 'use client';
 
-import { residencePermitInfo } from '@/app/onboarding/config';
+import { residencePermitInfo } from '@/app/main/onboarding/config';
 import { ResidencePermitInfo } from '@/components/UI/organisms/ResidencePermitInfo';
 
 interface IProps {

@@ -2,12 +2,10 @@
 
 import React, { useEffect, useState } from 'react';
 
-import { usePathname, useRouter, useSearchParams } from 'next/navigation';
+import { usePathname, useRouter } from 'next/navigation';
 
-import {
-  EOnBoardingNavLinks,
-  nestedFormQuestionsArr,
-} from '@/app/onboarding/config';
+import { onBoardingPagesWithOrder } from '@/app/main/onboarding/config';
+import { IOnboardingPageWithOrder } from '@/common/types/onBoarding';
 import { ProgressBar } from '@/components/UI/atoms/ProgressBar';
 import { TopNavBar } from '@/components/UI/molecules/TopNavBar';
 
@@ -20,7 +18,7 @@ interface IProps {
 export default function OnBoardingLayout({ children }: IProps) {
   const router = useRouter();
 
-  const { progress } = useGetProgress();
+  const { progress } = useGetProgress(onBoardingPagesWithOrder);
 
   const onBack = () => router.back();
 
@@ -37,33 +35,26 @@ export default function OnBoardingLayout({ children }: IProps) {
   );
 }
 
-function useGetProgress() {
+function useGetProgress(pages: IOnboardingPageWithOrder[]) {
   const [progress, setProgress] = useState(0);
 
-  const searchParams = useSearchParams();
+  const pathName = usePathname();
 
-  const pathname = usePathname();
+  const splitPathName = pathName.split('/');
+
+  const normalizedPathName = [...splitPathName]
+    .splice(0, splitPathName.length - 1)
+    .join('/');
+
+  const currentPage = pages.find(
+    (page) =>
+      page.link.endsWith(pathName) || page.link.endsWith(normalizedPathName),
+  );
 
   useEffect(() => {
-    // questions length + country choose + residence permit choose
-    const baseProgressStep = 100 / (nestedFormQuestionsArr.length + 2);
-
-    const activeQuestionStep = +`${searchParams.get('step') ?? 0}`;
-
-    if (
-      pathname.includes(EOnBoardingNavLinks.chooseCountry) ||
-      pathname.includes(EOnBoardingNavLinks.chooseResidencePermit)
-    ) {
-      setProgress(baseProgressStep);
-    }
-
-    if (pathname.includes(EOnBoardingNavLinks.questions)) {
-      const questionsProgress =
-        baseProgressStep * 2 + baseProgressStep * activeQuestionStep;
-
-      setProgress(questionsProgress);
-    }
-  }, [pathname, searchParams]);
+    const currentProgress = (100 / pages.length) * (currentPage?.order ?? 0);
+    setProgress(currentProgress);
+  }, [currentPage, pages]);
 
   return {
     progress,

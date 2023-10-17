@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation';
 import {
   nestedFormQuestionsArr,
   onBoardingPagesWithOrder,
-} from '@/app/onboarding/config';
+} from '@/app/main/onboarding/config';
 import { useNavigateOnboarding } from '@/common/hooks/useNavigateOnboarding';
 import { OnBoardingQuestions } from '@/components/UI/organisms/OnBoarding/OnBoardingQuestions';
 
