@@ -12,6 +12,7 @@ type IProps = {
   onClick?: (event: MouseEvent<HTMLButtonElement>) => void;
   disabled?: boolean;
   type?: 'button' | 'submit';
+  className?: string;
 };
 
 export function Button({
@@ -20,6 +21,7 @@ export function Button({
   onClick,
   disabled,
   type = 'button',
+  className,
   ...IProps
 }: IProps) {
   const buttonClassName = cx(classes.button, {
@@ -29,7 +31,7 @@ export function Button({
   return (
     <button
       type={type}
-      className={buttonClassName}
+      className={cx(buttonClassName, className)}
       onClick={onClick}
       disabled={disabled}
       {...IProps}

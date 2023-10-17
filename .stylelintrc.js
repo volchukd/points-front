@@ -38,6 +38,9 @@ module.exports = {
         "ignoreProperties": [
             "background-clip"
         ]
-    }]
+    }],
+
+    // Использовать только старый синтаксис медиавыражений (новый не работает в safari)
+    "media-feature-range-notation": "prefix",
   }
 }

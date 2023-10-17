@@ -26,6 +26,7 @@ export function ProgressPoints({ steps }: IProps) {
           key={i}
           className={cx(classes.progress__point, {
             [classes.progress__point_active]: currentProgres > 0,
+            [classes.progress__point_last]: currentProgres === 1,
           })}
           style={{
             width: `${width}px`,
@@ -51,8 +52,10 @@ export function ProgressPoints({ steps }: IProps) {
         >
           {subStep(item.count, currentProgress, oneStep)}
           {item.progress === item.count ? (
-            <div className={classes.progress__point_end}>
-              <img src={ImgCheck.src} alt="check" />
+            <div className={classes.progress__point_container}>
+              <div className={classes.progress__point_end}>
+                <img src={ImgCheck.src} alt="check" />
+              </div>
             </div>
           ) : null}
         </div>

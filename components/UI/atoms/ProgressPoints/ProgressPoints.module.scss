@@ -27,15 +27,22 @@
 
 .progress__point_end {
     position: absolute;
-    top: -7px;
+    top: -8px;
     right: -3px;
-    width: 32px;
-    height: 32px;
     overflow: hidden;
 
     border-radius: 16px;
 
     text-align: center;
+
+    img {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+.progress__point_last {
+    border-radius: 0 16px 16px 0;
 }
 
 .progress__point_active {

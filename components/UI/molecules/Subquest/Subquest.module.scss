@@ -13,6 +13,10 @@
     background-color: var(--background-white);
 
     cursor: pointer;
+
+    &:disabled {
+        cursor: default;
+    }
 }
 
 .subquest__content {

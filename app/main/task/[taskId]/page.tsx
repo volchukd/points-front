@@ -2,12 +2,15 @@
 
 import { useState } from 'react';
 
+import { useMediaQuery } from '@mantine/hooks';
 import { notFound, useRouter } from 'next/navigation';
 
 import { useQuestProgress } from '@/common/hooks/useQuestProgress';
 import { tasks, subquests } from '@/common/mockData/quest';
 import { ITaskProgress } from '@/common/mockData/quest/types';
+import { Breadcrumbs } from '@/components/UI/atoms/Breadcrumbs';
 import { Button } from '@/components/UI/atoms/Button';
+import { Icon32Px } from '@/components/UI/atoms/Icon32Px';
 import { LoadDataButton } from '@/components/UI/atoms/LoadDataButton';
 import { MarkdownText } from '@/components/UI/atoms/MarkdownText';
 import { Text } from '@/components/UI/atoms/Text';
@@ -35,21 +38,20 @@ export default function TaskPage({ params: { taskId } }: IProps) {
     notFound();
   }
 
+  const isDesktop = useMediaQuery('(min-width: 768px)');
+
   const taskProgress = progress.find((item) => item.taskId === taskId);
 
   const subquest = subquests.find((item) => item.tasks.has(task.id));
 
-  const uploadFile = (selectedFiles: File[]) => {
-    setFile(selectedFiles[0]);
+  const uploadFile = (selectedFiles: File[] | null) => {
+    if (selectedFiles) {
+      setFile(selectedFiles[0]);
+    }
   };
 
   const done = () => {
     if (!subquest) {
-      return;
-    }
-
-    if (taskProgress) {
-      router.push(`/main/subquest/${subquest.id}`);
       return;
     }
 
@@ -65,12 +67,34 @@ export default function TaskPage({ params: { taskId } }: IProps) {
       });
     }
 
-    router.push(`/main/subquest/${subquest.id}`);
+    if (isDesktop) {
+      router.push('/main/quest/');
+    } else {
+      router.push(`/main/subquest/${subquest.id}`);
+    }
   };
 
   return (
     <div>
-      <TopNavBar title={task.title} onBack={() => router.back()} />
+      <div className={classes.topNavBar}>
+        <TopNavBar title={task.title} onBack={() => router.back()} />
+      </div>
+      <div className={classes.breadcrumbs}>
+        <button onClick={() => router.back()}>
+          <Icon32Px name="arrowBack" />
+        </button>
+        <Breadcrumbs
+          breadcrumbs={[
+            {
+              text: 'Квест: Переезд',
+              onClick: () => router.push('/main/quest/'),
+            },
+            {
+              text: task.title,
+            },
+          ]}
+        />
+      </div>
       <div className={classes.wrapper}>
         {taskProgress?.status === 'inProcess' && (
           <NotificationCard
@@ -96,9 +120,10 @@ export default function TaskPage({ params: { taskId } }: IProps) {
             <LoadDataButton
               label="Добавить фото документа"
               onChange={uploadFile}
+              className={classes.button}
             />
           ) : (
-            <Button text="Готово" onClick={done} />
+            <Button text="Готово" onClick={done} className={classes.button} />
           ),
         )}
       </div>

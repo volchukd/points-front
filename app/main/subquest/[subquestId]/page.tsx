@@ -66,7 +66,7 @@ export default function SubquestPage({
                 key={task.id}
                 title={task.title}
                 status={task.status ?? 'available'}
-                onClick={() => router.push(`/task/${task.id}`)}
+                onClick={() => router.push(`/main/task/${task.id}`)}
               />
             ))}
       </div>

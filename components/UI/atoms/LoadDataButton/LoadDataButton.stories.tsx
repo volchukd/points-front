@@ -13,7 +13,6 @@ type Story = StoryObj<typeof LoadDataButton>;
 
 export const Default: Story = {
   args: {
-    id: 'fileInput',
     label: 'Добавить фото документа ',
   },
 };

@@ -1,3 +1,5 @@
+import cx from 'clsx';
+
 import { Icon32Px } from '@/components/UI/atoms/Icon32Px';
 import { Text } from '@/components/UI/atoms/Text/Text';
 
@@ -7,11 +9,24 @@ interface IProps {
   title: string;
   state: React.ReactNode;
   onClick?: () => void;
+  className?: string;
+  disabled?: boolean;
 }
 
-export function Subquest({ title, state, onClick }: IProps) {
+export function Subquest({
+  title,
+  state,
+  onClick,
+  className,
+  disabled,
+}: IProps) {
   return (
-    <button className={classes.subquest} type="button" onClick={onClick}>
+    <button
+      className={cx(classes.subquest, className)}
+      type="button"
+      onClick={onClick}
+      disabled={disabled}
+    >
       <div className={classes.subquest__content}>
         {state}
 
