@@ -75,7 +75,7 @@ export default function Quests() {
                       key={task.id}
                       status={task.progress ?? 'available'}
                       title={task.title}
-                      onClick={() => router.push(`/task/${task.id}`)}
+                      onClick={() => router.push(`/main/task/${task.id}`)}
                     />
                   ))}
                 </div>

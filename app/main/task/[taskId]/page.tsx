@@ -55,15 +55,6 @@ export default function TaskPage({ params: { taskId } }: IProps) {
       return;
     }
 
-    if (taskProgress) {
-      if (isDesktop) {
-        router.push('/main/quest/');
-      } else {
-        router.push(`/main/subquest/${subquest.id}`);
-      }
-      return;
-    }
-
     if (file) {
       addProgressItem({
         taskId: task.id,
@@ -76,7 +67,11 @@ export default function TaskPage({ params: { taskId } }: IProps) {
       });
     }
 
-    router.push(`/main/subquest/${subquest.id}`);
+    if (isDesktop) {
+      router.push('/main/quest/');
+    } else {
+      router.push(`/main/subquest/${subquest.id}`);
+    }
   };
 
   return (
