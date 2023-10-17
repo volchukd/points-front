@@ -24,8 +24,11 @@
 
 @media (width >= 700px) {
     .layout {
-        padding-left: 191px;
         gap: 0;
+    }
+
+    .layout__nav {
+        padding-left: 191px;
     }
 
     .layout__progress {

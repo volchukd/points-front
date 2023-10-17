@@ -24,7 +24,9 @@ export default function OnBoardingLayout({ children }: IProps) {
 
   return (
     <div className={classes.layout}>
-      <TopNavBar title="Квест: Переезд" onBack={() => onBack()} />
+      <div className={classes.layout__nav}>
+        <TopNavBar title="Квест: Переезд" onBack={() => onBack()} />
+      </div>
 
       <div className={classes.layout__progress}>
         <ProgressBar progress={progress} transitionTime={0.25} />
