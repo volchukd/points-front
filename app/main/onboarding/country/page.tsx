@@ -1,13 +1,13 @@
 'use client';
 
-import { useSearchParams } from 'next/navigation';
-
-import { Country } from '@/components/UI/organisms/Country';
+import { redirect, usePathname } from 'next/navigation';
 
 export default function Page() {
-  const searchParams = useSearchParams();
+  const countryId = localStorage.getItem('country');
 
-  const countryId = searchParams.get('country') ?? '';
+  const pathName = usePathname();
 
-  return <Country id={countryId} />;
+  const isLinkNotValid = countryId !== null && !pathName.endsWith(countryId);
+
+  return isLinkNotValid ? redirect(`${pathName}/${countryId}`) : <div />;
 }

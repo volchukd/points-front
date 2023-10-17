@@ -19,7 +19,7 @@ interface IPropsWithoutValue extends ICommonProps {
   value?: never;
 }
 
-export function InputChecbox({
+export function InputCheckbox({
   name,
   checked,
   onChange,
@@ -34,9 +34,13 @@ export function InputChecbox({
         type="checkbox"
         name={name}
         checked={checked}
-        onChange={() =>
-          typeof value === 'string' ? onChange(value) : onChange(!checked)
-        }
+        onChange={() => {
+          if (typeof value === 'string') {
+            onChange(checked ? '' : value);
+          } else {
+            onChange(!checked);
+          }
+        }}
         required={required}
         disabled={disabled}
       />

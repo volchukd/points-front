@@ -1,18 +1,7 @@
 'use client';
 
-import { useRouter } from 'next/navigation';
-
-import { Button } from '@/components/UI/atoms/Button';
+import { Dashboard } from '@/components/UI.old/pages/Dashboard';
 
 export default function Page() {
-  const router = useRouter();
-
-  return (
-    <div>
-      <Button
-        text="Пройти онбординг"
-        onClick={() => router.push('/onboarding')}
-      />
-    </div>
-  );
+  return <Dashboard />;
 }

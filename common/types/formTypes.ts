@@ -57,6 +57,8 @@ export interface IFormField {
   params: IDefaultFormFieldParams;
 
   required?: boolean;
+  minLength?: number;
+  maxLength?: number;
   disabled?: boolean;
   notification?: string;
   childrenFields?: IFormField[];

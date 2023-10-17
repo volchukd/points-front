@@ -1,15 +1,15 @@
 'use client';
 
-import { useSearchParams } from 'next/navigation';
-
-import { residencePermitInfo } from '@/app/onboarding/config';
+import { residencePermitInfo } from '@/app/main/onboarding/config';
 import { ResidencePermitInfo } from '@/components/UI/organisms/ResidencePermitInfo';
 
-export default function Page() {
-  const searchParams = useSearchParams();
+interface IProps {
+  params: {
+    residencePermitId: string;
+  };
+}
 
-  const residencePermitId = searchParams.get('residence');
-
+export default function Page({ params: { residencePermitId } }: IProps) {
   const currentResidencePermit =
     residencePermitInfo.find((permit) => permit.id === residencePermitId) ??
     residencePermitInfo[0];

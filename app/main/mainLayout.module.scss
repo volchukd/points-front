@@ -2,4 +2,12 @@
     position: relative;
     box-sizing: border-box;
     min-height: 100dvh;
+
+    padding: 0 0 56px;
+}
+
+@media (width >= 700px) {
+    .mainLayout {
+        padding: 0 191px;
+    }
 }

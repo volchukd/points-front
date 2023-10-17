@@ -4,22 +4,34 @@ import React from 'react';
 
 import { useRouter, useSearchParams } from 'next/navigation';
 
+import { onBoardingPagesWithOrder } from '@/app/main/onboarding/config';
+import { useNavigateOnboarding } from '@/common/hooks/useNavigateOnboarding';
 import { Button } from '@/components/UI/atoms/Button';
 
 import classes from './residencePermitInfoLayout.module.scss';
 
 interface IProps {
   children: React.ReactNode;
+  params: {
+    residencePermitId: string;
+  };
 }
 
-export default function ResidencePermitInfoLayout({ children }: IProps) {
+export default function ResidencePermitInfoLayout({
+  children,
+  params: { residencePermitId },
+}: IProps) {
   const searchParams = useSearchParams();
 
   const router = useRouter();
 
+  const { nextPageLink } = useNavigateOnboarding({
+    pagesWithOrder: onBoardingPagesWithOrder,
+    slug: residencePermitId,
+  });
+
   const saveAnswers = () => {
     const countryId = searchParams.get('country');
-    const residencePermitId = searchParams.get('residence');
 
     localStorage.setItem(
       'onboarding',
@@ -32,7 +44,7 @@ export default function ResidencePermitInfoLayout({ children }: IProps) {
 
   const buttonHandleClick = () => {
     saveAnswers();
-    router.push('/onboarding/questions');
+    router.push(nextPageLink);
   };
 
   return (

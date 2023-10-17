@@ -1,1 +1,1 @@
-export { InputChecbox } from './InputCheckbox';
+export { InputCheckbox } from './InputCheckbox';

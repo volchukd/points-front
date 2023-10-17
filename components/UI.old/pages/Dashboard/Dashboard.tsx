@@ -20,6 +20,7 @@ import { Services } from './Services';
 import { Stories } from './Stories/Stories';
 
 import classes from './Dashboard.module.scss';
+import { Button } from '@/components/UI/atoms/Button';
 
 const stories = storiesData.map((item) => (
   <Stories img={item.img} key={item.id} isActive={item.isActive} />
@@ -46,7 +47,12 @@ export function Dashboard() {
       <div className={classes.dashboard__stories}>
         <Slider elements={stories} />
       </div>
-      <button onClick={() => router.push('onboarding')}>onBoarding</button>
+
+      <Button
+        text="OnBoarding"
+        onClick={() => router.push('/main/onboarding')}
+      />
+
       <div className={classes.dashboard__quest}>
         {/* {countryId ? (
           <Quest

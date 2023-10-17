@@ -1,15 +1,9 @@
-'use client';
+import { redirect } from 'next/navigation';
 
-import Link from 'next/link';
-
-import { countriesInfo, EOnBoardingNavLinks } from '@/app/onboarding/config';
-import { ChooseCountry } from '@/components/UI/organisms/OnBoarding/ChooseCountry';
+import { onBoardingPagesWithOrder } from '@/app/main/onboarding/config';
 
 export default function Page() {
-  return (
-    <>
-      <ChooseCountry countriesInfo={countriesInfo} />
-      <Link href={EOnBoardingNavLinks.questions} />
-    </>
-  );
+  const firstPage = onBoardingPagesWithOrder.find((page) => page.order === 1);
+
+  return redirect(firstPage?.link ?? '/');
 }

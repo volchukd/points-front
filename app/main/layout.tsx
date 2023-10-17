@@ -7,8 +7,8 @@ import classes from './mainLayout.module.scss';
 export default function MainLayout({ children }: PropsWithChildren) {
   return (
     <div className={classes.mainLayout}>
-      {children}
       <Menu />
+      {children}
     </div>
   );
 }
