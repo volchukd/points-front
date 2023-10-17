@@ -1,1 +1,0 @@
-export { BigInfoCard } from './BigInfoCard';

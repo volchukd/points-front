@@ -1,7 +1,7 @@
 import React, { ReactNode } from 'react';
 
 import ReactMarkdown from 'react-markdown';
-import rehypeRaw from 'rehype-raw';
+// import rehypeRaw from 'rehype-raw';
 import remarkGfm from 'remark-gfm';
 
 import classes from './MarkdownText.module.scss';
@@ -45,7 +45,7 @@ export function MarkdownText({ markdown }: IProps) {
   return (
     <ReactMarkdown
       remarkPlugins={[remarkGfm]}
-      rehypePlugins={[rehypeRaw]}
+      // rehypePlugins={[rehypeRaw]}
       components={{
         p: Paragraph,
         h1: Heading1,

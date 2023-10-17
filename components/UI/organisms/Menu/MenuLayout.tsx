@@ -1,3 +1,5 @@
+'use client';
+
 import { useEffect, useState } from 'react';
 
 import Logo from './logo.png';
@@ -9,11 +11,11 @@ interface IProps {
 }
 
 export function MenuLayout({ children }: IProps) {
-  const [isScreenWide, setIsScreenWide] = useState<boolean>(
-    window?.innerWidth > 700,
-  );
+  const [isScreenWide, setIsScreenWide] = useState<boolean>(false);
 
   useEffect(() => {
+    setIsScreenWide(window.innerWidth > 700);
+
     const updateIsScreenWide = () => {
       setIsScreenWide(window.innerWidth > 700);
     };

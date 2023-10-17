@@ -1,9 +1,17 @@
 'use client';
 
+import { useEffect, useState } from 'react';
+
 import { redirect, usePathname } from 'next/navigation';
 
 export default function Page() {
-  const residencePermitId = localStorage.getItem('residencePermitId');
+  const [residencePermitId, setResidencePermitId] = useState('');
+
+  useEffect(() => {
+    const newResidencePermitId = localStorage.getItem('residencePermitId');
+
+    setResidencePermitId(newResidencePermitId ?? '');
+  }, []);
 
   const pathName = usePathname();
 

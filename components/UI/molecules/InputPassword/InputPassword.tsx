@@ -74,7 +74,7 @@ export function InputPassword({
         </button>
       </label>
 
-      {hasError && <Notification text={errorMessage} />}
+      {hasError && <Notification text={errorMessage} iconColor="blue" />}
     </div>
   );
 }
