@@ -31,7 +31,7 @@ export default function Page({ params: { questionId } }: IProps) {
   );
 
   return (
-    <>
+    <div>
       {activeQuestion ? (
         <OnBoardingQuestions
           formQuestion={activeQuestion}
@@ -40,7 +40,6 @@ export default function Page({ params: { questionId } }: IProps) {
       ) : (
         <>no question find / routing error</>
       )}
-      <div />
-    </>
+    </div>
   );
 }
