@@ -1,0 +1,49 @@
+.emptyPage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.emptyPage__header {
+    @media (min-width: 700px) {
+        display: none;
+    }
+}
+
+.emptyPage__icon {
+    padding-top: 60px;
+
+    @media (min-width: 700px) {
+        padding-top: 146px;
+    }
+}
+
+.emptyPage__textImage {
+    width: 100%;
+    max-width: 431px;
+    padding-top: 16px;
+
+    @media (min-width: 700px) {
+        padding-top: 22px;
+    }
+}
+
+.emptyPage__subTextImage {
+    width: 100%;
+    max-width: 431px;
+    padding-top: 8px;
+
+    @media (min-width: 700px) {
+        padding-top: 16px;
+    }
+}
+
+.emptyPage__button {
+    width: 100%;
+    max-width: 361px;
+    padding-top: 142px;
+
+    @media (min-width: 700px) {
+        padding-top: 250px;
+    }
+}

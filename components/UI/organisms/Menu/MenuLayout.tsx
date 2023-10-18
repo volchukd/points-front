@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 
-import Logo from './logo.png';
+import { Logo } from '@/components/UI/atoms/Logo';
 
 import classes from './MenuLayout.module.scss';
 
@@ -30,7 +30,9 @@ export function MenuLayout({ children }: IProps) {
   return (
     <nav className={classes.menuLayout}>
       {isScreenWide && (
-        <img src={Logo.src} alt="logo" className={classes.menuLayout__img} />
+        <div className={classes.menuLayout__logo}>
+          <Logo />
+        </div>
       )}
       <ul className={classes.menuLayout__list}>
         {children.map((child, i) => (
