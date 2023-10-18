@@ -10,9 +10,11 @@
     display: flex;
     align-items: center;
     justify-content: center;
-
     width: 28px;
+    min-width: 28px;
     height: 28px;
+
+    min-height: 28px;
     margin: 0;
 
     border-radius: 50%;
@@ -26,8 +28,10 @@
     content: '';
 
     display: block;
-    width: 65%;
-    height: 65%;
+    width: 18px;
+    min-width: 18px;
+    height: 18px;
+    min-height: 18px;
 
     border-radius: 50%;
 
