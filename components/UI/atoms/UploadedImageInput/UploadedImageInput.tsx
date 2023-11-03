@@ -1,5 +1,7 @@
 import { CSSProperties, useEffect, useRef, useState } from 'react';
 
+import { Icon32Px } from '../Icon32Px';
+
 import classes from './UploadedImageInput.module.scss';
 
 interface IProps {
@@ -44,8 +46,11 @@ export function UploadedImageInput({ imageFile, onChange }: IProps) {
 
   return objectUrl ? (
     <div className={classes.container}>
-      <button onClick={handleClick}>
+      <button onClick={handleClick} className={classes.container__button}>
         <img src={objectUrl} alt="uploaded" />
+        <div className={classes.container__icon}>
+          <Icon32Px name="camera" color="white" />
+        </div>
       </button>
       <input
         type="file"
