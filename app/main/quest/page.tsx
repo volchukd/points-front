@@ -10,6 +10,7 @@ import { quests, subquests, tasks } from '@/common/mockData/quest';
 import type { ITaskProgress } from '@/common/mockData/quest/types';
 import { Breadcrumbs } from '@/components/UI/atoms/Breadcrumbs';
 import { Icon32Px } from '@/components/UI/atoms/Icon32Px';
+import { ProgressPoints } from '@/components/UI/atoms/ProgressPoints/ProgressPoints';
 import { SubquestState } from '@/components/UI/atoms/SubquestState';
 import { Text } from '@/components/UI/atoms/Text';
 import { Subquest } from '@/components/UI/molecules/Subquest';
@@ -51,6 +52,21 @@ export default function Quests() {
       </div>
 
       <div className={classes.questWrapper}>
+        <ProgressPoints
+          steps={data.subquestGroups.map((group) => ({
+            title: group.title,
+            count:
+              group.subquests.reduce(
+                (acc, subquest) => acc + subquest.tasks.length,
+                0,
+              ) || 1,
+            progress: group.subquests.reduce(
+              (acc, subquest) => acc + subquest.progress,
+              0,
+            ),
+          }))}
+        />
+
         {data.subquestGroups.map((subquestGroup) => (
           <div key={subquestGroup.id}>
             <Text as="h2" color="black" variant="h2">
