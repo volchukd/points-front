@@ -14,6 +14,7 @@ import { Icon32Px } from '@/components/UI/atoms/Icon32Px';
 import { LoadDataButton } from '@/components/UI/atoms/LoadDataButton';
 import { MarkdownText } from '@/components/UI/atoms/MarkdownText';
 import { Text } from '@/components/UI/atoms/Text';
+import { UploadedImageInput } from '@/components/UI/atoms/UploadedImageInput';
 import { NotificationCard } from '@/components/UI/molecules/NotificationCard';
 import { TopNavBar } from '@/components/UI/molecules/TopNavBar';
 
@@ -44,9 +45,13 @@ export default function TaskPage({ params: { taskId } }: IProps) {
 
   const subquest = subquests.find((item) => item.tasks.has(task.id));
 
-  const uploadFile = (selectedFiles: File[] | null) => {
+  const uploadFile = (selectedFiles: File[] | File | null) => {
     if (selectedFiles) {
-      setFile(selectedFiles[0]);
+      if (Array.isArray(selectedFiles)) {
+        setFile(selectedFiles[0]);
+      } else {
+        setFile(selectedFiles);
+      }
     }
   };
 
@@ -109,6 +114,8 @@ export default function TaskPage({ params: { taskId } }: IProps) {
         {file !== undefined && (
           <div>
             <Text variant="h3">Фотография</Text>
+
+            <UploadedImageInput imageFile={file} onChange={uploadFile} />
           </div>
         )}
 
