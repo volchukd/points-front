@@ -42,43 +42,46 @@ export default function Quests() {
       <div className={classes.topNavBar}>
         <TopNavBar title={data.title} onBack={() => router.back()} />
       </div>
+
       <div className={classes.breadcrumbs}>
         <button onClick={() => router.back()}>
           <Icon32Px name="arrowBack" />
         </button>
         <Breadcrumbs breadcrumbs={[{ text: 'Квест: Переезд' }]} />
       </div>
+
       <div className={classes.questWrapper}>
         {data.subquestGroups.map((subquestGroup) => (
           <div key={subquestGroup.id}>
             <Text as="h2" color="black" variant="h2">
               {subquestGroup.title}
             </Text>
+
             <div className={classes.subquestsWrapper}>
               {subquestGroup.subquests.map((subquest) => (
-                <div className={classes.subquest}>
-                  <Subquest
-                    key={subquest.id}
-                    title={subquest.title}
-                    disabled={isDesktop}
-                    state={
-                      <SubquestState
-                        type={subquest.id === '1' ? 'actual' : 'unavailable'}
-                        amountOfDoneTasks={subquest.progress}
-                        amountOfTasksToDo={subquest.count}
-                      />
-                    }
-                    onClick={() => router.push(`/main/subquest/${subquest.id}`)}
-                  />
-                  {subquest.tasks.map((task) => (
-                    <Task
-                      key={task.id}
-                      status={task.progress ?? 'available'}
-                      title={task.title}
-                      onClick={() => router.push(`/main/task/${task.id}`)}
+                <Subquest
+                  key={subquest.id}
+                  title={subquest.title}
+                  state={
+                    <SubquestState
+                      type={subquest.id === '1' ? 'actual' : 'unavailable'}
+                      amountOfDoneTasks={subquest.progress}
+                      amountOfTasksToDo={subquest.count}
                     />
-                  ))}
-                </div>
+                  }
+                  onClick={() => router.push(`/main/subquest/${subquest.id}`)}
+                  tasks={
+                    isDesktop &&
+                    subquest.tasks.map((task) => (
+                      <Task
+                        key={task.id}
+                        status={task.progress ?? 'available'}
+                        title={task.title}
+                        onClick={() => router.push(`/main/task/${task.id}`)}
+                      />
+                    ))
+                  }
+                />
               ))}
             </div>
           </div>
