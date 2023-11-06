@@ -4,12 +4,11 @@
     justify-content: space-between;
     gap: 16px;
 
-    max-width: 860px;
-
     margin: 0 auto;
     padding: 24px 16px;
 
     @media (min-width: 768px) {
+        width: 56vw;
         padding-top: 88px;
     }
 }
@@ -37,7 +36,7 @@
         display: flex;
         position: absolute;
         top: 18px;
-        left: 240px;
+        left: 20px;
         align-items: center;
         gap: 4px;
     }

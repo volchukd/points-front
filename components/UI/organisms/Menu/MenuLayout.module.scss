@@ -32,9 +32,8 @@
     padding-top: 35px;
 }
 
-@media (width >= 700px) {
+@media (min-width: 700px) {
     .menuLayout {
-        position: absolute;
         top: 0;
         left: 0;
         width: 191px;
@@ -44,7 +43,6 @@
     }
 
     .menuLayout__list {
-        display: flex;
         flex-direction: column;
         max-width: 151px;
 
