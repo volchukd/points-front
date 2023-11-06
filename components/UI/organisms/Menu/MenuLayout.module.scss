@@ -24,8 +24,9 @@
     }
 }
 
-.menuLayout__img {
-    display: block;
+.menuLayout__logo {
+    width: min-content;
+
     margin: 0 auto;
 
     padding-top: 35px;
@@ -49,8 +50,6 @@
 
         margin-top: 26px;
         gap: 8px;
-
-        background: url('./logo.png') 10px 10px 100% no-repeat;
     }
 
     .menu {

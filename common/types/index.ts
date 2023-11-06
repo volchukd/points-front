@@ -16,6 +16,7 @@ export interface IResponseInfo {
 export interface ITask {
   id: string;
   description: string;
+  status?: TStatusIconStatus;
   done?: boolean;
 }
 
