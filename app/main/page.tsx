@@ -4,8 +4,8 @@ import { storiesData } from '@/common/mockData';
 import { pageQuestProgress } from '@/common/mockData/Quests/pageQuestProgress';
 import { Button } from '@/components/UI/atoms/Button';
 import { Slider } from '@/components/UI/atoms/Slider';
-import { ActiveQuests } from '@/components/UI/molecules/ActiveQuests/ActiveQuests';
 import { ContainerCard } from '@/components/UI/molecules/ContainerCard';
+import { ActiveQuests } from '@/components/UI/organisms/ActiveQuests/ActiveQuests';
 import { StoryCard } from '@/components/UI/organisms/StoryCard';
 
 const stories = storiesData.map((item) => (

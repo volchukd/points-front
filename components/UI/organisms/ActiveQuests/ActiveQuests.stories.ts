@@ -5,7 +5,7 @@ import { pageQuestProgress } from '@/common/mockData/Quests/pageQuestProgress';
 import { ActiveQuests } from './ActiveQuests';
 
 const meta: Meta<typeof ActiveQuests> = {
-  title: 'Molecules/ActiveQuests',
+  title: 'Organisms/ActiveQuests',
   component: ActiveQuests,
 };
 
