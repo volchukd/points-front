@@ -1,0 +1,26 @@
+.mainLayout {
+    box-sizing: border-box;
+    min-height: 100dvh;
+    padding: 16px var(--spacing-lg) 56px;
+}
+
+.mainLayout__children {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 24px;
+}
+
+@media (width >= 700px) {
+    .mainLayout {
+        display: flex;
+        justify-content: center;
+        margin-left: 175px;
+        padding-top: 87px;
+    }
+
+    .mainLayout__children {
+        width: 734px;
+        gap: 47px;
+    }
+}
