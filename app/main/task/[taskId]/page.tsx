@@ -1,10 +1,9 @@
 'use client';
 
-import { useState } from 'react';
-
 import { useMediaQuery } from '@mantine/hooks';
 import { notFound, useRouter } from 'next/navigation';
 
+import { useFile } from '@/common/hooks/useFile';
 import { useQuestProgress } from '@/common/hooks/useQuestProgress';
 import { tasks, subquests } from '@/common/mockData/quest';
 import { ITaskProgress } from '@/common/mockData/quest/types';
@@ -31,29 +30,11 @@ export default function TaskPage({ params: { taskId } }: IProps) {
 
   const { progress, addProgressItem } = useQuestProgress();
 
-  const [file, setFile] = useState<File>();
+  const { file, upload } = useFile();
 
-  const task = tasks.find(({ id }) => id === taskId);
-
-  if (!task) {
-    notFound();
-  }
+  const { task, taskProgress, subquest } = getData(taskId, progress);
 
   const isDesktop = useMediaQuery('(min-width: 768px)');
-
-  const taskProgress = progress.find((item) => item.taskId === taskId);
-
-  const subquest = subquests.find((item) => item.tasks.has(task.id));
-
-  const uploadFile = (selectedFiles: File[] | File | null) => {
-    if (selectedFiles) {
-      if (Array.isArray(selectedFiles)) {
-        setFile(selectedFiles[0]);
-      } else {
-        setFile(selectedFiles);
-      }
-    }
-  };
 
   const done = () => {
     if (!subquest) {
@@ -115,7 +96,7 @@ export default function TaskPage({ params: { taskId } }: IProps) {
           <div>
             <Text variant="h3">Фотография</Text>
 
-            <UploadedImageInput imageFile={file} onChange={uploadFile} />
+            <UploadedImageInput imageFile={file} onChange={upload} />
           </div>
         )}
 
@@ -126,7 +107,7 @@ export default function TaskPage({ params: { taskId } }: IProps) {
             taskProgress?.status !== 'inProcess' ? (
             <LoadDataButton
               label="Добавить фото документа"
-              onChange={uploadFile}
+              onChange={upload}
               className={classes.button}
             />
           ) : (
@@ -136,6 +117,20 @@ export default function TaskPage({ params: { taskId } }: IProps) {
       </div>
     </div>
   );
+}
+
+function getData(taskId: string, progress: ITaskProgress[]) {
+  const task = tasks.find(({ id }) => id === taskId);
+
+  if (!task) {
+    notFound();
+  }
+
+  const taskProgress = progress.find((item) => item.taskId === taskId);
+
+  const subquest = subquests.find((item) => item.tasks.has(task.id));
+
+  return { task, taskProgress, subquest };
 }
 
 function checkDone(progress: ITaskProgress | undefined, node: React.ReactNode) {

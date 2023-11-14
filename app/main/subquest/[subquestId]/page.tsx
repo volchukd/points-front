@@ -4,6 +4,7 @@ import { useRouter } from 'next/navigation';
 
 import { useQuestProgress } from '@/common/hooks/useQuestProgress';
 import { subquests, quests, tasks } from '@/common/mockData/quest';
+import type { ITaskProgress } from '@/common/mockData/quest/types';
 import { SubquestState } from '@/components/UI/atoms/SubquestState';
 import { Subquest } from '@/components/UI/molecules/Subquest';
 import { Task } from '@/components/UI/molecules/Task';
@@ -20,34 +21,16 @@ export default function SubquestPage({
 
   const { progress } = useQuestProgress();
 
-  const subquest = subquests.find((item) => item.id === subquestId);
+  const data = getSubquestData(subquestId, progress);
 
-  if (!subquest) {
+  if (!data) {
     return <div>Сабквест не найден</div>;
   }
-
-  const data = {
-    id: subquest.id,
-    title: subquest.title,
-    tasks: tasks
-      .filter((task) => subquest.tasks.has(task.id))
-      .map((task) => ({
-        ...task,
-        status: progress.find((item) => item.taskId === task.id)?.status,
-      })),
-    progress: progress.reduce(
-      (acc, task) =>
-        subquest.tasks.has(task.taskId) && task.status === 'finished'
-          ? acc + 1
-          : acc,
-      0,
-    ),
-    count: subquest.tasks.size,
-  };
 
   return (
     <>
       <TopNavBar title={quests[0].title} onBack={() => router.back()} />
+
       <div className={classes.subquest}>
         <Subquest
           title={data.title}
@@ -72,4 +55,34 @@ export default function SubquestPage({
       </div>
     </>
   );
+}
+
+function getSubquestData(subquestId: string, progress: ITaskProgress[]) {
+  const subquest = subquests.find((item) => item.id === subquestId);
+
+  if (!subquest) {
+    return undefined;
+  }
+
+  const currentTasks = tasks.filter((task) => subquest.tasks.has(task.id));
+
+  let subquestProgress = 0;
+
+  const currentTasksWithStatus = currentTasks.map((task) => {
+    const status = progress.find((item) => item.taskId === task.id)?.status;
+
+    if (status === 'finished') {
+      subquestProgress += 1;
+    }
+
+    return { ...task, status };
+  });
+
+  return {
+    id: subquest.id,
+    title: subquest.title,
+    tasks: currentTasksWithStatus,
+    progress: subquestProgress,
+    count: subquest.tasks.size,
+  };
 }
