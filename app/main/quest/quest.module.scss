@@ -3,15 +3,13 @@
     flex-direction: column;
     gap: 24px;
 
-    max-width: 1051px;
-
     padding: 24px var(--spacing-lg) 80px;
 
     @media (min-width: 768px) {
+        width: 56vw;
         margin: 0 auto;
         padding-top: 88px;
-        padding-right: 40px;
-        padding-left: 231px;
+        gap: 32px;
     }
 }
 
@@ -33,12 +31,6 @@
     }
 }
 
-.subquest {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
-
 .breadcrumbs {
     display: none;
 
@@ -50,7 +42,7 @@
         display: flex;
         position: absolute;
         top: 18px;
-        left: 240px;
+        left: 20px;
         align-items: center;
         gap: 4px;
     }
