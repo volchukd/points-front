@@ -6,6 +6,7 @@ export type Icon32PxColor = Extract<
   Color,
   | 'inherit'
   | 'black'
+  | 'white'
   | 'gray90'
   | 'gray70'
   | 'gray30'

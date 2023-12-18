@@ -4,8 +4,7 @@ import cx from 'clsx';
 
 import { Icon32Px } from '../../atoms/Icon32Px';
 import { InputField } from '../../atoms/InputField';
-import { InputLabel } from '../../atoms/InputLabel';
-import { Notification } from '../../atoms/Notification';
+import { InputWrapper } from '../InputWrapper/InputWrapper';
 
 import classes from './InputPassword.module.scss';
 
@@ -38,43 +37,34 @@ export function InputPassword({
   const inputType = isInputTypePassword ? 'password' : 'text';
 
   return (
-    <div className={classes.wrapper}>
-      <label
-        htmlFor={id}
-        className={cx(classes.input, {
-          [classes.input_hasError]: hasError,
+    <InputWrapper
+      label={label}
+      id={id}
+      inputHasValue={inputHasValue}
+      errorMessage={errorMessage}
+      hasError={hasError}
+      disabled={disabled}
+    >
+      <InputField
+        id={id}
+        className={cx(classes.input__field, {
+          [classes.input__field_withValue]: inputHasValue,
           [classes.input_disabled]: disabled,
         })}
+        placeholder={placeholder ?? ''}
+        type={inputType}
+        onChange={(e) => {
+          setValue(e.target.value);
+        }}
+      />
+
+      <button
+        className={classes.input__changeType}
+        type="button"
+        onClick={() => setIsInputTypePassword(!isInputTypePassword)}
       >
-        <InputField
-          id={id}
-          className={cx(classes.input__field, {
-            [classes.input__field_withValue]: inputHasValue,
-          })}
-          placeholder={placeholder ?? ''}
-          type={inputType}
-          onChange={(e) => {
-            setValue(e.target.value);
-          }}
-        />
-
-        <InputLabel
-          text={label}
-          className={cx(classes.input__label, {
-            [classes.input__label_visible]: inputHasValue,
-          })}
-        />
-
-        <button
-          className={classes.input__changeType}
-          type="button"
-          onClick={() => setIsInputTypePassword(!isInputTypePassword)}
-        >
-          {changeTypeIcon}
-        </button>
-      </label>
-
-      {hasError && <Notification text={errorMessage} iconColor="blue" />}
-    </div>
+        {changeTypeIcon}
+      </button>
+    </InputWrapper>
   );
 }

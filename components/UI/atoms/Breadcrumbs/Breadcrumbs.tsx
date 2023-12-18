@@ -15,7 +15,9 @@ interface IProps {
 
 export function Breadcrumbs(props: IProps) {
   const { breadcrumbs } = props;
-  const [activeIndex, setActiveIndex] = useState<number | null>(null);
+  const [activeIndex, setActiveIndex] = useState<number | null>(
+    breadcrumbs.length - 1,
+  );
 
   const handleBreadcrumbClick = (index: number) => {
     setActiveIndex(index);

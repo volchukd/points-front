@@ -27,6 +27,10 @@
     @include svg-color(var(--user-interface-black));
 }
 
+.white {
+    @include svg-color(var(--primary-space-blue));
+}
+
 .gray90 {
     @include svg-color(var(--user-interface-gray-90));
 }

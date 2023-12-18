@@ -15,6 +15,6 @@ export const Default: Story = {
   args: {
     status: 'notAvailable',
     title: 'Справка о несудимости',
-    // buttonOnClick: () => console.log('click'),
+    onClick: () => console.log('click'),
   },
 };

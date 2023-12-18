@@ -1,7 +1,7 @@
-import React, { ReactNode } from 'react';
+import { ReactNode } from 'react';
 
 import ReactMarkdown from 'react-markdown';
-// import rehypeRaw from 'rehype-raw';
+import rehypeRaw from 'rehype-raw';
 import remarkGfm from 'remark-gfm';
 
 import classes from './MarkdownText.module.scss';
@@ -41,23 +41,45 @@ function Select({ children }: { children: ReactNode }) {
   return <select className={classes.markdown__select}>{children}</select>;
 }
 
+const components = {
+  p: ({ children }: { children?: ReactNode }) => (
+    <Paragraph>{children}</Paragraph>
+  ),
+  h1: ({ children }: { children?: ReactNode }) => (
+    <Heading1>{children}</Heading1>
+  ),
+  h2: ({ children }: { children?: ReactNode }) => (
+    <Heading2>{children}</Heading2>
+  ),
+  h3: ({ children }: { children?: ReactNode }) => (
+    <Heading3>{children}</Heading3>
+  ),
+  ul: ({ children }: { children?: ReactNode }) => (
+    <UnorderedList>{children}</UnorderedList>
+  ),
+  ol: ({ children }: { children?: ReactNode }) => (
+    <OrderedList>{children}</OrderedList>
+  ),
+  li: ({ children }: { children?: ReactNode }) => (
+    <ListItem>{children}</ListItem>
+  ),
+  em: ({ children }: { children?: ReactNode }) => (
+    <Emphasis>{children}</Emphasis>
+  ),
+  strong: ({ children }: { children?: ReactNode }) => (
+    <Strong>{children}</Strong>
+  ),
+  select: ({ children }: { children?: ReactNode }) => (
+    <Select>{children}</Select>
+  ),
+};
+
 export function MarkdownText({ markdown }: IProps) {
   return (
     <ReactMarkdown
       remarkPlugins={[remarkGfm]}
-      // rehypePlugins={[rehypeRaw]}
-      components={{
-        p: Paragraph,
-        h1: Heading1,
-        h2: Heading2,
-        h3: Heading3,
-        ul: UnorderedList,
-        ol: OrderedList,
-        li: ListItem,
-        em: Emphasis,
-        strong: Strong,
-        select: Select,
-      }}
+      rehypePlugins={[rehypeRaw]}
+      components={components}
     >
       {markdown}
     </ReactMarkdown>
