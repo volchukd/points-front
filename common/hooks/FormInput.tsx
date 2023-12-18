@@ -37,7 +37,7 @@ export function FormInput(
           errorMessage=""
           hasError={false}
           disabled={false}
-          onChange={field.onChange}
+          // onChange={field.onChange}
         />
       );
 
@@ -76,7 +76,6 @@ export function FormInput(
         <Textarea
           name={name}
           multiline
-          isTransparent
           required={required}
           value={(field.value ?? '') as string}
           onChange={field.onChange}
