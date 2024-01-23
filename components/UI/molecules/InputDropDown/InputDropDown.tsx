@@ -2,6 +2,7 @@ import { useState, useRef, useEffect } from 'react';
 
 import cx from 'clsx';
 
+import { Icon32Px } from '../../atoms/Icon32Px';
 import { InputWrapper } from '../InputWrapper';
 
 import classes from './InputDropDown.module.scss';
@@ -94,7 +95,14 @@ export function InputDropDown({
         >
           {value || items[0].title}
         </button>
-        {isOpen && <ul className={classes.dropdown__list}>{options}</ul>}
+        {isOpen && (
+          <div className={classes.dropdown}>
+            <ul className={classes.dropdown__list}>{options}</ul>
+          </div>
+        )}
+      </div>
+      <div className={classes.icon}>
+        {isOpen ? <Icon32Px name="dropDownUp" /> : <Icon32Px name="dropDown" />}
       </div>
     </InputWrapper>
   );
