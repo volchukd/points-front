@@ -1,0 +1,26 @@
+@mixin text($pt) {
+    display: flex;
+    flex-direction: column;
+    gap: $pt;
+
+    padding-top: 32px;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    margin-top: 64px;
+    margin-bottom: 61px;
+
+    &__children {
+        @include text(16px);
+    }
+}
+
+.accountSettings {
+    @include text(16px);
+    align-items: center;
+}
