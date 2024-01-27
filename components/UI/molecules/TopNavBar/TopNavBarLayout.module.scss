@@ -1,6 +1,6 @@
 .topNavBarLayout {
     display: flex;
-    position: sticky;
+    position: fixed;
     z-index: 1;
     top: 0;
     right: 0;
@@ -18,8 +18,9 @@
     margin: 0 auto;
 }
 
-@media (width >= 700px) {
+@media (min-width: 700px) {
     .topNavBarLayout {
+        position: sticky;
         justify-content: start;
 
         background-color: transparent;
