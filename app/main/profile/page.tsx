@@ -6,6 +6,7 @@ import { InputAvatar } from '@/components/UI/atoms/InputAvatar/InputAvatar';
 import { Text } from '@/components/UI/atoms/Text';
 import { InputDateEntry } from '@/components/UI/molecules/InputDateEntry';
 import { InputDropDown } from '@/components/UI/molecules/InputDropDown/InputDropDown';
+import { InputPhone } from '@/components/UI/molecules/InputPhone/InputPhone';
 import { InputText } from '@/components/UI/molecules/InputText';
 
 import classes from './profileLayout.module.scss';
@@ -61,6 +62,13 @@ export default function Page() {
       />
       <div className={classes.container__children}>
         <Text variant="h3">Учетные данные</Text>
+        <InputPhone
+          label="Номер телефона"
+          id="hjgkjygfdgd"
+          errorMessage="Не правильно введена дата"
+          disabled={false}
+          hasError={false}
+        />
         <InputText
           id="dskjfidsjfg"
           type="email"

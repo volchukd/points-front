@@ -46,7 +46,7 @@ export function DatePicker({ dateValue, disabled }: IProps) {
           input: {
             padding: 0,
             background: disabled ? '#cfcfcf' : '',
-            fontFamily: 'Inter',
+            fontFamily: 'inter, sans-serif',
             fontSize: '16px',
             fontWeight: 400,
             lineHeight: '24px',

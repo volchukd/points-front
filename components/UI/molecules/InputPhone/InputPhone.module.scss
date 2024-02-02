@@ -21,7 +21,7 @@
     background-color: var(--user-interface-gray-20);
 }
 
-.phoneInput {
+.phoneInput input {
     font-family: var(--font-main);
     font-size: 16px;
     font-weight: 400;
@@ -33,12 +33,6 @@
 
     box-shadow: none !important;
 
-    font-family: var(--font-main);
-    font-size: 16px;
-    font-weight: 400;
-}
-
-.inputClass {
     font-family: var(--font-main);
     font-size: 16px;
     font-weight: 400;

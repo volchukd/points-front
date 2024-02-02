@@ -52,6 +52,12 @@ export function InputPhone({
             setValue(value);
           }}
           className={classes.phoneInput}
+          style={{
+            alignItems: 'center',
+            '--PhoneInputCountryFlag-backgroundColor--loading': 'transparent',
+            '--PhoneInputCountryFlag-borderWidth': '0',
+            '--PhoneInputCountryFlag-borderColor': 'transparent',
+          }}
         />
       </div>
     </InputWrapper>
