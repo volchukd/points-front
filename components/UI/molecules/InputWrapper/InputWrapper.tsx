@@ -8,13 +8,13 @@ import { Text } from '../../atoms/Text';
 import classes from './InputWrapper.module.scss';
 
 interface IProps {
-  id: string;
   label: string;
   inputHasValue: boolean;
-  errorMessage: string;
-  hasError: boolean;
-  disabled: boolean;
   children: ReactNode;
+  id?: string;
+  errorMessage?: string;
+  hasError?: boolean;
+  disabled?: boolean;
 }
 
 export function InputWrapper({
@@ -27,7 +27,7 @@ export function InputWrapper({
   children,
 }: IProps) {
   return (
-    <section className={classes.wrapper}>
+    <div className={classes.wrapper}>
       <label
         htmlFor={id}
         className={cx(classes.input, {
@@ -54,6 +54,6 @@ export function InputWrapper({
       </label>
 
       {hasError && <Notification text={errorMessage} iconColor="red" />}
-    </section>
+    </div>
   );
 }

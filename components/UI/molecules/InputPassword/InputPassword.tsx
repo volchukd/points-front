@@ -9,12 +9,14 @@ import { InputWrapper } from '../InputWrapper/InputWrapper';
 import classes from './InputPassword.module.scss';
 
 interface IProps {
-  id: string;
   label: string;
-  errorMessage: string;
-  hasError: boolean;
-  disabled: boolean;
+  errorMessage?: string;
+  hasError?: boolean;
+  disabled?: boolean;
+  id?: string;
   placeholder?: string;
+  value?: string;
+  onChange?: (value: string) => void;
 }
 
 export function InputPassword({
@@ -24,8 +26,9 @@ export function InputPassword({
   errorMessage,
   hasError,
   disabled,
+  value,
+  onChange,
 }: IProps) {
-  const [value, setValue] = useState('');
   const [isInputTypePassword, setIsInputTypePassword] = useState(true);
 
   const changeTypeIcon = isInputTypePassword ? (
@@ -33,14 +36,13 @@ export function InputPassword({
   ) : (
     <Icon32Px name="eyeOn" />
   );
-  const inputHasValue = value !== '';
   const inputType = isInputTypePassword ? 'password' : 'text';
 
   return (
     <InputWrapper
       label={label}
       id={id}
-      inputHasValue={inputHasValue}
+      inputHasValue={Boolean(value?.length)}
       errorMessage={errorMessage}
       hasError={hasError}
       disabled={disabled}
@@ -48,14 +50,13 @@ export function InputPassword({
       <InputField
         id={id}
         className={cx(classes.input__field, {
-          [classes.input__field_withValue]: inputHasValue,
+          [classes.input__field_withValue]: value?.length,
           [classes.input_disabled]: disabled,
         })}
-        placeholder={placeholder ?? ''}
+        placeholder={placeholder}
         type={inputType}
-        onChange={(e) => {
-          setValue(e.target.value);
-        }}
+        value={value}
+        onChange={onChange}
       />
 
       <button

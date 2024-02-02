@@ -15,61 +15,41 @@ interface IProps {
 }
 
 export function ProgressPoints({ steps }: IProps) {
-  const oneStepWidth = 760 / steps.length;
+  return (
+    <div className={classes.progress}>
+      {steps.map((step) => (
+        <div className={classes.progress__step}>
+          <div className={classes.progress__substeps}>
+            {renderSubSteps(step.count, step.progress)}
 
-  const subStep = (sub: number, progress: number, width: number) => {
-    const subitem = [];
-    let currentProgres = progress;
-    for (let i = 1; i <= sub; i += 1) {
-      subitem.push(
-        <div
-          key={i}
-          className={cx(classes.progress__point, {
-            [classes.progress__point_active]: currentProgres > 0,
-            [classes.progress__point_last]: currentProgres === 1,
-          })}
-          style={{
-            width: `${width}px`,
-          }}
-        />,
-      );
-      currentProgres -= 1;
-    }
-
-    return subitem;
-  };
-
-  const step = steps.map((item) => {
-    const oneStep = oneStepWidth / item.count;
-    const currentProgress = item.progress ? item.progress : 0;
-    return (
-      <div className={classes.progress__step}>
-        <div
-          className={classes.progress__substeps}
-          style={{
-            width: `${oneStepWidth}px`,
-          }}
-        >
-          {subStep(item.count, currentProgress, oneStep)}
-          {item.progress === item.count ? (
-            <div className={classes.progress__point_container}>
+            {step.progress === step.count && (
               <div className={classes.progress__point_end}>
                 <img src={ImgCheck.src} alt="check" />
               </div>
-            </div>
-          ) : null}
-        </div>
-        <div>
-          <Text
-            color={item.progress ? 'black' : 'gray70'}
-            className={classes.progress__title}
-          >
-            {item.title}
-          </Text>
-        </div>
-      </div>
-    );
-  });
+            )}
+          </div>
 
-  return <div className={classes.progress}>{step}</div>;
+          <Text color={step.progress ? 'black' : 'gray70'}>{step.title}</Text>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function renderSubSteps(count: number, progress = 0) {
+  const subItems = [];
+
+  for (let i = 1; i <= count; i += 1) {
+    subItems.push(
+      <div
+        key={i}
+        className={cx(classes.progress__point, {
+          [classes.progress__point_active]: i <= progress,
+          [classes.progress__point_last]: i === progress,
+        })}
+      />,
+    );
+  }
+
+  return subItems;
 }

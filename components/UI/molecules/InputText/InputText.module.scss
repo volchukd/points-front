@@ -7,10 +7,11 @@
 
     background-color: var(--user-interface-white);
 
+    cursor: text;
+
     &_withValue {
         top: 30px;
     }
-    cursor: text;
 }
 
 .input__field:focus {
