@@ -22,6 +22,15 @@
 }
 
 .dropdown {
+    position: relative;
+    z-index: 3;
+
+    border-radius: 16px;
+
+    outline: 1px solid var(--primary-blue);
+
+    background: var(--user-interface-white);
+
     &__button {
         color: black;
     }
@@ -30,12 +39,17 @@
         display: flex;
         flex-direction: column;
         padding: 16px;
-        gap: 16px;
 
-        border-radius: 16px;
+        gap: 16px;
     }
 
     &__item {
         display: block;
     }
+}
+
+.icon {
+    position: absolute;
+    top: 16px;
+    right: 16px;
 }
