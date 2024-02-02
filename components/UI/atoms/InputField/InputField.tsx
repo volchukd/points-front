@@ -1,8 +1,4 @@
-import React, { useState } from 'react';
-
 import cx from 'clsx';
-
-import { TInputOnChangeEvent } from '@/common/types';
 
 import classes from './InputField.module.scss';
 
@@ -11,7 +7,8 @@ interface IProps {
   type?: 'text' | 'email' | 'password';
   className?: string;
   placeholder?: string;
-  onChange?: (e: TInputOnChangeEvent) => void;
+  value?: string;
+  onChange?: (value: string) => void;
 }
 
 export function InputField({
@@ -19,10 +16,9 @@ export function InputField({
   type = 'text',
   className,
   placeholder,
+  value,
   onChange,
 }: IProps) {
-  const [value, setValue] = useState('');
-
   return (
     <input
       className={cx(classes.inputField, className)}
@@ -30,12 +26,7 @@ export function InputField({
       type={type}
       value={value}
       placeholder={placeholder}
-      onChange={(e) => {
-        setValue(e.target.value);
-        if (onChange) {
-          onChange(e);
-        }
-      }}
+      onChange={onChange ? (e) => onChange(e.target.value) : undefined}
     />
   );
 }

@@ -4,8 +4,8 @@ import { Text } from '../Text';
 import classes from './Notification.module.scss';
 
 interface IProps {
-  text: string;
   iconColor: Icon24PxColor;
+  text?: string;
 }
 
 export function Notification({ text, iconColor }: IProps) {

@@ -1,13 +1,13 @@
 .progress {
     display: flex;
-    justify-content: start;
-    width: 760px;
 
     &__step {
         display: flex;
         position: relative;
         flex-direction: column;
-        gap: 12px;
+        gap: var(--spacing-md);
+
+        flex-grow: 1;
     }
 
     &__substeps {
@@ -15,18 +15,16 @@
     }
 
     &__point {
+        flex-grow: 1;
         height: 16px;
 
         background: var(--background-white);
-    }
-
-    &__title {
-        padding-right: 20px;
     }
 }
 
 .progress__point_end {
     position: absolute;
+    z-index: 1;
     top: -8px;
     right: -3px;
     overflow: hidden;

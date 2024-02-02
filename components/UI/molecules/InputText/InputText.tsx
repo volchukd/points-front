@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 
 import cx from 'clsx';
 
@@ -8,12 +8,14 @@ import { InputWrapper } from '../InputWrapper/InputWrapper';
 import classes from './InputText.module.scss';
 
 interface IProps {
-  id: string;
   type: 'text' | 'email';
   label: string;
-  errorMessage: string;
-  hasError: boolean;
-  disabled: boolean;
+  id?: string;
+  errorMessage?: string;
+  hasError?: boolean;
+  disabled?: boolean;
+  value?: string;
+  onChange?: (value: string) => void;
   placeholder?: string;
 }
 
@@ -25,16 +27,14 @@ export function InputText({
   errorMessage,
   hasError,
   disabled,
+  value,
+  onChange,
 }: IProps) {
-  const [value, setValue] = useState('');
-
-  const inputHasValue = value !== '';
-
   return (
     <InputWrapper
       label={label}
       id={id}
-      inputHasValue={inputHasValue}
+      inputHasValue={Boolean(value?.length)}
       errorMessage={errorMessage}
       hasError={hasError}
       disabled={disabled}
@@ -42,14 +42,13 @@ export function InputText({
       <InputField
         id={id}
         className={cx(classes.input__field, {
-          [classes.input__field_withValue]: inputHasValue,
+          [classes.input__field_withValue]: value?.length,
           [classes.input__field_disabled]: disabled,
         })}
-        placeholder={placeholder ?? ''}
+        placeholder={placeholder}
         type={type}
-        onChange={(e) => {
-          setValue(e.target.value);
-        }}
+        value={value}
+        onChange={onChange}
       />
     </InputWrapper>
   );
