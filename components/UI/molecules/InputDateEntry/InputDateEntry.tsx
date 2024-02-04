@@ -14,6 +14,8 @@ interface IProps {
   errorMessage: string;
   hasError: boolean;
   disabled: boolean;
+  value?: Date | null;
+  onChange?: (selectedDate: Date | null) => void;
 }
 export function InputDateEntry({
   id,
@@ -21,8 +23,9 @@ export function InputDateEntry({
   errorMessage,
   hasError,
   disabled,
+  value,
+  onChange,
 }: IProps) {
-  const [value, setValue] = useState<Date | null>(null);
   const [click, setClick] = useState<boolean>(false);
 
   const activDate = () => {
@@ -50,7 +53,7 @@ export function InputDateEntry({
         })}
       >
         <button onFocus={activDate} onBlur={onBlurHandler}>
-          <DatePicker dateValue={setValue} disabled={disabled} />
+          <DatePicker onChange={onChange} disabled={disabled} value={value} />
         </button>
       </div>
       <div className={classes.icon}>

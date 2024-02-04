@@ -1,5 +1,3 @@
-import { useState } from 'react';
-
 import cx from 'clsx';
 import 'react-phone-number-input/style.css';
 import PhoneInput from 'react-phone-number-input';
@@ -15,6 +13,8 @@ interface IProps {
   errorMessage: string;
   hasError: boolean;
   disabled: boolean;
+  value?: string;
+  onChange?: (value?: string) => void;
 }
 
 export function InputPhone({
@@ -23,9 +23,9 @@ export function InputPhone({
   errorMessage,
   hasError,
   disabled,
+  value,
+  onChange,
 }: IProps) {
-  const [value, setValue] = useState();
-
   const inputHasValue = value !== '';
 
   return (
@@ -48,8 +48,8 @@ export function InputPhone({
           defaultCountry="RU"
           flags={flags}
           value={value}
-          onChange={() => {
-            setValue(value);
+          onChange={(v) => {
+            onChange?.(v?.toString());
           }}
           className={classes.phoneInput}
           style={{

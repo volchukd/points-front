@@ -13,6 +13,8 @@ import classes from './profileLayout.module.scss';
 
 export default function Page() {
   const [selectedFile, setSelectedFile] = useState<File | null>(null);
+  const [gender, setGender] = useState<string>();
+  const [countries, setCountries] = useState<string>();
 
   const handleFileChange = (newFile: File | null) => {
     if (newFile) {
@@ -26,12 +28,14 @@ export default function Page() {
     {
       id: 'djshfjksdfjksd',
       imgURL: '',
-      title: 'женский',
+      label: 'женский',
+      value: '5',
     },
     {
       id: 'djshfjksdfjksd',
       imgURL: '',
-      title: 'мужской',
+      label: 'мужской',
+      value: '6',
     },
   ];
 
@@ -39,17 +43,20 @@ export default function Page() {
     {
       id: 'djshfjksdfjksd',
       imgURL: '',
-      title: 'Турция',
+      label: 'Турция',
+      value: '0',
     },
     {
       id: 'djshfjksdfjksd',
       imgURL: '',
-      title: 'Россия',
+      label: 'Россия',
+      value: '1',
     },
     {
       id: 'djshfjksdfjksd',
       imgURL: '',
-      title: 'Сербия',
+      label: 'Сербия',
+      value: '2',
     },
   ];
 
@@ -91,7 +98,9 @@ export default function Page() {
           errorMessage="Не правильно введён пол"
           disabled={false}
           hasError={false}
-          items={sex}
+          options={sex}
+          value={gender}
+          onChange={setGender}
         />
         <InputDropDown
           id="dfsjafkj"
@@ -99,7 +108,9 @@ export default function Page() {
           errorMessage="Не правильно введена страна"
           disabled={false}
           hasError={false}
-          items={country}
+          options={country}
+          value={countries}
+          onChange={setCountries}
         />
         <InputText
           id="dskjfidsjfg"
