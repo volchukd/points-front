@@ -55,8 +55,9 @@ export function InputPhone({
           style={{
             alignItems: 'center',
             '--PhoneInputCountryFlag-backgroundColor--loading': 'transparent',
-            '--PhoneInputCountryFlag-borderWidth': '0',
-            '--PhoneInputCountryFlag-borderColor': 'transparent',
+            '--PhoneInputCountryFlag-borderWidth': '2px',
+            '--PhoneInputCountryFlag-borderColor': '#050556',
+            '--PhoneInputCountryFlag-borderColor--focus': '#3851d2',
           }}
         />
       </div>
