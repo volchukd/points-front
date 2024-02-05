@@ -1,3 +1,5 @@
+import { useState } from 'react';
+
 import { Meta, StoryObj } from '@storybook/react';
 
 import { InputDropDown } from './InputDropDown';
@@ -12,28 +14,43 @@ export default meta;
 type Story = StoryObj<typeof InputDropDown>;
 
 export const Default: Story = {
-  args: {
-    id: '1',
-    label: 'Label',
-    disabled: false,
-    hasError: false,
-    errorMessage: 'Error message',
-    items: [
-      {
-        id: 'djshfjksdfjksd',
-        imgURL: '',
-        title: 'Турция',
-      },
-      {
-        id: 'djshfjksdfjksd',
-        imgURL: '',
-        title: 'Россия',
-      },
-      {
-        id: 'djshfjksdfjksd',
-        imgURL: '',
-        title: 'Сербия',
-      },
-    ],
-  },
+  render: Wrapper,
 };
+
+function Wrapper(args: Parameters<typeof InputDropDown>[0]) {
+  const [state, setState] = useState<string>();
+  const country = [
+    {
+      id: 'djshfjksdfjksd',
+      imgURL: '',
+      label: 'Турция',
+      value: '0',
+    },
+    {
+      id: 'djshfjksdfjksd',
+      imgURL: '',
+      label: 'Россия',
+      value: '1',
+    },
+    {
+      id: 'djshfjksdfjksd',
+      imgURL: '',
+      label: 'Сербия',
+      value: '2',
+    },
+  ];
+
+  return (
+    <InputDropDown
+      {...args}
+      value={state}
+      id="1211"
+      onChange={setState}
+      label="Выбирите страну"
+      disabled={false}
+      hasError={false}
+      errorMessage="Ошибка"
+      options={country}
+    />
+  );
+}
