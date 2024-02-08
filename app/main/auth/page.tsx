@@ -11,14 +11,9 @@ import { InputPassword } from '@/components/UI/molecules/InputPassword';
 import { InputText } from '@/components/UI/molecules/InputText';
 import { TopNavBar } from '@/components/UI/molecules/TopNavBar';
 
-import { authFormSchema } from './schema';
+import { authFormSchema, type AuthForm } from './schema';
 
 import classes from './auth.module.scss';
-
-interface IFields {
-  email: string;
-  password: string;
-}
 
 export default function AuthPage() {
   const router = useRouter();
@@ -27,12 +22,12 @@ export default function AuthPage() {
     control,
     handleSubmit,
     formState: { isDirty, isValid },
-  } = useForm<IFields>({
+  } = useForm<AuthForm>({
     defaultValues: { email: '', password: '' },
     resolver: zodResolver(authFormSchema),
   });
 
-  const onSubmit: SubmitHandler<IFields> = (data) => {
+  const onSubmit: SubmitHandler<AuthForm> = (data) => {
     console.log(data);
   };
 
