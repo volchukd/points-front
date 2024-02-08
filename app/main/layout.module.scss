@@ -1,6 +1,8 @@
 .mainLayout {
+    display: flex;
     position: relative;
     box-sizing: border-box;
+    flex-direction: column;
     min-height: 100dvh;
 
     padding: 16px var(--spacing-lg) 56px;
@@ -11,6 +13,7 @@
 .mainLayout__children {
     display: flex;
     flex-direction: column;
+    flex-grow: 1;
     justify-content: center;
     padding-top: 84px;
     gap: 24px;

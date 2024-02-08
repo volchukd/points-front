@@ -35,6 +35,7 @@
     "import/prefer-default-export": "off",
     "@typescript-eslint/explicit-function-return-type": "off",
     "@typescript-eslint/explicit-module-boundary-types": "off",
+    "@typescript-eslint/no-misused-promises": "off",
     // правило, конечно правильное, но часто input лежит во вложенном компоненте + итак все это знают
     "jsx-a11y/label-has-associated-control": "off",
 
