@@ -4,12 +4,15 @@
     min-height: 100dvh;
 
     padding: 16px var(--spacing-lg) 56px;
+
+    background: var(--background-space-blue);
 }
 
 .mainLayout__children {
     display: flex;
     flex-direction: column;
     justify-content: center;
+    padding-top: 84px;
     gap: 24px;
 }
 
@@ -17,5 +20,9 @@
     .mainLayout {
         margin-left: 191px;
         padding: 0;
+    }
+
+    .mainLayout__children {
+        padding-top: 0;
     }
 }

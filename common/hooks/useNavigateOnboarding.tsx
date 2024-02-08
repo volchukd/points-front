@@ -33,6 +33,10 @@ export function useNavigateOnboarding({ pagesWithOrder, slug }: IProps) {
         (page) => page.order === currentPage.order + 1,
       );
 
+      if (!nextPage?.link) {
+        localStorage.onboardingComplit = 'true';
+      }
+
       setNavigationInfo({
         currentPageLink: pathName,
         nextPageLink: nextPage?.link ?? '/main',
