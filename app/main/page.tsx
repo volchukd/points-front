@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 
 import { useRouter } from 'next/navigation';
 
@@ -19,20 +19,22 @@ const stories = storiesData.map((item) => (
 ));
 
 export default function Page() {
+  const [isQuestComplete, setIsQuestComplete] = useState(false);
   const router = useRouter();
 
   useEffect(() => {
-    const onboardingComplit = localStorage.getItem('onboardingComplit');
+    const onboardingComplete = localStorage.getItem('onboardingComplete');
+    setIsQuestComplete(onboardingComplete === 'true');
 
-    if (onboardingComplit === 'true') {
-      localStorage.setItem('onboardingComplit', 'false');
+    if (onboardingComplete === 'true') {
+      localStorage.setItem('onboardingComplete', 'false');
     }
   }, []);
 
   return (
     <div className={classes.main}>
       <Slider>{stories}</Slider>
-      {localStorage.onboardingComplit === 'true' ? (
+      {isQuestComplete ? (
         <ContainerCard title={pageQuestProgress.title} indented={false}>
           <ActiveQuests data={pageQuestProgress} />
         </ContainerCard>
